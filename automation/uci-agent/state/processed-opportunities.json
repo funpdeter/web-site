@@ -5350,17 +5350,57 @@
       "viable": true,
       "emailMode": "console",
       "packageDir": "/home/runner/work/web-site/web-site/automation/uci-agent/output/2026/2026-11-28T14-43-21-548Z_secop-ii_insumos-agricolas"
+    },
+    "haa431cfa": {
+      "at": "2026-11-28T23:05:22.852Z",
+      "sourceId": "secop-ii",
+      "url": "https://community.secop.gov.co/Public/Tendering/OpportunityDetail/Index?noticeUID=CO1.NTC.11285111",
+      "viable": true,
+      "emailMode": "console",
+      "packageDir": "/home/runner/work/web-site/web-site/automation/uci-agent/output/2026/2026-11-28T23-05-22-840Z_secop-ii_aunar-esfuerzos-tecnicos-administrativos-y-financi"
+    },
+    "hd0822bf1": {
+      "at": "2026-11-28T23:05:22.852Z",
+      "sourceId": "secop-ii",
+      "url": "https://community.secop.gov.co/Public/Tendering/OpportunityDetail/Index?noticeUID=CO1.NTC.11267778",
+      "viable": true,
+      "emailMode": "console",
+      "packageDir": "/home/runner/work/web-site/web-site/automation/uci-agent/output/2026/2026-11-28T23-05-22-852Z_secop-ii_placa-huellas-manifestacion-de-interes-menor-cuant"
+    },
+    "hc3b26fd0": {
+      "at": "2026-11-28T23:05:22.853Z",
+      "sourceId": "secop-ii",
+      "url": "https://community.secop.gov.co/Public/Tendering/OpportunityDetail/Index?noticeUID=CO1.NTC.11254807",
+      "viable": true,
+      "emailMode": "console",
+      "packageDir": "/home/runner/work/web-site/web-site/automation/uci-agent/output/2026/2026-11-28T23-05-22-853Z_secop-ii_construccion-acueducto-por-bombeo-y-sistema-de-tra"
+    },
+    "hdaa0e296": {
+      "at": "2026-11-28T23:05:22.854Z",
+      "sourceId": "secop-ii",
+      "url": "https://community.secop.gov.co/Public/Tendering/OpportunityDetail/Index?noticeUID=CO1.NTC.11163059",
+      "viable": true,
+      "emailMode": "console",
+      "packageDir": "/home/runner/work/web-site/web-site/automation/uci-agent/output/2026/2026-11-28T23-05-22-853Z_secop-ii_ejecucion-de-la-modalidad-de-atencion-complementac"
+    },
+    "h21a318dc": {
+      "at": "2026-11-28T23:05:22.854Z",
+      "sourceId": "secop-ii",
+      "url": "https://community.secop.gov.co/Public/Tendering/OpportunityDetail/Index?noticeUID=CO1.NTC.11282493",
+      "viable": true,
+      "emailMode": "console",
+      "packageDir": "/home/runner/work/web-site/web-site/automation/uci-agent/output/2026/2026-11-28T23-05-22-854Z_secop-ii_adecuacion-del-espacio-publico-ubicado-en-la-carre"
+    },
+    "hafbe878c": {
+      "at": "2026-11-28T23:05:22.855Z",
+      "sourceId": "secop-ii",
+      "url": "https://community.secop.gov.co/Public/Tendering/OpportunityDetail/Index?noticeUID=CO1.NTC.11173614",
+      "viable": true,
+      "emailMode": "console",
+      "packageDir": "/home/runner/work/web-site/web-site/automation/uci-agent/output/2026/2026-11-28T23-05-22-854Z_secop-ii_construccion-acueducto-por-bombeo-y-sistema-de-tra"
     }
   },
   "scans": [
-    {
-      "startedAt": "2026-11-16T14:13:13.391Z",
-      "endedAt": "2026-11-16T14:14:10.044Z",
-      "scannedCandidates": 22,
-      "viableCandidates": 4,
-      "sentNotifications": 0,
-      "transport": "console"
-    },
     {
       "startedAt": "2026-11-17T01:15:04.342Z",
       "endedAt": "2026-11-17T01:16:13.373Z",
@@ -5590,6 +5630,14 @@
       "endedAt": "2026-11-28T14:43:21.558Z",
       "scannedCandidates": 21,
       "viableCandidates": 5,
+      "sentNotifications": 0,
+      "transport": "console"
+    },
+    {
+      "startedAt": "2026-11-28T23:04:04.139Z",
+      "endedAt": "2026-11-28T23:05:22.866Z",
+      "scannedCandidates": 21,
+      "viableCandidates": 6,
       "sentNotifications": 0,
       "transport": "console"
     }
