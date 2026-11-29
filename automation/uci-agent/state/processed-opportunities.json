@@ -5422,17 +5422,17 @@
       "viable": true,
       "emailMode": "console",
       "packageDir": "/home/runner/work/web-site/web-site/automation/uci-agent/output/2026/2026-11-29T04-28-02-589Z_secop-ii_suministro-de-vestuario-y-calzado-destinado-a-los-"
+    },
+    "hf7973d5b": {
+      "at": "2026-11-29T23:28:43.036Z",
+      "sourceId": "secop-ii",
+      "url": "https://community.secop.gov.co/Public/Tendering/OpportunityDetail/Index?noticeUID=CO1.NTC.11156438",
+      "viable": true,
+      "emailMode": "console",
+      "packageDir": "/home/runner/work/web-site/web-site/automation/uci-agent/output/2026/2026-11-29T23-28-43-022Z_secop-ii_servicios-medico-veterinarios-y-logisticos-centro-"
     }
   },
   "scans": [
-    {
-      "startedAt": "2026-11-18T00:09:09.498Z",
-      "endedAt": "2026-11-18T00:10:38.438Z",
-      "scannedCandidates": 21,
-      "viableCandidates": 11,
-      "sentNotifications": 0,
-      "transport": "console"
-    },
     {
       "startedAt": "2026-11-18T14:44:36.968Z",
       "endedAt": "2026-11-18T14:45:38.947Z",
@@ -5662,6 +5662,14 @@
       "endedAt": "2026-11-29T14:43:44.688Z",
       "scannedCandidates": 21,
       "viableCandidates": 0,
+      "sentNotifications": 0,
+      "transport": "console"
+    },
+    {
+      "startedAt": "2026-11-29T23:27:44.590Z",
+      "endedAt": "2026-11-29T23:28:43.047Z",
+      "scannedCandidates": 21,
+      "viableCandidates": 1,
       "sentNotifications": 0,
       "transport": "console"
     }
