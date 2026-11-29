@@ -5398,17 +5398,33 @@
       "viable": true,
       "emailMode": "console",
       "packageDir": "/home/runner/work/web-site/web-site/automation/uci-agent/output/2026/2026-11-28T23-05-22-854Z_secop-ii_construccion-acueducto-por-bombeo-y-sistema-de-tra"
+    },
+    "hf76ac2ec": {
+      "at": "2026-11-29T04:28:02.588Z",
+      "sourceId": "secop-ii",
+      "url": "https://community.secop.gov.co/Public/Tendering/OpportunityDetail/Index?noticeUID=CO1.NTC.11243380",
+      "viable": true,
+      "emailMode": "console",
+      "packageDir": "/home/runner/work/web-site/web-site/automation/uci-agent/output/2026/2026-11-29T04-28-02-574Z_secop-ii_interventoria-tecnica-administrativa-financiera-y-"
+    },
+    "h32608b28": {
+      "at": "2026-11-29T04:28:02.589Z",
+      "sourceId": "secop-ii",
+      "url": "https://community.secop.gov.co/Public/Tendering/OpportunityDetail/Index?noticeUID=CO1.NTC.11233637",
+      "viable": true,
+      "emailMode": "console",
+      "packageDir": "/home/runner/work/web-site/web-site/automation/uci-agent/output/2026/2026-11-29T04-28-02-589Z_secop-ii_suministro-de-componentes-electricos-y-accesorios-"
+    },
+    "hf219a0a": {
+      "at": "2026-11-29T04:28:02.590Z",
+      "sourceId": "secop-ii",
+      "url": "https://community.secop.gov.co/Public/Tendering/OpportunityDetail/Index?noticeUID=CO1.NTC.11277121",
+      "viable": true,
+      "emailMode": "console",
+      "packageDir": "/home/runner/work/web-site/web-site/automation/uci-agent/output/2026/2026-11-29T04-28-02-589Z_secop-ii_suministro-de-vestuario-y-calzado-destinado-a-los-"
     }
   },
   "scans": [
-    {
-      "startedAt": "2026-11-17T01:15:04.342Z",
-      "endedAt": "2026-11-17T01:16:13.373Z",
-      "scannedCandidates": 22,
-      "viableCandidates": 9,
-      "sentNotifications": 0,
-      "transport": "console"
-    },
     {
       "startedAt": "2026-11-17T15:05:36.888Z",
       "endedAt": "2026-11-17T15:07:14.653Z",
@@ -5638,6 +5654,14 @@
       "endedAt": "2026-11-28T23:05:22.866Z",
       "scannedCandidates": 21,
       "viableCandidates": 6,
+      "sentNotifications": 0,
+      "transport": "console"
+    },
+    {
+      "startedAt": "2026-11-29T04:26:59.542Z",
+      "endedAt": "2026-11-29T04:28:02.601Z",
+      "scannedCandidates": 21,
+      "viableCandidates": 3,
       "sentNotifications": 0,
       "transport": "console"
     }
