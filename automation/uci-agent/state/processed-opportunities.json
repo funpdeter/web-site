@@ -5426,14 +5426,6 @@
   },
   "scans": [
     {
-      "startedAt": "2026-11-17T15:05:36.888Z",
-      "endedAt": "2026-11-17T15:07:14.653Z",
-      "scannedCandidates": 6,
-      "viableCandidates": 0,
-      "sentNotifications": 0,
-      "transport": "console"
-    },
-    {
       "startedAt": "2026-11-18T00:09:09.498Z",
       "endedAt": "2026-11-18T00:10:38.438Z",
       "scannedCandidates": 21,
@@ -5662,6 +5654,14 @@
       "endedAt": "2026-11-29T04:28:02.601Z",
       "scannedCandidates": 21,
       "viableCandidates": 3,
+      "sentNotifications": 0,
+      "transport": "console"
+    },
+    {
+      "startedAt": "2026-11-29T14:42:31.991Z",
+      "endedAt": "2026-11-29T14:43:44.688Z",
+      "scannedCandidates": 21,
+      "viableCandidates": 0,
       "sentNotifications": 0,
       "transport": "console"
     }
