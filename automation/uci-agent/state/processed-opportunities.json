@@ -5430,17 +5430,41 @@
       "viable": true,
       "emailMode": "console",
       "packageDir": "/home/runner/work/web-site/web-site/automation/uci-agent/output/2026/2026-11-29T23-28-43-022Z_secop-ii_servicios-medico-veterinarios-y-logisticos-centro-"
+    },
+    "h3472fc72": {
+      "at": "2026-11-30T04:58:29.199Z",
+      "sourceId": "secop-ii",
+      "url": "https://community.secop.gov.co/Public/Tendering/OpportunityDetail/Index?noticeUID=CO1.NTC.11223182",
+      "viable": true,
+      "emailMode": "console",
+      "packageDir": "/home/runner/work/web-site/web-site/automation/uci-agent/output/2026/2026-11-30T04-58-29-185Z_secop-ii_placa-huellas"
+    },
+    "h603fa17b": {
+      "at": "2026-11-30T04:58:29.199Z",
+      "sourceId": "secop-ii",
+      "url": "https://community.secop.gov.co/Public/Tendering/OpportunityDetail/Index?noticeUID=CO1.NTC.11277395",
+      "viable": true,
+      "emailMode": "console",
+      "packageDir": "/home/runner/work/web-site/web-site/automation/uci-agent/output/2026/2026-11-30T04-58-29-199Z_secop-ii_suministro-de-componentes-electricos-y-accesorios-"
+    },
+    "h692a6df": {
+      "at": "2026-11-30T04:58:29.200Z",
+      "sourceId": "secop-ii",
+      "url": "https://community.secop.gov.co/Public/Tendering/OpportunityDetail/Index?noticeUID=CO1.NTC.11274457",
+      "viable": true,
+      "emailMode": "console",
+      "packageDir": "/home/runner/work/web-site/web-site/automation/uci-agent/output/2026/2026-11-30T04-58-29-199Z_secop-ii_aunar-esfuerzos-financieros-tecnicos-administrativ"
+    },
+    "hb701f86e": {
+      "at": "2026-11-30T04:58:29.200Z",
+      "sourceId": "secop-ii",
+      "url": "https://community.secop.gov.co/Public/Tendering/OpportunityDetail/Index?noticeUID=CO1.NTC.11287508",
+      "viable": true,
+      "emailMode": "console",
+      "packageDir": "/home/runner/work/web-site/web-site/automation/uci-agent/output/2026/2026-11-30T04-58-29-200Z_secop-ii_aunar-esfuerzos-para-el-fortalecimiento-de-proyect"
     }
   },
   "scans": [
-    {
-      "startedAt": "2026-11-18T14:44:36.968Z",
-      "endedAt": "2026-11-18T14:45:38.947Z",
-      "scannedCandidates": 5,
-      "viableCandidates": 0,
-      "sentNotifications": 0,
-      "transport": "console"
-    },
     {
       "startedAt": "2026-11-18T23:40:42.414Z",
       "endedAt": "2026-11-18T23:41:51.964Z",
@@ -5670,6 +5694,14 @@
       "endedAt": "2026-11-29T23:28:43.047Z",
       "scannedCandidates": 21,
       "viableCandidates": 1,
+      "sentNotifications": 0,
+      "transport": "console"
+    },
+    {
+      "startedAt": "2026-11-30T04:57:21.081Z",
+      "endedAt": "2026-11-30T04:58:29.211Z",
+      "scannedCandidates": 21,
+      "viableCandidates": 4,
       "sentNotifications": 0,
       "transport": "console"
     }
