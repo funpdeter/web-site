@@ -5462,17 +5462,15 @@
       "viable": true,
       "emailMode": "console",
       "packageDir": "/home/runner/work/web-site/web-site/automation/uci-agent/output/2026/2026-11-30T04-58-29-200Z_secop-ii_aunar-esfuerzos-para-el-fortalecimiento-de-proyect"
+    },
+    "h6e80ba6f": {
+      "at": "2026-12-02T09:41:39.625Z",
+      "sourceId": "sgr",
+      "url": "https://colaboracion.dnp.gov.co/CDT/Sistema%20General%20de%20las%20Regalas%20SGR/Convocatorias/Recursos/listado-proyectos-cumplimiento-requisitos-convocatoria-4-ocad-paz-bienio-2025-2026-2026-11-30.pdf",
+      "viable": false
     }
   },
   "scans": [
-    {
-      "startedAt": "2026-11-19T14:52:04.205Z",
-      "endedAt": "2026-11-19T15:03:50.755Z",
-      "scannedCandidates": 5,
-      "viableCandidates": 0,
-      "sentNotifications": 0,
-      "transport": "console"
-    },
     {
       "startedAt": "2026-11-19T23:59:32.450Z",
       "endedAt": "2026-11-20T00:01:08.786Z",
@@ -5700,6 +5698,14 @@
     {
       "startedAt": "2026-12-01T08:02:00.696Z",
       "endedAt": "2026-12-01T08:03:10.688Z",
+      "scannedCandidates": 5,
+      "viableCandidates": 0,
+      "sentNotifications": 0,
+      "transport": "console"
+    },
+    {
+      "startedAt": "2026-12-02T09:41:08.786Z",
+      "endedAt": "2026-12-02T09:42:15.219Z",
       "scannedCandidates": 5,
       "viableCandidates": 0,
       "sentNotifications": 0,
