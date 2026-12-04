@@ -51,6 +51,8 @@ const Header: React.FC<HeaderProps> = ({ heroContentVisible, onToggleHeroContent
               src="/FUNDETER/FUNDETER/VARIACIONES/1.webp"
               alt="FUNDETER - Ir al inicio"
               className="logo-img"
+              width={2250}
+              height={655}
               decoding="async"
             />
           </a>

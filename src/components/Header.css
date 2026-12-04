@@ -1,6 +1,6 @@
 ﻿.header {
   background-color: #2E79CB;
-  padding: 0.75rem 0;
+  padding: 0.625rem 0;
   position: sticky;
   top: 0;
   z-index: 1000;
@@ -29,8 +29,10 @@
   border-radius: 8px;
 }
 
+/* Proporción similar a la de otras fundaciones: la cabecera fija no debe ocupar
+   más de un 12 % de la pantalla. El nombre completo se repite en la portada. */
 .logo-img {
-  height: clamp(96px, 11vw, 132px);
+  height: clamp(60px, 5vw, 76px);
   width: auto;
   display: block;
   object-fit: contain;
@@ -56,6 +58,7 @@
   color: #FDFEBA;
   text-decoration: none;
   font-weight: 700;
+  white-space: nowrap;
   transition: color 0.3s ease;
   position: relative;
 }
@@ -83,14 +86,16 @@
 .paypal-donation {
   display: flex;
   align-items: center;
-  min-height: 2.625rem;
+  margin-left: auto;
 }
 
+/* Botón, tarjetas y sello de PayPal apilados dentro de la cabecera (sin posiciones
+   absolutas), para que nunca queden colgando bajo la franja azul. */
 .paypal-donation-form {
-  position: relative;
   display: inline-flex;
-  justify-items: center;
+  flex-direction: column;
   align-items: center;
+  gap: 0.2rem;
 }
 
 .pp-6AUVVCR8C3J4N {
@@ -99,7 +104,7 @@
   border-radius: 0.25rem;
   min-width: 11.625rem;
   padding: 0 2rem;
-  height: 2.625rem;
+  height: 2.375rem;
   font-weight: bold;
   background-color: #FFD140;
   color: #000000;
@@ -110,26 +115,20 @@
 }
 
 .paypal-cards {
-  position: absolute;
-  top: calc(100% + 0.35rem);
-  left: 50%;
-  transform: translateX(-50%);
-  max-width: 9.5rem;
+  display: block;
+  height: 1rem;
+  width: auto;
 }
 
 .paypal-tech {
-  position: absolute;
-  top: calc(100% + 1.85rem);
-  left: 50%;
-  transform: translateX(-50%);
   color: #FDFEBA;
-  font-size: 0.75rem;
-  line-height: 1rem;
+  font-size: 0.6875rem;
+  line-height: 0.875rem;
   white-space: nowrap;
 }
 
 .paypal-tech img {
-  height: 0.875rem;
+  height: 0.8125rem;
   vertical-align: middle;
 }
 
@@ -150,10 +149,12 @@
   transition: 0.3s;
 }
 
+/* Pestaña centrada sobre el borde inferior de la cabecera: queda fuera de la fila
+   de enlaces aunque la cabecera sea baja. */
 .hero-content-toggle {
   position: absolute;
   left: 50%;
-  bottom: -0.25rem;
+  bottom: calc(-0.625rem - 22px);
   z-index: 2;
   width: 44px;
   height: 44px;
@@ -190,15 +191,9 @@
   transform: translateY(-3px) rotate(225deg);
 }
 
-@media (max-width: 768px) {
-  .header {
-    padding: 0.5rem 0;
-  }
-
-  .header-container {
-    padding: 0 0.75rem;
-  }
-
+/* Hasta 1100 px los enlaces y el botón de donaciones no caben en una fila junto al
+   logo: se usa el menú desplegable, como en móvil. */
+@media (max-width: 1100px) {
   .nav {
     position: absolute;
     top: 100%;
@@ -227,8 +222,8 @@
   }
 
   .paypal-donation {
-    padding-top: 1rem;
-    padding-bottom: 3.5rem;
+    margin-left: 0;
+    padding: 1rem 0 0.5rem;
   }
 
   .menu-toggle {
@@ -249,7 +244,27 @@
   }
 
   .logo-img {
-    height: clamp(78px, 15vw, 100px);
+    height: 60px;
+  }
+}
+
+@media (max-width: 768px) {
+  .header {
+    padding: 0.5rem 0;
+  }
+
+  .header-container {
+    padding: 0 0.75rem;
+  }
+
+  .logo-img {
+    height: 52px;
+  }
+}
+
+@media (max-width: 360px) {
+  .logo-img {
+    height: 46px;
   }
 }
 
