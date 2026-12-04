@@ -28,7 +28,7 @@ const {
   buildPublicSnapshot,
   buildPublicHistory,
 } = require("./publication.cjs");
-const { mergeIntoCatalog, pruneCatalog, listCatalogOpportunities } = require("./catalog.cjs");
+const { mergeIntoCatalog, removeFromCatalog, pruneCatalog, listCatalogOpportunities } = require("./catalog.cjs");
 const { scanEuFundingTendersConnector, scanWorldBankConnector } = require("./connectors-intl.cjs");
 
 const AGENT_VERSION = "2.0.0";
@@ -1387,6 +1387,21 @@ function dedupeOpportunities(opportunities) {
   return Array.from(byId.values());
 }
 
+// El catalogo guarda lo que no se puede volver a consultar facilmente: de las fuentes
+// con API (reconsultadas en cada ciclo) solo las viables, como respaldo si la fuente
+// falla; de las fuentes de rastreo, las pertinentes (tema, territorio y postulante).
+function selectForCatalog(evaluated) {
+  return evaluated
+    .filter((item) => {
+      if (item.opportunity.refreshable) {
+        return item.viable;
+      }
+      const { filters } = item.evaluation;
+      return filters.territorialOrSocialFocus && filters.geographyCompatible && filters.esalEligible;
+    })
+    .map((item) => item.opportunity);
+}
+
 function wasNotified(state, fingerprint) {
   const entry = state.seen[fingerprint];
   return Boolean(entry && entry.viable);
@@ -1476,13 +1491,12 @@ async function runAgentCycle(config, logger, options = {}) {
   const pool = dedupeOpportunities([...freshCandidates, ...fromCatalog]);
   const evaluated = pool.map((opportunity) => ({ opportunity, ...wrapEvaluation(opportunity, config, now) }));
 
-  // Solo se conservan en el catalogo las pertinentes: tema afin, territorio y postulante compatibles.
-  const worthKeeping = evaluated
-    .filter((item) => item.evaluation.filters.territorialOrSocialFocus &&
-      item.evaluation.filters.geographyCompatible &&
-      item.evaluation.filters.esalEligible)
-    .map((item) => item.opportunity);
-  mergeIntoCatalog(state, worthKeeping.filter((opportunity) => freshIds.has(opportunity.id)), now);
+  mergeIntoCatalog(state, selectForCatalog(evaluated).filter((opportunity) => freshIds.has(opportunity.id)), now);
+  // Las fuentes con API se reconsultan en cada ciclo: si una ya no es viable, sale del catalogo.
+  removeFromCatalog(
+    state,
+    evaluated.filter((item) => item.opportunity.refreshable && !item.viable).map((item) => item.opportunity.id)
+  );
   pruneCatalog(state, now);
 
   const viableCandidates = rankCandidates(evaluated.filter((item) => item.viable));
@@ -1602,6 +1616,7 @@ module.exports = {
   buildSearchQueries,
   dedupeLinks,
   buildSourceList,
+  selectForCatalog,
   buildSecopWhereClause,
   cleanSecopText,
   shortenTitle,
