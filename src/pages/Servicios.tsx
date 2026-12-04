@@ -1,6 +1,7 @@
 import React, { useEffect } from 'react';
 import { playSpacebarClick, unlockKeyboardClickAudio } from '../audioEffects';
 import { usePageTitle } from '../usePageTitle';
+import SiteFooter from '../components/SiteFooter';
 import './Servicios.css';
 
 const Servicios: React.FC = () => {
@@ -194,6 +195,8 @@ const Servicios: React.FC = () => {
           </div>
         </div>
       </section>
+
+      <SiteFooter />
     </div>
   );
 };

@@ -1,6 +1,7 @@
 import React, { useEffect, useRef, useState } from 'react';
 import { playSpacebarClick, unlockKeyboardClickAudio } from '../audioEffects';
 import { usePageTitle } from '../usePageTitle';
+import SiteFooter from '../components/SiteFooter';
 import './Proyectos.css';
 
 interface Articulo {
@@ -293,6 +294,8 @@ const Proyectos: React.FC = () => {
           </div>
         </div>
       </section>
+
+      <SiteFooter />
     </div>
   );
 };

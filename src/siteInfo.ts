@@ -8,6 +8,8 @@ export const CONTACT = {
     'Carrera 66 # 48 - 106 Casa M3 Urbanización San Lorenzo, Santa Marta D.T.C.H. - Colombia.'
 };
 
+export const ORGANIZATION_NAME = 'Fundación para la Planeación y el Desarrollo Territorial';
+
 export const ORGANIZATION_SUMMARY =
   'Somos una entidad sin ánimo de lucro con sede en Santa Marta - Magdalena, con más de 12 años de trayectoria institucional. Planeamos y transformamos territorios con sentido social.';
 
