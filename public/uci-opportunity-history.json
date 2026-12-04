@@ -1,6 +1,6 @@
 {
   "hasOpportunities": true,
-  "updatedAt": "2026-12-04T20:02:50.224Z",
+  "updatedAt": "2026-12-04T20:43:30.062Z",
   "opportunities": [
     {
       "id": "h78c3aa06",
@@ -19,9 +19,9 @@
       "url": "https://www.grants.gov/search-results-detail/364160",
       "publicationNumber": null,
       "firstSeenAt": "2026-10-28T02:56:59.346Z",
-      "lastSeenAt": "2026-12-04T20:02:50.224Z",
-      "lastPublishedAt": "2026-12-04T20:02:50.224Z",
-      "publishCount": 99,
+      "lastSeenAt": "2026-12-04T20:43:30.062Z",
+      "lastPublishedAt": "2026-12-04T20:43:30.062Z",
+      "publishCount": 100,
       "isArchived": false
     },
     {
@@ -41,9 +41,9 @@
       "url": "https://www.grants.gov/search-results-detail/364087",
       "publicationNumber": null,
       "firstSeenAt": "2026-10-16T20:14:29.817Z",
-      "lastSeenAt": "2026-12-04T20:02:50.224Z",
-      "lastPublishedAt": "2026-12-04T20:02:50.224Z",
-      "publishCount": 107,
+      "lastSeenAt": "2026-12-04T20:43:30.062Z",
+      "lastPublishedAt": "2026-12-04T20:43:30.062Z",
+      "publishCount": 108,
       "isArchived": false
     },
     {
@@ -63,9 +63,9 @@
       "url": "https://www.grants.gov/search-results-detail/344124",
       "publicationNumber": null,
       "firstSeenAt": "2026-09-22T02:18:02.240Z",
-      "lastSeenAt": "2026-12-04T20:02:50.224Z",
-      "lastPublishedAt": "2026-12-04T20:02:50.224Z",
-      "publishCount": 159,
+      "lastSeenAt": "2026-12-04T20:43:30.062Z",
+      "lastPublishedAt": "2026-12-04T20:43:30.062Z",
+      "publishCount": 160,
       "isArchived": false
     },
     {
@@ -85,9 +85,9 @@
       "url": "https://www.grants.gov/search-results-detail/334326",
       "publicationNumber": null,
       "firstSeenAt": "2026-09-15T01:39:47.404Z",
-      "lastSeenAt": "2026-12-04T20:02:50.224Z",
-      "lastPublishedAt": "2026-12-04T20:02:50.224Z",
-      "publishCount": 172,
+      "lastSeenAt": "2026-12-04T20:43:30.062Z",
+      "lastPublishedAt": "2026-12-04T20:43:30.062Z",
+      "publishCount": 173,
       "isArchived": false
     },
     {
@@ -107,9 +107,9 @@
       "url": "https://www.grants.gov/search-results-detail/344608",
       "publicationNumber": null,
       "firstSeenAt": "2026-09-15T01:36:43.505Z",
-      "lastSeenAt": "2026-12-04T20:02:50.224Z",
-      "lastPublishedAt": "2026-12-04T20:02:50.224Z",
-      "publishCount": 158,
+      "lastSeenAt": "2026-12-04T20:43:30.062Z",
+      "lastPublishedAt": "2026-12-04T20:43:30.062Z",
+      "publishCount": 159,
       "isArchived": false
     },
     {
