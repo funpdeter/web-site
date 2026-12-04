@@ -29,13 +29,30 @@
   border-radius: 8px;
 }
 
-/* Proporción similar a la de otras fundaciones: la cabecera fija no debe ocupar
-   más de un 12 % de la pantalla. El nombre completo se repite en la portada. */
+/* Al inicio de la página el logo es grande para que el descriptor («Fundación para la
+   planeación…», 7,6 % del alto del logo) se lea: unos 7,5 px de mayúscula. Al bajar,
+   la cabecera se compacta (.is-condensed) a una proporción similar a la de otras
+   fundaciones. Enlaces y donaciones ocupan unos 880 px de la fila y el logo mide
+   3,4 veces su alto de ancho: el segundo término de min() lo limita al espacio libre
+   para que la fila no se desborde entre 1101 y 1250 px. */
 .logo-img {
-  height: clamp(60px, 5vw, 76px);
+  height: clamp(60px, min(7.2vw, calc((100vw - 920px) / 3.5)), 104px);
   width: auto;
   display: block;
   object-fit: contain;
+  transition: height 0.25s ease;
+}
+
+@media (min-width: 1101px) {
+  .header.is-condensed .logo-img {
+    height: clamp(60px, 5vw, 76px);
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .logo-img {
+    transition: none;
+  }
 }
 
 .logo-link:focus-visible,

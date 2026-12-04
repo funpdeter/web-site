@@ -81,6 +81,40 @@ describe('navegación y estructura', () => {
     renderAt('/quienes-somos');
     expect(document.title).toBe('¿Quiénes Somos? | FUNDETER');
   });
+
+  test('la cabecera se compacta al bajar y solo vuelve al tamaño completo cerca del inicio', () => {
+    const scrollTo = (y: number) => {
+      Object.defineProperty(window, 'scrollY', { value: y, configurable: true, writable: true });
+      fireEvent.scroll(window);
+    };
+    const { container } = renderAt('/quienes-somos');
+    const header = container.querySelector('header.header');
+
+    try {
+      expect(header).not.toHaveClass('is-condensed');
+      scrollTo(200);
+      expect(header).toHaveClass('is-condensed');
+      // Entre los dos umbrales conserva el estado: evita oscilar si el contenido se mueve.
+      scrollTo(60);
+      expect(header).toHaveClass('is-condensed');
+      scrollTo(0);
+      expect(header).not.toHaveClass('is-condensed');
+      scrollTo(60);
+      expect(header).not.toHaveClass('is-condensed');
+    } finally {
+      scrollTo(0);
+    }
+  });
+
+  test.each(['/proyectos', '/servicios'])('%s muestra el nombre completo en el pie de página', (path) => {
+    renderAt(path);
+    expect(
+      screen.getByRole('heading', {
+        level: 4,
+        name: 'FUNDETER — Fundación para la Planeación y el Desarrollo Territorial'
+      })
+    ).toBeInTheDocument();
+  });
 });
 
 describe('Gestión internacional (UCI)', () => {

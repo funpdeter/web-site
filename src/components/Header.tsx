@@ -17,10 +17,30 @@ const NAV_LINKS = [
   { href: '/contactos', label: 'Contactos' }
 ];
 
+// En escritorio la cabecera muestra el logo grande (descriptor legible) al inicio de la
+// página y se compacta al bajar. Los dos umbrales distintos evitan que el cambio de
+// altura de la cabecera, al mover el contenido, la haga alternar sin parar.
+export const CONDENSE_AT_SCROLL_Y = 120;
+export const EXPAND_AT_SCROLL_Y = 10;
+
 const Header: React.FC<HeaderProps> = ({ heroContentVisible, onToggleHeroContent }) => {
   const [isMenuOpen, setIsMenuOpen] = useState(false);
+  const [isCondensed, setIsCondensed] = useState(false);
   const location = useLocation();
   const showHeroToggle = location.pathname === '/';
+
+  useEffect(() => {
+    const updateCondensed = () => {
+      const scrollY = window.scrollY;
+      setIsCondensed((condensed) =>
+        condensed ? scrollY > EXPAND_AT_SCROLL_Y : scrollY > CONDENSE_AT_SCROLL_Y
+      );
+    };
+
+    updateCondensed();
+    window.addEventListener('scroll', updateCondensed, { passive: true });
+    return () => window.removeEventListener('scroll', updateCondensed);
+  }, []);
 
   const toggleMenu = () => {
     playSpacebarClick();
@@ -43,7 +63,7 @@ const Header: React.FC<HeaderProps> = ({ heroContentVisible, onToggleHeroContent
   }, [isMenuOpen]);
 
   return (
-    <header className="header">
+    <header className={`header ${isCondensed ? 'is-condensed' : ''}`}>
       <div className="header-container">
         <div className="logo">
           <a href="/" className="logo-link">
