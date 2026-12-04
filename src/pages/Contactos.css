@@ -70,6 +70,50 @@
   line-height: 1.5;
 }
 
+/* Botón de WhatsApp en el margen derecho de la tarjeta de teléfono. Verde más oscuro
+   que el #25D366 de la marca para que el texto blanco tenga contraste suficiente (5:1). */
+.whatsapp-button {
+  margin-left: auto;
+  align-self: center;
+  flex-shrink: 0;
+  display: inline-flex;
+  align-items: center;
+  gap: 0.5rem;
+  padding: 0.6rem 1.1rem;
+  border-radius: 999px;
+  background-color: #1A7F5A;
+  color: #ffffff;
+  font-weight: 700;
+  text-decoration: none;
+  transition: background-color 0.2s ease, transform 0.2s ease;
+}
+
+.whatsapp-button:hover,
+.whatsapp-button:focus-visible {
+  background-color: #136345;
+  transform: translateY(-1px);
+}
+
+.whatsapp-button:focus-visible {
+  outline: 3px solid #2E79CB;
+  outline-offset: 3px;
+}
+
+.whatsapp-button-icon {
+  width: 1.35rem;
+  height: 1.35rem;
+  fill: currentColor;
+  flex-shrink: 0;
+}
+
+/* Hasta 768 px las tarjetas se apilan centradas: el botón va centrado bajo el número. */
+@media (max-width: 768px) {
+  .whatsapp-button {
+    margin-left: 0;
+    padding: 0.7rem 1.4rem;
+  }
+}
+
 .contacto-form {
   background-color: var(--accent-color);
   padding: 3rem;
