@@ -259,25 +259,34 @@ describe('Proyectos', () => {
 });
 
 describe('Contactos', () => {
+  // Texto literal (no la constante) para que la prueba verifique el mensaje publicado.
+  const WHATSAPP_TEXT = encodeURIComponent(
+    'Hola, FUNDETER. Vi su página web y quisiera más información sobre un proyecto y/o servicio relacionado con...'
+  );
+
   test('la tarjeta de teléfono tiene un botón de WhatsApp que abre WhatsApp Web en computador', () => {
     renderAt('/contactos');
 
     const button = screen.getByRole('link', { name: 'Escribir por WhatsApp al +57 313 744 9160' });
-    expect(button).toHaveAttribute('href', 'https://web.whatsapp.com/send?phone=573137449160');
+    expect(button).toHaveAttribute(
+      'href',
+      `https://web.whatsapp.com/send?phone=573137449160&text=${WHATSAPP_TEXT}`
+    );
     expect(button).toHaveAttribute('target', '_blank');
     expect(button).toHaveAttribute('rel', 'noopener noreferrer');
     expect(button.closest('.info-card')).toHaveTextContent('Teléfono');
   });
 
-  test('en celulares el botón de WhatsApp abre la aplicación', () => {
+  test('en celulares el botón de WhatsApp abre la aplicación con el mismo mensaje', () => {
+    const appHref = `https://wa.me/573137449160?text=${WHATSAPP_TEXT}`;
     expect(
       getWhatsAppHref('Mozilla/5.0 (iPhone; CPU iPhone OS 18_0 like Mac OS X) AppleWebKit/605.1.15 Mobile/15E148')
-    ).toBe('https://wa.me/573137449160');
-    expect(getWhatsAppHref('Mozilla/5.0 (Linux; Android 15; Pixel 9) AppleWebKit/537.36 Chrome/131 Mobile Safari/537.36')).toBe(
-      'https://wa.me/573137449160'
-    );
+    ).toBe(appHref);
+    expect(
+      getWhatsAppHref('Mozilla/5.0 (Linux; Android 15; Pixel 9) AppleWebKit/537.36 Chrome/131 Mobile Safari/537.36')
+    ).toBe(appHref);
     expect(getWhatsAppHref('Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 Chrome/131 Safari/537.36')).toBe(
-      'https://web.whatsapp.com/send?phone=573137449160'
+      `https://web.whatsapp.com/send?phone=573137449160&text=${WHATSAPP_TEXT}`
     );
   });
 
