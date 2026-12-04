@@ -228,6 +228,28 @@ describe('Proyectos', () => {
     expect(screen.queryByRole('dialog')).not.toBeInTheDocument();
     expect(trigger).toHaveFocus();
   });
+
+  test('muestra el estado de cada proyecto y las evidencias del proyecto en la nube de GIDEAM', () => {
+    renderAt('/proyectos');
+
+    const cardFor = (title: RegExp) =>
+      screen.getByRole('heading', { level: 3, name: title }).closest('.proyecto-card') as HTMLElement;
+
+    expect(within(cardFor(/EDIFICIOS DE LABORATORIOS PARA CTeI/)).getByText('Finalizado')).toBeInTheDocument();
+
+    const cloudCard = cardFor(/ALOJAMIENTO WEB \(HOSTING\)/);
+    expect(within(cloudCard).getByText('En Ejecución')).toBeInTheDocument();
+    expect(within(cloudCard).getByText('Investigación y Desarrollo')).toBeInTheDocument();
+
+    fireEvent.click(within(cloudCard).getByRole('button', { name: 'Ver más detalles' }));
+    const dialog = screen.getByRole('dialog');
+    expect(within(dialog).getByText('Asesoría en procesos landing, hosting y cloud computing')).toBeInTheDocument();
+    expect(within(dialog).getByText('Divulgación de conocimiento')).toBeInTheDocument();
+    expect(within(dialog).getAllByRole('img').map((img) => img.getAttribute('src'))).toEqual([
+      '/Proyecto_Cloud_GIDEAM_UM_FUNDETER.webp',
+      '/Aliado 2 con fondo.webp'
+    ]);
+  });
 });
 
 describe('Contactos', () => {
