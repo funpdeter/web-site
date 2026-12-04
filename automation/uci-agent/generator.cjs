@@ -2,6 +2,10 @@ const fs = require("fs");
 const path = require("path");
 const { slugify } = require("./parsers.cjs");
 
+const PARTNER_REQUIRED_NOTE = `
+
+La convocatoria exige socio, consorcio o institucion lider.`;
+
 function ensureDir(dir) {
   fs.mkdirSync(dir, { recursive: true });
 }
@@ -40,9 +44,17 @@ function buildRequirementsDoc(opportunity, evaluation) {
 - Fecha limite detectada: ${fmtDate(opportunity.deadlineIso)}
 - Monto detectado: ${fmtAmountFromOpportunity(opportunity)}
 
-## Filtros automaticos UCI-F
-- ESAL elegible: ${evaluation.filters.esalEligible ? "SI" : "NO"}
-- Monto entre USD/EUR 5.000 y 5.000.000: ${evaluation.filters.amountEligible ? "SI" : "NO"}
+## Filtros automaticos UCI-F v2
+- ESAL colombiana elegible: ${evaluation.filters.esalEligible ? "SI" : "NO"}
+- Territorio compatible (Colombia, America Latina o convocatoria abierta): ${
+    evaluation.filters.geographyCompatible === false ? "NO" : "SI"
+  }
+- Plazo suficiente para preparar la propuesta: ${evaluation.filters.deadlineCompatible === false ? "NO" : "SI"}${
+    Number.isFinite(evaluation.filters.daysToDeadline) ? ` (${evaluation.filters.daysToDeadline} dias)` : ""
+  }
+- Monto dentro del rango USD 5.000 a 5.000.000: ${
+    evaluation.filters.amountKnown === false ? "No publicado" : evaluation.filters.amountEligible ? "SI" : "NO"
+  }
 - Experiencia requerida compatible: ${evaluation.filters.experienceRequiredCompatible ? "SI" : "NO"}
 - Enfoque territorial o social: ${evaluation.filters.territorialOrSocialFocus ? "SI" : "NO"}
 - No exige presencia internacional previa obligatoria: ${
@@ -59,8 +71,13 @@ function buildRequirementsDoc(opportunity, evaluation) {
 | Complejidad tecnica | ${evaluation.matrix.criteria.complejidadTecnica} |
 | **Total** | **${evaluation.matrix.total}** |
 
+## Lineas de FUNDETER relacionadas
+${(evaluation.matrix.themes || []).map((theme) => `- ${theme}`).join(String.fromCharCode(10)) || "- No identificadas"}
+
 ## Recomendacion
-**${evaluation.matrix.recommendation}**
+**${evaluation.matrix.recommendation}**${
+    evaluation.matrix.partnerRequired ? PARTNER_REQUIRED_NOTE : ""
+  }
 
 ## Evidencia textual detectada
 ${opportunity.summary}

@@ -151,6 +151,31 @@ describe('Gestión internacional (UCI)', () => {
     fireEvent.click(historyButton);
     expect(screen.getByRole('heading', { name: 'Convocatoria archivada' })).toBeInTheDocument();
   });
+
+  test('muestra las líneas FUNDETER y la fecha de inicio del histórico', async () => {
+    const current = {
+      id: 'co-1',
+      title: 'Formación para jóvenes',
+      region: 'COLOMBIA',
+      themes: ['Educación y formación', 'Intervención social y comunitaria']
+    };
+    mockFetch((url) =>
+      url.includes('uci-opportunity-history.json')
+        ? jsonResponse({ startedOn: '2026-12-04', opportunities: [{ ...current, isArchived: false }] })
+        : jsonResponse({ hasOpportunities: true, opportunities: [current] })
+    );
+
+    renderAt('/gestion-int');
+
+    const card = (await screen.findByRole('heading', { name: 'Formación para jóvenes' })).closest('article');
+    expect(
+      within(card as HTMLElement).getByText('Educación y formación · Intervención social y comunitaria')
+    ).toBeInTheDocument();
+
+    fireEvent.click(screen.getByRole('button', { name: 'Ver histórico de convocatorias' }));
+    expect(await screen.findByText(/Registro acumulado desde el 2026-12-04/)).toBeInTheDocument();
+    expect(screen.getByText(/Aún no hay convocatorias archivadas/)).toBeInTheDocument();
+  });
 });
 
 describe('Proyectos', () => {

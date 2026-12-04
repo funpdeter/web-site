@@ -25,6 +25,8 @@ const config = {
   enabled: toBoolean(process.env.UCI_AGENT_ENABLED, true),
   scanIntervalMinutes: toNumber(process.env.UCI_SCAN_INTERVAL_MINUTES, 360),
   maxDaysAhead: toNumber(process.env.UCI_MAX_DAYS_AHEAD, 180),
+  // Dias minimos antes del cierre para que valga la pena preparar una propuesta.
+  minDaysToPrepare: toNumber(process.env.UCI_MIN_DAYS_TO_PREPARE, 3),
   minAmountUsd: toNumber(process.env.UCI_MIN_AMOUNT_USD, 5000),
   maxAmountUsd: toNumber(process.env.UCI_MAX_AMOUNT_USD, 5000000),
   copToUsdRate: toNumber(process.env.UCI_COP_TO_USD_RATE, 4000),
@@ -39,7 +41,7 @@ const config = {
   timeoutMs: toNumber(process.env.UCI_HTTP_TIMEOUT_MS, 30000),
   userAgent:
     process.env.UCI_USER_AGENT ||
-    "FUNDETER-UCI-Agent/1.0 (+https://fundeter.org; contacto: info@fundeter.org)",
+    "FUNDETER-UCI-Agent/2.0 (+https://fundeter.org; contacto: info@fundeter.org)",
   useSearchEngine: toBoolean(process.env.UCI_USE_SEARCH_ENGINE, true),
   searchQueriesPerSource: toNumber(process.env.UCI_SEARCH_QUERIES_PER_SOURCE, 4),
   notifyEmail: process.env.UCI_NOTIFY_EMAIL || "info@fundeter.org",

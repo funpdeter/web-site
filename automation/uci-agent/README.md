@@ -1,21 +1,50 @@
-# UCI-F Agent (Automatizacion de Oportunidades)
+# UCI-F Agent v2 (Automatizacion de Oportunidades)
 
-Este agente busca oportunidades de cooperacion y convocatorias en internet de forma recurrente, aplica filtros y matriz de elegibilidad FUNDETER, genera 3 archivos y envia notificaciones por correo.
+Este agente busca convocatorias y oportunidades de cooperacion, las evalua con el perfil y la matriz de elegibilidad de FUNDETER, publica en la web solo las recomendadas, genera documentos de apoyo y notifica por correo.
 
-## Modulos implementados
+## Que cambio en la version 2 (diciembre de 2026)
 
-1. Radar inteligente de convocatorias (fuentes nacionales e internacionales).
-2. Matriz de elegibilidad FUNDETER (5 criterios, puntaje total y recomendacion).
-3. Generador automatico de Concept Note y documentos de soporte.
-4. Estrategia de activacion operativa (notificacion + adjuntos).
+- **Solo publica recomendaciones.** El listado web incluye unicamente oportunidades viables ("Aplicar inmediatamente" o "Aplicar con alianza"). Si ninguna supera la matriz, el listado queda vacio con un mensaje; ya no se rellena con candidatas "No aplicar".
+- **Perfil institucional** (`profile.cjs`): ocho lineas tematicas de FUNDETER (planeacion territorial, educacion, TIC e innovacion, agro, energia e infraestructura, ambiente y riesgo, intervencion social, fortalecimiento institucional) con comparacion por palabra completa.
+- **Filtros duros** (`eligibility.cjs`): postulante (ESAL colombiana; en Grants.gov se leen los tipos de postulante), territorio (Colombia, America Latina o convocatoria abierta; se descartan las de otros paises), plazo minimo para preparar la propuesta (`UCI_MIN_DAYS_TO_PREPARE`), monto dentro del rango si esta publicado, y exclusion de compras de bienes, obras o logistica.
+- **Fuentes con API**, consultadas primero:
+  - SECOP II (datos abiertos): procesos publicados, con fechas en hora de Bogota, categorias UNSPSC de servicios afines y enlace publico.
+  - Minciencias (plan ACTeI).
+  - TED: licitaciones europeas con lugar de ejecucion en Colombia (GIZ, AFD, embajadas).
+  - Portal de Financiacion y Licitaciones de la UE (Erasmus+, EuropeAid y otras convocatorias para America Latina).
+  - Banco Mundial: avisos de adquisiciones de proyectos en Colombia.
+  - Grants.gov: solo convocatorias abiertas a cualquier postulante o a organizaciones extranjeras.
+- **Catalogo persistente** (`catalog.cjs`): las oportunidades pertinentes se guardan en el estado y se reevaluan en cada ciclo hasta su cierre, aunque la fuente falle un dia.
+- **Publicacion diaria e historico** (`publication.cjs`): el listado se fija por dia de Bogota; ciclos posteriores del mismo dia retiran lo vencido y completan cupos. El historico acumula solo lo que llego a publicarse.
+- **Robustez**: reintentos ante errores de red y respuestas 429/5xx, informe por fuente en cada ciclo, y pruebas automaticas que el workflow ejecuta antes de publicar.
 
 ## Ejecucion
+
+### Pruebas (sin red)
+
+```bash
+npm run uci-agent:test
+```
+
+### Simulacion
+
+Consulta las fuentes y evalua, pero no envia correo, no genera paquetes ni guarda estado. Escribe el listado, el historico y un informe (`uci-cycle-report.json`, con viables y principales descartadas) en `automation/uci-agent/output/dry-run/`:
+
+```bash
+npm run uci-agent:dry-run
+```
 
 ### Una sola corrida
 
 ```bash
 npm run uci-agent:once
 ```
+
+Opciones adicionales de `node automation/uci-agent/index.cjs`:
+
+- `--refresh-today`: recalcula el listado del dia aunque ya exista uno publicado hoy.
+- `--reset-history`: reinicia el historico publico con el listado resultante. Usar solo por decision expresa; no borra la deduplicacion.
+- `--dry-run --output <carpeta>`: simulacion con salida en otra carpeta.
 
 ### Modo recurrente (constante)
 
@@ -44,19 +73,20 @@ Copiar `.env.uci-agent.example` y ajustar valores reales:
 - `UCI_NOTIFY_EMAIL=info@fundeter.org`
 - `UCI_MAIL_TRANSPORT=console|smtp|resend`
 - `SMTP_*` o `RESEND_*` segun transporte elegido
-- `UCI_SOURCE_IDS=usaid,ted-europa` (opcional para limitar fuentes)
-- `UCI_ALWAYS_INCLUDE_COLOMBIA=true` (por defecto activo: siempre incluye fuentes nacionales de Colombia en cada ciclo)
-- Rango objetivo configurable: `UCI_MIN_AMOUNT_USD=5000` y `UCI_MAX_AMOUNT_USD=5000000` (USD/EUR)
+- `UCI_SOURCE_IDS=secop-ii,ted-europa` (opcional para limitar fuentes)
+- `UCI_ALWAYS_INCLUDE_COLOMBIA=true` (siempre incluye fuentes nacionales de Colombia)
+- `UCI_MAX_DAYS_AHEAD=180` y `UCI_MIN_DAYS_TO_PREPARE=3`: ventana de fechas limite
+- `UCI_MIN_AMOUNT_USD=5000` y `UCI_MAX_AMOUNT_USD=5000000`: rango de monto en USD equivalentes
 
 ## Salidas
 
 - Paquetes generados: `automation/uci-agent/output/<anio>/<timestamp>_.../`
-  - `01_requisitos_convocatoria.md`
+  - `01_requisitos_convocatoria.md` (filtros, matriz y lineas de FUNDETER relacionadas)
   - `02_concept_note_fundeter.md`
   - `03_prompt_publicacion_bilingue.md`
-- Estado y deduplicacion: `automation/uci-agent/state/processed-opportunities.json`
-- Snapshot para web: `public/uci-opportunity.json` (consumido por la seccion Gestion-UCI con cobertura regional minima: USA + Europa + varias de Colombia, y un maximo de 10 oportunidades)
-- Historico para web: `public/uci-opportunity-history.json`. El panel recomendado rota diariamente con memoria de publicaciones anteriores; las oportunidades que salen del panel recomendado se marcan como archivadas y pasan al historico visible.
+- Estado: `automation/uci-agent/state/processed-opportunities.json` con la deduplicacion de notificaciones (`seen`), los ultimos 30 ciclos con informe por fuente (`scans`) y el catalogo de oportunidades abiertas (`catalog`).
+- Listado web: `public/uci-opportunity.json` (formato `version: 2`, hasta 10 oportunidades recomendadas, cupos minimos por region cuando hay viables y maximo 4 por fuente).
+- Historico web: `public/uci-opportunity-history.json` (`startedOn` indica desde cuando se acumula). Una oportunidad pasa a archivada cuando deja de figurar en el listado diario.
 
 ## Nota
 
@@ -70,15 +100,15 @@ El repositorio puede ejecutar este agente automaticamente con el workflow
 Resumen del flujo:
 
 1. Corre cada 6 horas en GitHub Actions y tambien permite ejecucion manual.
-2. Instala dependencias y ejecuta `npm run uci-agent:once`.
-3. Actualiza `public/uci-opportunity.json`.
-4. Mantiene la deduplicacion en `automation/uci-agent/state/processed-opportunities.json`.
+2. Instala dependencias, ejecuta `npm run uci-agent:test` y, si pasan, `npm run uci-agent:once`.
+3. Actualiza `public/uci-opportunity.json` y `public/uci-opportunity-history.json`.
+4. Mantiene estado, deduplicacion y catalogo en `automation/uci-agent/state/processed-opportunities.json`.
 5. Sube `automation/uci-agent/output/` como artefacto del workflow.
-6. Hace commit y push del snapshot publico y del estado para conservar historial operativo entre ciclos.
+6. Hace commit y push del listado, el historico y el estado.
 
 Configurar en GitHub:
 
-- Variables recomendadas: `UCI_MAIL_TRANSPORT`, `UCI_NOTIFY_EMAIL`, `UCI_SOURCE_IDS`
+- Variables recomendadas: `UCI_MAIL_TRANSPORT`, `UCI_NOTIFY_EMAIL`, `UCI_SOURCE_IDS`, `UCI_MIN_DAYS_TO_PREPARE`
 - Secrets SMTP: `SMTP_HOST`, `SMTP_PORT`, `SMTP_SECURE`, `SMTP_USER`, `SMTP_PASS`, `SMTP_FROM`
 - Secrets Resend: `RESEND_API_KEY`, `RESEND_FROM`
 

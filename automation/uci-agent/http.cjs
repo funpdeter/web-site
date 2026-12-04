@@ -105,11 +105,37 @@ function fetchText(url, options = {}) {
   });
 }
 
+// Reintenta errores de red y respuestas 429/5xx con espera creciente. Las APIs
+// publicas (Socrata, Grants.gov, TED, UE) fallan de forma intermitente.
+async function fetchTextWithRetry(url, options = {}, retryOptions = {}) {
+  const retries = Number.isFinite(retryOptions.retries) ? retryOptions.retries : 2;
+  const baseDelayMs = Number.isFinite(retryOptions.baseDelayMs) ? retryOptions.baseDelayMs : 800;
+  let lastError = null;
+  for (let attempt = 0; attempt <= retries; attempt += 1) {
+    try {
+      const response = await fetchText(url, options);
+      const retryable = response.status === 429 || response.status >= 500;
+      if (!retryable || attempt === retries) {
+        return response;
+      }
+      lastError = new Error(`HTTP ${response.status}`);
+    } catch (error) {
+      lastError = error;
+      if (attempt === retries) {
+        throw error;
+      }
+    }
+    await sleep(baseDelayMs * (attempt + 1));
+  }
+  throw lastError || new Error(`Request failed: ${url}`);
+}
+
 function sleep(ms) {
   return new Promise((resolve) => setTimeout(resolve, ms));
 }
 
 module.exports = {
+  fetchTextWithRetry,
   fetchText,
   sleep,
 };
