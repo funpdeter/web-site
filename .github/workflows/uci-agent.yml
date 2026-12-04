@@ -13,6 +13,7 @@ on:
       - "package.json"
       - "package-lock.json"
       - "automation/uci-agent/*.cjs"
+      - "automation/uci-agent/tests/*.cjs"
       - "automation/uci-agent/*.ps1"
       - "automation/uci-agent/README.md"
 
@@ -30,13 +31,14 @@ jobs:
     env:
       UCI_AGENT_ENABLED: "true"
       UCI_SCAN_INTERVAL_MINUTES: "360"
-      UCI_MAX_DAYS_AHEAD: ${{ vars.UCI_MAX_DAYS_AHEAD != '' && vars.UCI_MAX_DAYS_AHEAD || '120' }}
+      UCI_MAX_DAYS_AHEAD: ${{ vars.UCI_MAX_DAYS_AHEAD != '' && vars.UCI_MAX_DAYS_AHEAD || '180' }}
+      UCI_MIN_DAYS_TO_PREPARE: ${{ vars.UCI_MIN_DAYS_TO_PREPARE != '' && vars.UCI_MIN_DAYS_TO_PREPARE || '3' }}
       UCI_MIN_AMOUNT_USD: ${{ vars.UCI_MIN_AMOUNT_USD != '' && vars.UCI_MIN_AMOUNT_USD || '5000' }}
       UCI_MAX_AMOUNT_USD: ${{ vars.UCI_MAX_AMOUNT_USD != '' && vars.UCI_MAX_AMOUNT_USD || '5000000' }}
       UCI_COP_TO_USD_RATE: ${{ vars.UCI_COP_TO_USD_RATE != '' && vars.UCI_COP_TO_USD_RATE || '4000' }}
       UCI_EUR_TO_USD_RATE: ${{ vars.UCI_EUR_TO_USD_RATE != '' && vars.UCI_EUR_TO_USD_RATE || '1.08' }}
       UCI_MAX_LINKS_PER_SOURCE: ${{ vars.UCI_MAX_LINKS_PER_SOURCE != '' && vars.UCI_MAX_LINKS_PER_SOURCE || '8' }}
-      UCI_MAX_SOURCES_PER_CYCLE: ${{ vars.UCI_MAX_SOURCES_PER_CYCLE != '' && vars.UCI_MAX_SOURCES_PER_CYCLE || '20' }}
+      UCI_MAX_SOURCES_PER_CYCLE: ${{ vars.UCI_MAX_SOURCES_PER_CYCLE != '' && vars.UCI_MAX_SOURCES_PER_CYCLE || '30' }}
       UCI_ALWAYS_INCLUDE_COLOMBIA: ${{ vars.UCI_ALWAYS_INCLUDE_COLOMBIA != '' && vars.UCI_ALWAYS_INCLUDE_COLOMBIA || 'true' }}
       UCI_SOURCE_IDS: ${{ vars.UCI_SOURCE_IDS }}
       UCI_HTTP_TIMEOUT_MS: ${{ vars.UCI_HTTP_TIMEOUT_MS != '' && vars.UCI_HTTP_TIMEOUT_MS || '20000' }}
@@ -62,7 +64,7 @@ jobs:
       - name: Setup Node.js
         uses: actions/setup-node@v6
         with:
-          node-version: "20"
+          node-version: "22"
           cache: npm
 
       - name: Install dependencies
@@ -80,6 +82,10 @@ jobs:
           }
           EOF
           fi
+
+      # Si la logica de evaluacion o publicacion falla sus pruebas, no se publica nada.
+      - name: Test agent logic
+        run: npm run uci-agent:test
 
       - name: Run UCI agent
         run: npm run uci-agent:once

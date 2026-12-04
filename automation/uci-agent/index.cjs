@@ -39,9 +39,37 @@ function parseMode(args) {
   return "once";
 }
 
+function readOptionValue(args, name) {
+  const inline = args.find((arg) => arg.startsWith(`${name}=`));
+  if (inline) {
+    return inline.slice(name.length + 1);
+  }
+  const index = args.indexOf(name);
+  return index >= 0 && args[index + 1] && !args[index + 1].startsWith("--") ? args[index + 1] : "";
+}
+
+// Opciones de ejecucion:
+//   --dry-run         consulta fuentes y evalua, sin correo, sin paquetes y sin guardar estado.
+//                     Con --output escribe alli el listado, el historico y un informe; sin
+//                     --output no escribe archivos.
+//   --output <dir>    carpeta para el informe del ciclo (uci-cycle-report.json).
+//   --refresh-today   recalcula el listado del dia aunque ya exista uno publicado hoy.
+//   --reset-history   reinicia el historico publico con el listado resultante.
+function parseRunOptions(args) {
+  const outputDir = readOptionValue(args, "--output");
+  return {
+    dryRun: args.includes("--dry-run"),
+    forceRefresh: args.includes("--refresh-today"),
+    resetHistory: args.includes("--reset-history"),
+    outputDir: outputDir ? path.resolve(process.cwd(), outputDir) : "",
+  };
+}
+
+const runOptions = parseRunOptions(process.argv.slice(2));
+
 async function runOnce() {
   try {
-    const result = await runAgentCycle(config, logger);
+    const result = await runAgentCycle(config, logger, runOptions);
     logger.info("Resumen del ciclo UCI-F.", result);
   } catch (error) {
     logger.error("Ejecucion fallida del agente UCI-F.", { error: error.message });

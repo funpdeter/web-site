@@ -1,6 +1,7 @@
 const fs = require("fs");
+const path = require("path");
 const { SOURCE_CATALOG, DISCOVERY_KEYWORDS, OPPORTUNITY_URL_HINTS } = require("./sources.cjs");
-const { fetchText, sleep } = require("./http.cjs");
+const { fetchText, fetchTextWithRetry, sleep } = require("./http.cjs");
 const {
   stripHtml,
   extractTitle,
@@ -12,7 +13,7 @@ const {
   hashString,
 } = require("./parsers.cjs");
 const { repairText } = require("./text.cjs");
-const { evaluateFilters, evaluateMatrix, isViable } = require("./eligibility.cjs");
+const { evaluateOpportunity } = require("./eligibility.cjs");
 const { loadState, saveState, hasSeen, markSeen } = require("./state.cjs");
 const {
   writeOpportunityPackage,
@@ -20,37 +21,73 @@ const {
   writePublicOpportunityHistory,
 } = require("./generator.cjs");
 const { sendOpportunityEmail } = require("./mailer.cjs");
+const {
+  readJsonFile,
+  inferOpportunityRegion,
+  rankCandidates,
+  buildPublicSnapshot,
+  buildPublicHistory,
+} = require("./publication.cjs");
+const { mergeIntoCatalog, pruneCatalog, listCatalogOpportunities } = require("./catalog.cjs");
+const { scanEuFundingTendersConnector, scanWorldBankConnector } = require("./connectors-intl.cjs");
 
+const AGENT_VERSION = "2.0.0";
 const TED_API_URL = "https://api.ted.europa.eu/v3/notices/search";
 const SECOP_OPEN_DATA_URL = "https://www.datos.gov.co/resource/p6dx-8zbt.json";
 const MINCIENCIAS_ACTEI_PLAN_URL =
   "https://minciencias.gov.co/plan-convocatorias-actei-2025-2026-0";
-const SNAPSHOT_TARGET_REGIONS = ["COLOMBIA", "USA", "EUROPA"];
-const MAX_PUBLISHED_OPPORTUNITIES = 10;
-const MAX_HISTORY_OPPORTUNITIES = 250;
-const PUBLICATION_TIME_ZONE = "America/Bogota";
-const MIN_REGION_QUOTAS = {
-  COLOMBIA: 3,
-  USA: 1,
-  EUROPA: 1,
-};
-const MIN_SOURCE_QUOTAS = {
-  minciencias: 2,
-};
-const USA_REGION_HINTS = ["usaid", "grants.gov", "united states"];
-const EUROPE_REGION_HINTS = ["ted-europa", "europeaid", "europe", "europa", "ted.europa.eu"];
-const COLOMBIA_REGION_HINTS = [
-  "secop",
-  "apc-colombia",
-  "minciencias",
-  "mintic",
-  "minambiente",
-  "prosperidadsocial",
-  "sgr",
-  "findeter",
-  "gov.co",
-  "colombia",
+// SECOP publica fechas en hora local de Colombia sin zona horaria.
+const BOGOTA_UTC_OFFSET = "-05:00";
+// Familias UNSPSC de servicios afines a FUNDETER: agro (70), ambiente (77), gestion y
+// consultoria (80), ingenieria, investigacion y TIC (81), comunicacion (82),
+// educacion y formacion (86) y servicios comunitarios y sociales (93).
+const SECOP_SERVICE_CATEGORY_PREFIXES = ["V1.70", "V1.77", "V1.80", "V1.81", "V1.82", "V1.86", "V1.93"];
+const SECOP_TEXT_HINTS = [
+  "EDUCA",
+  "FORMACI",
+  "CAPACITACI",
+  "PLAN DE DESARROLLO",
+  "ORDENAMIENTO TERRITORIAL",
+  "COMUNIDAD",
+  "COMUNITARI",
+  "GESTION DEL RIESGO",
+  "GESTIÓN DEL RIESGO",
+  "CAMBIO CLIM",
+  "AMBIENTAL",
+  "INNOVACI",
+  "TECNOLOG",
+  "TRANSFORMACI",
+  "AGROPECUARI",
+  "ENERG",
+  "POBLACI",
+  "VICTIMAS",
+  "VÍCTIMAS",
+  "JOVENES",
+  "JÓVENES",
+  "MUJERES",
 ];
+// Agencias de EE. UU. con programas de cooperacion abiertos a organizaciones extranjeras.
+// Las agencias domesticas (NSF, NASA, HHS, HUD, USDA-NIFA...) se excluyen aunque admitan
+// socios extranjeros en casos puntuales.
+const INTERNATIONAL_US_AGENCY_PREFIXES = ["IAF", "USAID", "MCC", "DOL-ILAB", "USDA-FAS", "PC", "DOI-FWS"];
+// En el Departamento de Estado el sufijo indica oficina o embajada: se aceptan las
+// oficinas globales o del hemisferio occidental y la embajada en Colombia.
+const STATE_DEPARTMENT_COMPATIBLE_UNITS = [
+  "COL",
+  "WHA",
+  "DRL",
+  "ECA",
+  "INL",
+  "PRM",
+  "OES",
+  "GTIP",
+  "GHSD",
+  "ENR",
+  "GEC",
+  "CDP",
+];
+const FOREIGN_MENTION = /\b(foreign|non-u\.?s\.?|international organi[sz]ations?|non-governmental organi[sz]ations?|ngos?)\b/i;
+const NEGATIVE_ELIGIBILITY = /\b(not eligible|ineligible|are not|is not|may not|cannot|can not|excluded|not allowed|no foreign)\b/i;
 
 const TEXT_KEYWORDS = [
   "convocatoria",
@@ -537,510 +574,17 @@ function extractTedAmount(xmlBody, config) {
   };
 }
 
-function inferOpportunityRegion(opportunity) {
-  if (String(opportunity.sourceTier || "").toLowerCase() === "nacional") {
-    return "COLOMBIA";
-  }
-  const blob = normalize(
-    `${opportunity.sourceId} ${opportunity.sourceName} ${opportunity.sourceTier || ""} ${opportunity.url || ""}`
-  );
-  if (COLOMBIA_REGION_HINTS.some((hint) => blob.includes(hint))) {
-    return "COLOMBIA";
-  }
-  if (USA_REGION_HINTS.some((hint) => blob.includes(hint))) {
-    return "USA";
-  }
-  if (EUROPE_REGION_HINTS.some((hint) => blob.includes(hint))) {
-    return "EUROPA";
-  }
-  return "INTERNACIONAL";
-}
-
-function rankSnapshotCandidates(candidates) {
-  return candidates.slice().sort((a, b) => {
-    if (a.viable !== b.viable) {
-      return a.viable ? -1 : 1;
-    }
-    const amountEligibleA = Boolean(a.evaluation?.filters?.amountEligible);
-    const amountEligibleB = Boolean(b.evaluation?.filters?.amountEligible);
-    if (amountEligibleA !== amountEligibleB) {
-      return amountEligibleA ? -1 : 1;
-    }
-    const scoreA = a.evaluation?.matrix?.total || 0;
-    const scoreB = b.evaluation?.matrix?.total || 0;
-    if (scoreA !== scoreB) {
-      return scoreB - scoreA;
-    }
-    const amountA = Number(a.opportunity?.detectedAmount || a.opportunity?.amountUsd || 0);
-    const amountB = Number(b.opportunity?.detectedAmount || b.opportunity?.amountUsd || 0);
-    return amountB - amountA;
-  });
-}
-
-function toPublicOpportunityRecord(candidate) {
-  const hasDetectedAmount =
-    candidate.opportunity.detectedAmount !== null &&
-    candidate.opportunity.detectedAmount !== undefined;
-  const amountDetected = hasDetectedAmount ? Number(candidate.opportunity.detectedAmount) : NaN;
-  const hasAmountUsd =
-    candidate.opportunity.amountUsd !== null && candidate.opportunity.amountUsd !== undefined;
-  const amountUsd = hasAmountUsd ? Number(candidate.opportunity.amountUsd) : NaN;
-  const detectedCurrency = String(candidate.opportunity.detectedCurrency || "").toUpperCase();
-  const normalizedCurrency =
-    detectedCurrency || (Number.isFinite(amountUsd) ? "USD" : "");
-
-  return {
-    id: candidate.opportunity.id,
-    sourceId: candidate.opportunity.sourceId,
-    title: repairText(candidate.opportunity.title),
-    source: repairText(candidate.opportunity.sourceName),
-    sourceTier: candidate.opportunity.sourceTier,
-    region: inferOpportunityRegion(candidate.opportunity),
-    deadline: candidate.opportunity.deadlineIso,
-    amount: Number.isFinite(amountDetected)
-      ? amountDetected
-      : Number.isFinite(amountUsd)
-      ? amountUsd
-      : null,
-    currency: normalizedCurrency,
-    amountUsd: Number.isFinite(amountUsd) ? amountUsd : null,
-    scoreTotal: candidate.evaluation.matrix.total,
-    recommendation: candidate.evaluation.matrix.recommendation,
-    isViable: candidate.viable,
-    url: candidate.opportunity.url,
-    publicationNumber: candidate.opportunity.publicationNumber || null,
-  };
-}
-
-function toPublicSnapshotOpportunity(candidate) {
-  return toPublicOpportunityRecord(candidate);
-}
-
-function getPublicOpportunityKey(record) {
-  if (!record || typeof record !== "object") {
-    return "";
-  }
-  return String(
-    record.id ||
-      record.publicationNumber ||
-      record.url ||
-      `${record.source || ""}|${record.title || ""}`
-  ).trim();
-}
-
-function readPublicOpportunityHistory(filePath) {
-  try {
-    if (!fs.existsSync(filePath)) {
-      return null;
-    }
-    const raw = fs.readFileSync(filePath, "utf-8");
-    return JSON.parse(raw);
-  } catch (_error) {
-    return null;
-  }
-}
-
-function readPublicOpportunitySnapshot(filePath) {
-  try {
-    if (!fs.existsSync(filePath)) {
-      return null;
-    }
-    const raw = fs.readFileSync(filePath, "utf-8");
-    return JSON.parse(raw);
-  } catch (_error) {
-    return null;
-  }
-}
-
-function getPublicationDateKey(value) {
-  if (!value) {
-    return "";
-  }
-  const date = new Date(value);
-  if (Number.isNaN(date.getTime())) {
-    return "";
-  }
-
-  try {
-    return new Intl.DateTimeFormat("en-CA", {
-      timeZone: PUBLICATION_TIME_ZONE,
-      year: "numeric",
-      month: "2-digit",
-      day: "2-digit",
-    }).format(date);
-  } catch (_error) {
-    return date.toISOString().slice(0, 10);
-  }
-}
-
-function getSafeTimestamp(value) {
-  if (!value) {
-    return 0;
-  }
-  const timestamp = new Date(value).getTime();
-  return Number.isFinite(timestamp) ? timestamp : 0;
-}
-
-function buildPublicationMemory(previousHistory, previousSnapshot) {
-  const memory = new Map();
-  const historyRecords = Array.isArray(previousHistory?.opportunities)
-    ? previousHistory.opportunities
-    : [];
-  const snapshotRecords = Array.isArray(previousSnapshot?.opportunities)
-    ? previousSnapshot.opportunities
-    : [];
-
-  for (const record of historyRecords) {
-    const key = getPublicOpportunityKey(record);
-    if (!key) {
-      continue;
-    }
-    memory.set(key, {
-      firstSeenAt: record.firstSeenAt || record.lastPublishedAt || record.lastSeenAt || null,
-      lastSeenAt: record.lastSeenAt || record.lastPublishedAt || null,
-      lastPublishedAt: record.lastPublishedAt || record.lastSeenAt || record.firstSeenAt || null,
-      publishCount: Number(record.publishCount || 0),
-    });
-  }
-
-  for (const record of snapshotRecords) {
-    const key = getPublicOpportunityKey(record);
-    if (!key) {
-      continue;
-    }
-    const publishedAt =
-      record.lastPublishedAt ||
-      previousSnapshot?.updatedAt ||
-      record.lastSeenAt ||
-      record.firstSeenAt ||
-      null;
-    const previous = memory.get(key);
-    memory.set(key, {
-      firstSeenAt: previous?.firstSeenAt || record.firstSeenAt || publishedAt,
-      lastSeenAt: record.lastSeenAt || previous?.lastSeenAt || publishedAt,
-      lastPublishedAt: publishedAt || previous?.lastPublishedAt || null,
-      publishCount: Math.max(Number(previous?.publishCount || 0), 1),
-    });
-  }
-
-  return memory;
-}
-
-function orderCandidatesForDailyPublication(candidates, historyFilePath, previousSnapshot, updatedAt) {
-  const previousHistory = readPublicOpportunityHistory(historyFilePath);
-  const publicationMemory = buildPublicationMemory(previousHistory, previousSnapshot);
-  const todayKey = getPublicationDateKey(updatedAt);
-
-  return rankSnapshotCandidates(candidates)
-    .map((candidate, rankIndex) => {
-      const record = toPublicOpportunityRecord(candidate);
-      const key = getPublicOpportunityKey(record);
-      const memory = publicationMemory.get(key);
-      const lastPublishedAt = memory?.lastPublishedAt || "";
-      const lastPublishedDate = getPublicationDateKey(lastPublishedAt);
-      const publishedToday = Boolean(lastPublishedDate && lastPublishedDate === todayKey);
-      const dailySeed = parseInt(hashString(`${todayKey}|${key || rankIndex}`).slice(1), 16);
-
-      return {
-        candidate,
-        key,
-        rankIndex,
-        publishedToday,
-        publishCount: Number(memory?.publishCount || 0),
-        lastPublishedAt,
-        lastPublishedTimestamp: getSafeTimestamp(lastPublishedAt),
-        dailySeed: Number.isFinite(dailySeed) ? dailySeed : rankIndex,
-      };
-    })
-    .sort((a, b) => {
-      if (a.publishedToday !== b.publishedToday) {
-        return a.publishedToday ? 1 : -1;
-      }
-      if (a.publishCount !== b.publishCount) {
-        return a.publishCount - b.publishCount;
-      }
-      if (a.lastPublishedTimestamp !== b.lastPublishedTimestamp) {
-        return a.lastPublishedTimestamp - b.lastPublishedTimestamp;
-      }
-      if (a.dailySeed !== b.dailySeed) {
-        return a.dailySeed - b.dailySeed;
-      }
-      return a.rankIndex - b.rankIndex;
-    })
-    .map((item) => item.candidate);
-}
-
-function shouldReuseSnapshotForPublicationDay(previousSnapshot, updatedAt) {
-  const previousOpportunities = Array.isArray(previousSnapshot?.opportunities)
-    ? previousSnapshot.opportunities
-    : [];
-  if (!previousOpportunities.length) {
-    return false;
-  }
-
-  const previousDateKey = getPublicationDateKey(previousSnapshot?.updatedAt);
-  const currentDateKey = getPublicationDateKey(updatedAt);
-  return Boolean(previousDateKey && currentDateKey && previousDateKey === currentDateKey);
-}
-
-function buildPublicSnapshot(candidates, historyFilePath, previousSnapshot) {
-  const updatedAt = new Date().toISOString();
-  if (shouldReuseSnapshotForPublicationDay(previousSnapshot, updatedAt)) {
-    return {
-      ...previousSnapshot,
-      updatedAt,
-      reusedForPublicationDay: true,
-      message:
-        previousSnapshot.message ||
-        "Oportunidades conservadas para mantener estable el panel diario.",
-    };
-  }
-
-  if (!Array.isArray(candidates) || !candidates.length) {
-    return {
-      hasOpportunities: false,
-      updatedAt,
-      opportunities: [],
-      message: "No se encontraron oportunidades evaluadas en este ciclo.",
-    };
-  }
-
-  const ranked = orderCandidatesForDailyPublication(
-    candidates,
-    historyFilePath,
-    previousSnapshot,
-    updatedAt
-  );
-  const selected = [];
-  const usedIds = new Set();
-  const selectedByRegion = {};
-  const selectedBySource = {};
-
-  for (const targetRegion of SNAPSHOT_TARGET_REGIONS) {
-    const quota = Number(MIN_REGION_QUOTAS[targetRegion] || 0);
-    if (quota <= 0) {
-      continue;
-    }
-    if (selected.length >= MAX_PUBLISHED_OPPORTUNITIES) {
-      break;
-    }
-    const regionalPool = ranked.filter(
-      (candidate) =>
-        inferOpportunityRegion(candidate.opportunity) === targetRegion &&
-        !usedIds.has(candidate.opportunity.id)
-    );
-    for (const hit of regionalPool) {
-      if (selected.length >= MAX_PUBLISHED_OPPORTUNITIES) {
-        break;
-      }
-      const currentCount = Number(selectedByRegion[targetRegion] || 0);
-      if (currentCount >= quota) {
-        break;
-      }
-      selected.push(hit);
-      usedIds.add(hit.opportunity.id);
-      selectedByRegion[targetRegion] = currentCount + 1;
-      const sourceId = String(hit.opportunity.sourceId || "").toLowerCase();
-      selectedBySource[sourceId] = Number(selectedBySource[sourceId] || 0) + 1;
-    }
-  }
-
-  for (const sourceId of Object.keys(MIN_SOURCE_QUOTAS)) {
-    const quota = Number(MIN_SOURCE_QUOTAS[sourceId] || 0);
-    if (quota <= 0 || selected.length >= MAX_PUBLISHED_OPPORTUNITIES) {
-      continue;
-    }
-    const sourcePool = ranked.filter(
-      (candidate) =>
-        String(candidate.opportunity.sourceId || "").toLowerCase() === sourceId &&
-        !usedIds.has(candidate.opportunity.id)
-    );
-    for (const hit of sourcePool) {
-      if (selected.length >= MAX_PUBLISHED_OPPORTUNITIES) {
-        break;
-      }
-      const currentCount = Number(selectedBySource[sourceId] || 0);
-      if (currentCount >= quota) {
-        break;
-      }
-      selected.push(hit);
-      usedIds.add(hit.opportunity.id);
-      selectedBySource[sourceId] = currentCount + 1;
-      const region = inferOpportunityRegion(hit.opportunity);
-      selectedByRegion[region] = Number(selectedByRegion[region] || 0) + 1;
-    }
-  }
-
-  for (const candidate of ranked) {
-    if (selected.length >= MAX_PUBLISHED_OPPORTUNITIES) {
-      break;
-    }
-    if (usedIds.has(candidate.opportunity.id)) {
-      continue;
-    }
-    selected.push(candidate);
-    usedIds.add(candidate.opportunity.id);
-    const region = inferOpportunityRegion(candidate.opportunity);
-    selectedByRegion[region] = Number(selectedByRegion[region] || 0) + 1;
-    const sourceId = String(candidate.opportunity.sourceId || "").toLowerCase();
-    selectedBySource[sourceId] = Number(selectedBySource[sourceId] || 0) + 1;
-  }
-
-  const regionSummary = SNAPSHOT_TARGET_REGIONS.map((region) => {
-    const count = Number(selectedByRegion[region] || 0);
-    return `${region}: ${count}`;
-  }).join(" | ");
-
-  return {
-    hasOpportunities: selected.length > 0,
-    updatedAt,
-    opportunities: selected.map(toPublicSnapshotOpportunity),
-    message:
-      selected.length > 0
-        ? `Oportunidades detectadas por el agente UCI-F y evaluadas con matriz de elegibilidad. ${regionSummary}`
-        : "No se encontraron oportunidades evaluadas en este ciclo.",
-  };
-}
-
-function buildPublicHistory(candidates, historyFilePath, currentSnapshot, previousSnapshot) {
-  const updatedAt = new Date().toISOString();
-  const previousHistory = readPublicOpportunityHistory(historyFilePath);
-  const previousRecords = Array.isArray(previousHistory?.opportunities)
-    ? previousHistory.opportunities
-    : [];
-  const currentRecords = Array.isArray(currentSnapshot?.opportunities)
-    ? currentSnapshot.opportunities
-    : [];
-  const previousSnapshotRecords = Array.isArray(previousSnapshot?.opportunities)
-    ? previousSnapshot.opportunities
-    : [];
-  const merged = new Map();
-  const currentPublishedKeys = new Set(
-    currentRecords.map(getPublicOpportunityKey).filter(Boolean)
-  );
-
-  for (const record of previousRecords) {
-    const key = getPublicOpportunityKey(record);
-    if (!key) {
-      continue;
-    }
-    merged.set(key, {
-      ...record,
-      title: repairText(record.title),
-      source: repairText(record.source),
-      firstSeenAt: record.firstSeenAt || record.lastSeenAt || record.updatedAt || updatedAt,
-      lastSeenAt: record.lastSeenAt || record.updatedAt || updatedAt,
-      lastPublishedAt: record.lastPublishedAt || record.lastSeenAt || record.updatedAt || updatedAt,
-      publishCount: Number(record.publishCount || 0),
-      isArchived: record.isArchived !== undefined ? Boolean(record.isArchived) : true,
-    });
-  }
-
-  const ranked = rankSnapshotCandidates(candidates);
-
-  for (const candidate of ranked) {
-    const record = toPublicOpportunityRecord(candidate);
-    const key = getPublicOpportunityKey(record);
-    if (!key) {
-      continue;
-    }
-    const previousRecord = merged.get(key);
-    merged.set(key, {
-      ...previousRecord,
-      ...record,
-      firstSeenAt: previousRecord?.firstSeenAt || updatedAt,
-      lastSeenAt: updatedAt,
-      lastPublishedAt: previousRecord?.lastPublishedAt || null,
-      publishCount: Number(previousRecord?.publishCount || 0),
-      isArchived: true,
-    });
-  }
-
-  for (const record of previousSnapshotRecords) {
-    const key = getPublicOpportunityKey(record);
-    if (!key) {
-      continue;
-    }
-    const previousRecord = merged.get(key);
-    const snapshotPublishedAt =
-      record.lastPublishedAt ||
-      previousSnapshot?.updatedAt ||
-      previousRecord?.lastPublishedAt ||
-      updatedAt;
-    merged.set(key, {
-      ...previousRecord,
-      ...record,
-      title: repairText(record.title),
-      source: repairText(record.source),
-      firstSeenAt: previousRecord?.firstSeenAt || record.firstSeenAt || snapshotPublishedAt,
-      lastSeenAt: previousRecord?.lastSeenAt || record.lastSeenAt || snapshotPublishedAt,
-      lastPublishedAt: previousRecord?.lastPublishedAt || snapshotPublishedAt,
-      publishCount: Math.max(Number(previousRecord?.publishCount || 0), 1),
-      isArchived: true,
-    });
-  }
-
-  for (const record of currentRecords) {
-    const key = getPublicOpportunityKey(record);
-    if (!key) {
-      continue;
-    }
-    const previousRecord = merged.get(key);
-    merged.set(key, {
-      ...previousRecord,
-      ...record,
-      title: repairText(record.title),
-      source: repairText(record.source),
-      firstSeenAt: previousRecord?.firstSeenAt || record.firstSeenAt || updatedAt,
-      lastSeenAt: updatedAt,
-      lastPublishedAt: updatedAt,
-      publishCount: Number(previousRecord?.publishCount || 0) + 1,
-      isArchived: false,
-    });
-  }
-
-  const opportunities = Array.from(merged.values())
-    .map((record) => {
-      const key = getPublicOpportunityKey(record);
-      return {
-        ...record,
-        isArchived: !currentPublishedKeys.has(key),
-      };
-    })
-    .sort((a, b) => {
-      const lastSeenA = new Date(a.lastSeenAt || a.firstSeenAt || 0).getTime();
-      const lastSeenB = new Date(b.lastSeenAt || b.firstSeenAt || 0).getTime();
-      if (lastSeenA !== lastSeenB) {
-        return lastSeenB - lastSeenA;
-      }
-      const firstSeenA = new Date(a.firstSeenAt || 0).getTime();
-      const firstSeenB = new Date(b.firstSeenAt || 0).getTime();
-      return firstSeenB - firstSeenA;
-    })
-    .slice(0, MAX_HISTORY_OPPORTUNITIES);
-
-  const archivedCount = opportunities.filter((record) => record.isArchived).length;
-
-  return {
-    hasOpportunities: opportunities.length > 0,
-    updatedAt,
-    opportunities,
-    message:
-      opportunities.length > 0
-        ? `Historico acumulado del agente UCI-F. Total: ${opportunities.length} | Archivadas: ${archivedCount}`
-        : "Aun no hay historico de oportunidades publicado.",
-  };
-}
-
 async function fetchGrantsGovSearch(keyword, rows, config, logger) {
   try {
     const payload = JSON.stringify({
       keyword,
       rows,
       oppStatuses: "forecasted|posted",
+      // 99 = sin restriccion de postulante; 25 = otros (suele incluir organizaciones extranjeras).
+      eligibilities: "99|25",
       sortBy: "",
     });
-    const response = await fetchText("https://api.grants.gov/v1/api/search2", {
+    const response = await fetchTextWithRetry("https://api.grants.gov/v1/api/search2", {
       timeoutMs: config.timeoutMs,
       userAgent: config.userAgent,
       method: "POST",
@@ -1062,7 +606,7 @@ async function fetchGrantsGovSearch(keyword, rows, config, logger) {
 async function fetchGrantsGovDetail(opportunityId, config, logger) {
   try {
     const payload = JSON.stringify({ opportunityId: Number(opportunityId) });
-    const response = await fetchText("https://api.grants.gov/v1/api/fetchOpportunity", {
+    const response = await fetchTextWithRetry("https://api.grants.gov/v1/api/fetchOpportunity", {
       timeoutMs: config.timeoutMs,
       userAgent: config.userAgent,
       method: "POST",
@@ -1081,80 +625,83 @@ async function fetchGrantsGovDetail(opportunityId, config, logger) {
   }
 }
 
+function isInternationalUsAgency(agencyCode) {
+  const code = String(agencyCode || "").toUpperCase();
+  if (code === "DOS" || code.startsWith("DOS-")) {
+    return STATE_DEPARTMENT_COMPATIBLE_UNITS.includes(code.slice(4));
+  }
+  return INTERNATIONAL_US_AGENCY_PREFIXES.some((prefix) => code === prefix || code.startsWith(`${prefix}-`));
+}
+
+// Una convocatoria de EE. UU. se considera abierta a FUNDETER si la publica una agencia
+// de cooperacion compatible y su texto de elegibilidad no excluye a los extranjeros.
+function isGrantsGovOpenToForeign(agencyCode, eligibilityText) {
+  const sentences = String(eligibilityText || "").split(/(?<=[.;])\s+/);
+  const excludesForeign = sentences.some(
+    (sentence) => FOREIGN_MENTION.test(sentence) && NEGATIVE_ELIGIBILITY.test(sentence)
+  );
+  return !excludesForeign && isInternationalUsAgency(agencyCode);
+}
+
 async function scanGrantsGovConnector(source, config, logger) {
   const keywords = Array.isArray(source.connectorKeywords) && source.connectorKeywords.length
     ? source.connectorKeywords
-    : ["community development", "education", "social", "climate"];
+    : ["Colombia", "Latin America", "community development", "education"];
   const hitsById = new Map();
 
-  for (const keyword of keywords.slice(0, 6)) {
-    const hits = await fetchGrantsGovSearch(keyword, config.maxLinksPerSource, config, logger);
+  for (const keyword of keywords.slice(0, 10)) {
+    const hits = await fetchGrantsGovSearch(keyword, 25, config, logger);
     for (const hit of hits) {
-      if (!hit?.id) {
-        continue;
-      }
-      if (!hitsById.has(String(hit.id))) {
+      if (hit?.id && !hitsById.has(String(hit.id))) {
         hitsById.set(String(hit.id), hit);
       }
     }
     await sleep(180);
   }
 
-  const selectedHits = Array.from(hitsById.values()).slice(0, config.maxLinksPerSource * 2);
+  // Solo se consulta el detalle de las que cierran dentro de la ventana de analisis.
+  const selectedHits = Array.from(hitsById.values())
+    .filter((hit) => withinWindow(parseUsDateToIso(hit.closeDate), config.maxDaysAhead))
+    .slice(0, 40);
   const opportunities = [];
 
   for (const hit of selectedHits) {
     const detail = await fetchGrantsGovDetail(hit.id, config, logger);
     const synopsis = detail?.synopsis || {};
-
-    const deadlineIso =
-      parseUsDateToIso(hit.closeDate) ||
-      parseUsDateToIso(synopsis.closeDate) ||
-      parseUsDateToIso(hit.openDate) ||
-      parseUsDateToIso(synopsis.openDate);
-
-    if (!withinWindow(deadlineIso, config.maxDaysAhead)) {
-      continue;
-    }
-
-    const summarySource =
-      synopsis.synopsisDesc ||
-      synopsis.fundingDesc ||
-      synopsis.applicantEligibilityDesc ||
-      hit.title ||
-      "";
+    const deadlineIso = parseUsDateToIso(hit.closeDate);
     const title = repairText(hit.title || `Opportunity ${hit.id}`);
-    const detailsText = [
-      title,
-      synopsis.synopsisDesc,
-      synopsis.fundingDesc,
-      synopsis.applicantEligibilityDesc,
-      synopsis.agencyName,
-      synopsis.oppCategoryDesc,
-    ]
+    const eligibilityText = repairText(stripHtml(String(synopsis.applicantEligibilityDesc || "")));
+    const synopsisText = repairText(stripHtml(String(synopsis.synopsisDesc || "")));
+    const agencyCode = String(hit.agencyCode || synopsis.agencyCode || "");
+    const applicantTypeIds = Array.isArray(synopsis.applicantTypes)
+      ? synopsis.applicantTypes.map((type) => String(type?.id || "")).filter(Boolean)
+      : [];
+    const detailsText = [title, synopsisText, synopsis.agencyName, synopsis.fundingDescLinkDesc]
       .filter(Boolean)
-      .map((item) => repairText(item))
-      .join(" ");
-
+      .join(" ")
+      .slice(0, 12000);
     const awardCeiling = toAmount(synopsis.awardCeiling);
-    const summary = summarizeText(repairText(summarySource), 640);
 
     opportunities.push({
       id: hashString(`grantsgov|${hit.id}`),
       sourceId: source.id,
       sourceName: source.name,
       sourceTier: source.tier,
+      region: source.region || "USA",
+      kind: "grant",
       url: `https://www.grants.gov/search-results-detail/${hit.id}`,
       title,
-      summary,
+      summary: summarizeText(synopsisText || title, 640),
       detailsText,
+      eligibilityText,
       deadlineIso,
-      amountUsd:
-        awardCeiling ||
-        toAmount(synopsis.estimatedTotalProgramFunding) ||
-        toAmount(hit.awardCeiling),
+      amountUsd: awardCeiling || toAmount(synopsis.awardFloor) || null,
       detectedAmount: awardCeiling,
       detectedCurrency: "USD",
+      publicationNumber: String(hit.number || detail?.opportunityNumber || hit.id),
+      applicantTypeIds,
+      openToForeignApplicants: isGrantsGovOpenToForeign(agencyCode, eligibilityText),
+      refreshable: true,
       discoveredAt: new Date().toISOString(),
     });
     await sleep(120);
@@ -1162,37 +709,97 @@ async function scanGrantsGovConnector(source, config, logger) {
 
   logger.info("Conector Grants.gov procesado.", {
     source: source.name,
-    searchedHits: selectedHits.length,
+    searchedHits: hitsById.size,
+    detailed: selectedHits.length,
     opportunities: opportunities.length,
   });
   return opportunities;
 }
 
+function formatBogotaLocal(date) {
+  const parts = new Intl.DateTimeFormat("en-CA", {
+    timeZone: "America/Bogota",
+    year: "numeric",
+    month: "2-digit",
+    day: "2-digit",
+    hour: "2-digit",
+    minute: "2-digit",
+    second: "2-digit",
+    hourCycle: "h23",
+  })
+    .formatToParts(date)
+    .reduce((acc, part) => ({ ...acc, [part.type]: part.value }), {});
+  return `${parts.year}-${parts.month}-${parts.day}T${parts.hour}:${parts.minute}:${parts.second}.000`;
+}
+
+function parseBogotaLocalDateTime(value) {
+  if (!value) {
+    return null;
+  }
+  const raw = String(value).trim();
+  const withZone = /([zZ]|[+-]\d{2}:?\d{2})$/.test(raw) ? raw : `${raw}${BOGOTA_UTC_OFFSET}`;
+  const date = new Date(withZone);
+  return Number.isNaN(date.getTime()) ? null : date.toISOString();
+}
+
+function escapeSoql(value) {
+  return String(value).replace(/'/g, "''");
+}
+
+function buildSecopWhereClause(config, now = new Date()) {
+  const minDays = Number.isFinite(Number(config.minDaysToPrepare)) ? Number(config.minDaysToPrepare) : 3;
+  const from = formatBogotaLocal(new Date(now.getTime() + minDays * 86400000));
+  const to = formatBogotaLocal(new Date(now.getTime() + config.maxDaysAhead * 86400000));
+  const minCop = Math.round(config.minAmountUsd * config.copToUsdRate);
+  const maxCop = Math.round(config.maxAmountUsd * config.copToUsdRate);
+  const categoryClause = SECOP_SERVICE_CATEGORY_PREFIXES.map(
+    (prefix) => `codigo_principal_de_categoria like '${escapeSoql(prefix)}%'`
+  ).join(" OR ");
+  const textClause = SECOP_TEXT_HINTS.map(
+    (hint) => `upper(descripci_n_del_procedimiento) like '%${escapeSoql(hint)}%'`
+  ).join(" OR ");
+
+  return [
+    "estado_de_apertura_del_proceso='Abierto'",
+    "estado_del_procedimiento='Publicado'",
+    `fecha_de_recepcion_de >= '${from}'`,
+    `fecha_de_recepcion_de <= '${to}'`,
+    `precio_base >= ${minCop}`,
+    `precio_base <= ${maxCop}`,
+    `(${categoryClause} OR ${textClause})`,
+  ].join(" AND ");
+}
+
 async function fetchSecopOpenDataRecords(limit, config, logger) {
-  const todayStart = `${new Date().toISOString().slice(0, 10)}T00:00:00.000`;
-  const select =
-    "entidad,nombre_del_procedimiento,descripci_n_del_procedimiento,estado_de_apertura_del_proceso,fecha_de_recepcion_de,precio_base,urlproceso,departamento_entidad,ciudad_entidad";
-  const where = `estado_de_apertura_del_proceso='Abierto' AND fecha_de_recepcion_de >= '${todayStart}'`;
-  const order = "fecha_de_recepcion_de ASC";
+  const select = [
+    "entidad",
+    "nombre_del_procedimiento",
+    "descripci_n_del_procedimiento",
+    "modalidad_de_contratacion",
+    "tipo_de_contrato",
+    "codigo_principal_de_categoria",
+    "fecha_de_recepcion_de",
+    "precio_base",
+    "urlproceso",
+    "departamento_entidad",
+    "ciudad_entidad",
+    "id_del_proceso",
+  ].join(",");
   const requestUrl =
     `${SECOP_OPEN_DATA_URL}?` +
     `$select=${encodeURIComponent(select)}` +
-    `&$where=${encodeURIComponent(where)}` +
-    `&$order=${encodeURIComponent(order)}` +
+    `&$where=${encodeURIComponent(buildSecopWhereClause(config))}` +
+    `&$order=${encodeURIComponent("fecha_de_recepcion_de ASC")}` +
     `&$limit=${encodeURIComponent(String(limit))}`;
 
   try {
-    const response = await fetchText(requestUrl, {
+    const response = await fetchTextWithRetry(requestUrl, {
       timeoutMs: config.timeoutMs,
       userAgent: config.userAgent,
-      headers: {
-        Accept: "application/json",
-      },
+      headers: { Accept: "application/json" },
     });
     if (response.status >= 400) {
-      logger.warn("SECOP Open Data respondio con error.", {
-        status: response.status,
-      });
+      logger.warn("SECOP Open Data respondio con error.", { status: response.status });
       return [];
     }
     const parsed = JSON.parse(response.body);
@@ -1203,69 +810,101 @@ async function fetchSecopOpenDataRecords(limit, config, logger) {
   }
 }
 
+// Convierte textos en mayusculas sostenidas a oracion legible.
+function toReadableTitle(value) {
+  const text = repairText(String(value || "").replace(/\s+/g, " ").trim());
+  const letters = text.replace(/[^A-Za-zÁÉÍÓÚÑáéíóúñ]/g, "");
+  const upper = letters.replace(/[^A-ZÁÉÍÓÚÑ]/g, "");
+  if (letters.length >= 12 && upper.length / letters.length > 0.8) {
+    const lower = text.toLowerCase();
+    return lower.charAt(0).toUpperCase() + lower.slice(1);
+  }
+  return text;
+}
+
+// El conjunto de datos de SECOP reemplaza las comas por punto y coma.
+function cleanSecopText(value) {
+  return repairText(String(value || "").trim()).replace(/\s*;\s*/g, ", ");
+}
+
+// Acorta en el ultimo espacio para no cortar palabras; el detalle completo queda en el enlace oficial.
+function shortenTitle(value, maxChars = 130) {
+  const text = String(value || "").replace(/\s+/g, " ").trim();
+  if (text.length <= maxChars) {
+    return text;
+  }
+  const cut = text.slice(0, maxChars - 1);
+  const lastSpace = cut.lastIndexOf(" ");
+  return `${(lastSpace > maxChars * 0.6 ? cut.slice(0, lastSpace) : cut).replace(/[\s,.;:-]+$/, "")}…`;
+}
+
+function looksLikeReferenceCode(value) {
+  const text = String(value || "").trim();
+  return !text || !/\s/.test(text) || /^[\w./-]+$/.test(text);
+}
+
 async function scanSecopOpenDataConnector(source, config, logger) {
-  const rows = Math.max(config.maxLinksPerSource * 8, 30);
-  const records = await fetchSecopOpenDataRecords(rows, config, logger);
+  const records = await fetchSecopOpenDataRecords(400, config, logger);
   const opportunities = [];
 
   for (const record of records) {
-    const deadlineIso = toIsoDateTime(record.fecha_de_recepcion_de);
+    const rawUrl = record?.urlproceso?.url || "";
+    // Los procesos sin aviso publico redirigen al inicio de sesion de SECOP.
+    if (!rawUrl || /\/Login\//i.test(rawUrl)) {
+      continue;
+    }
+    const deadlineIso = parseBogotaLocalDateTime(record.fecha_de_recepcion_de);
     if (!withinWindow(deadlineIso, config.maxDaysAhead)) {
       continue;
     }
-
-    const rawUrl = record?.urlproceso?.url || "";
     const noticeUid = extractSecopNoticeUid(rawUrl);
-    const title =
-      repairText(String(record.nombre_del_procedimiento || "").trim()) ||
-      repairText(String(record.entidad || "").trim());
-    const description = repairText(String(record.descripci_n_del_procedimiento || "").trim());
+    const description = cleanSecopText(record.descripci_n_del_procedimiento);
+    const name = cleanSecopText(record.nombre_del_procedimiento);
     const entity = repairText(String(record.entidad || "").trim());
     const department = repairText(String(record.departamento_entidad || "").trim());
     const city = repairText(String(record.ciudad_entidad || "").trim());
+    const baseTitle = looksLikeReferenceCode(name) || name.length < 25 ? description || name : name;
+    const title = shortenTitle(toReadableTitle(baseTitle || entity));
     const priceCop = parseNumberLoose(record.precio_base);
-
-    const detailsText = [
-      title,
-      description,
-      entity,
-      department,
-      city,
-      "convocatoria",
-      "proyecto",
-      "territorial",
-      "social",
-      "cooperacion",
-    ]
-      .filter(Boolean)
-      .join(" ");
-
-    const summary = summarizeText(
-      `${title}. Entidad: ${entity || "No identificada"}. Departamento: ${
-        department || "No identificado"
-      }.`,
-      640
-    );
+    const hasPrice = Number.isFinite(priceCop) && priceCop > 0;
 
     opportunities.push({
       id: hashString(`secop-open-data|${noticeUid || rawUrl || title}`),
       sourceId: source.id,
       sourceName: source.name,
       sourceTier: source.tier,
-      url: rawUrl || "https://community.secop.gov.co/Public/Tendering/OpportunityDetail/Index",
+      region: "COLOMBIA",
+      geography: "COLOMBIA",
+      kind: "procurement",
+      url: rawUrl,
       title,
-      summary,
-      detailsText,
+      summary: summarizeText(
+        `${toReadableTitle(description || name)}. Entidad: ${entity || "No identificada"}. ` +
+          `${city ? `${city}, ` : ""}${department || "Colombia"}. Modalidad: ${
+            record.modalidad_de_contratacion || "No identificada"
+          }.`,
+        640
+      ),
+      detailsText: [
+        description,
+        name,
+        entity,
+        department,
+        city,
+        record.modalidad_de_contratacion,
+        record.tipo_de_contrato,
+      ]
+        .filter(Boolean)
+        .join(" "),
       deadlineIso,
-      amountUsd: Number.isFinite(priceCop) && priceCop > 0 ? priceCop / config.copToUsdRate : null,
-      detectedAmount: Number.isFinite(priceCop) && priceCop > 0 ? priceCop : null,
-      detectedCurrency: Number.isFinite(priceCop) && priceCop > 0 ? "COP" : "",
+      amountUsd: hasPrice ? priceCop / config.copToUsdRate : null,
+      detectedAmount: hasPrice ? priceCop : null,
+      detectedCurrency: hasPrice ? "COP" : "",
+      publicationNumber: noticeUid || record.id_del_proceso || null,
+      categoryCode: record.codigo_principal_de_categoria || "",
+      refreshable: true,
       discoveredAt: new Date().toISOString(),
     });
-
-    if (opportunities.length >= config.maxLinksPerSource * 2) {
-      break;
-    }
   }
 
   logger.info("Conector SECOP Open Data procesado.", {
@@ -1353,6 +992,10 @@ async function scanMincienciasActeiConnector(source, config, logger) {
         sourceId: source.id,
         sourceName: source.name,
         sourceTier: source.tier,
+        region: "COLOMBIA",
+        geography: "COLOMBIA",
+        kind: "grant",
+        refreshable: true,
         url: row.url,
         title,
         summary,
@@ -1396,7 +1039,7 @@ async function fetchTedSearch(query, limit, config, logger) {
       fields: ["publication-number", "publication-date", "notice-title", "buyer-country", "links"],
     });
 
-    const response = await fetchText(TED_API_URL, {
+    const response = await fetchTextWithRetry(TED_API_URL, {
       timeoutMs: config.timeoutMs,
       userAgent: config.userAgent,
       method: "POST",
@@ -1495,6 +1138,10 @@ async function scanTedEuropeConnector(source, config, logger) {
         sourceId: source.id,
         sourceName: source.name,
         sourceTier: source.tier,
+        region: source.region || "EUROPA",
+        geography: source.connectorGeography || "",
+        kind: "procurement",
+        refreshable: true,
         url: htmlUrl || xmlUrl,
         title,
         summary,
@@ -1608,6 +1255,7 @@ async function inspectOpportunity(link, source, config, logger) {
       sourceId: source.id,
       sourceName: source.name,
       sourceTier: source.tier,
+      region: source.region,
       url: link.href,
       title,
       summary,
@@ -1644,6 +1292,14 @@ async function scanSource(source, state, config, logger) {
 
   if (source.connector === "tedEuSearch") {
     return scanTedEuropeConnector(source, config, logger);
+  }
+
+  if (source.connector === "euFundingTenders") {
+    return scanEuFundingTendersConnector(source, config, logger);
+  }
+
+  if (source.connector === "worldBankProcurement") {
+    return scanWorldBankConnector(source, config, logger);
   }
 
   const discovered = [];
@@ -1700,43 +1356,91 @@ async function scanSource(source, state, config, logger) {
 }
 
 function buildSourceList(config) {
-  const hasRequestedSources = Array.isArray(config.sourceIds) && config.sourceIds.length;
-  const requestedSources = Array.isArray(config.sourceIds) && config.sourceIds.length
+  const requested = Array.isArray(config.sourceIds) && config.sourceIds.length
     ? SOURCE_CATALOG.filter((source) => config.sourceIds.includes(source.id))
     : SOURCE_CATALOG.slice();
-
-  if (!config.alwaysIncludeColombia) {
-    return requestedSources.slice(0, config.maxSourcesPerCycle);
-  }
-
-  const colombiaSources = SOURCE_CATALOG.filter((source) => source.tier === "nacional");
-  const mergedMap = new Map(requestedSources.map((source) => [source.id, source]));
-
-  for (const source of colombiaSources) {
-    if (!mergedMap.has(source.id)) {
-      mergedMap.set(source.id, source);
+  const merged = new Map(requested.map((source) => [source.id, source]));
+  if (config.alwaysIncludeColombia) {
+    for (const source of SOURCE_CATALOG.filter((item) => item.tier === "nacional")) {
+      merged.set(source.id, source);
     }
   }
 
-  const colombiaIds = new Set(colombiaSources.map((source) => source.id));
-  if (hasRequestedSources) {
-    return Array.from(mergedMap.values()).slice(0, config.maxSourcesPerCycle);
-  }
-
-  const prioritized = Array.from(mergedMap.values()).sort((a, b) => {
-    const aIsColombia = colombiaIds.has(a.id);
-    const bIsColombia = colombiaIds.has(b.id);
-    if (aIsColombia !== bIsColombia) {
-      return aIsColombia ? -1 : 1;
-    }
-    return 0;
-  });
-
-  return prioritized.slice(0, config.maxSourcesPerCycle);
+  // Primero las fuentes con API (mas confiables), luego las nacionales y al final
+  // las paginas internacionales que dependen de rastreo.
+  const priority = (source) => (source.connector ? 0 : source.tier === "nacional" ? 1 : 2);
+  return Array.from(merged.values())
+    .map((source, index) => ({ source, index }))
+    .sort((a, b) => priority(a.source) - priority(b.source) || a.index - b.index)
+    .map((item) => item.source)
+    .slice(0, config.maxSourcesPerCycle);
 }
 
-async function runAgentCycle(config, logger) {
+function dedupeOpportunities(opportunities) {
+  const byId = new Map();
+  for (const opportunity of opportunities) {
+    if (!opportunity?.id || !opportunity.url) {
+      continue;
+    }
+    byId.set(opportunity.id, opportunity);
+  }
+  return Array.from(byId.values());
+}
+
+function wasNotified(state, fingerprint) {
+  const entry = state.seen[fingerprint];
+  return Boolean(entry && entry.viable);
+}
+
+function describeCandidate(candidate) {
+  return {
+    title: candidate.opportunity.title,
+    source: candidate.opportunity.sourceName,
+    region: inferOpportunityRegion(candidate.opportunity),
+    deadline: candidate.opportunity.deadlineIso,
+    total: candidate.evaluation.matrix.total,
+    recommendation: candidate.evaluation.matrix.recommendation,
+    criteria: candidate.evaluation.matrix.criteria,
+    themes: candidate.evaluation.matrix.themes,
+    failedFilters: Object.entries(candidate.evaluation.filters)
+      .filter(([key, value]) => value === false && key !== "amountKnown")
+      .map(([key]) => key),
+    url: candidate.opportunity.url,
+  };
+}
+
+async function notifyViableCandidates(viableCandidates, state, config, logger) {
+  let sent = 0;
+  for (const candidate of viableCandidates) {
+    const { opportunity, evaluation } = candidate;
+    const fingerprint = hashString(opportunity.url);
+    if (wasNotified(state, fingerprint)) {
+      continue;
+    }
+    const pkg = writeOpportunityPackage(config.outputDir, opportunity, evaluation);
+    const seenEntry = {
+      sourceId: opportunity.sourceId,
+      url: opportunity.url,
+      viable: true,
+      packageDir: pkg.packageDir,
+    };
+    try {
+      const result = await sendOpportunityEmail(config, logger, opportunity, evaluation, pkg.emailAttachments);
+      if (result.sent) {
+        sent += 1;
+      }
+      markSeen(state, fingerprint, { ...seenEntry, emailMode: result.mode });
+    } catch (error) {
+      logger.error("No se pudo enviar correo de oportunidad.", { title: opportunity.title, error: error.message });
+      markSeen(state, fingerprint, { ...seenEntry, emailError: error.message });
+    }
+  }
+  return sent;
+}
+
+async function runAgentCycle(config, logger, options = {}) {
   const startedAt = new Date().toISOString();
+  const dryRun = Boolean(options.dryRun);
   if (!config.enabled) {
     logger.warn("UCI agent desactivado por configuracion.");
     return { scanned: 0, viable: 0, sent: 0, startedAt, endedAt: new Date().toISOString() };
@@ -1745,172 +1449,164 @@ async function runAgentCycle(config, logger) {
   const state = loadState(config.stateFile);
   const sourceList = buildSourceList(config);
   logger.info("Fuentes activas para este ciclo.", {
+    agentVersion: AGENT_VERSION,
     total: sourceList.length,
-    alwaysIncludeColombia: Boolean(config.alwaysIncludeColombia),
+    dryRun,
     sourceIds: sourceList.map((source) => source.id),
   });
-  const allCandidates = [];
 
+  const scanned = [];
+  const sourceReport = [];
   for (const source of sourceList) {
+    const sourceStartedAt = Date.now();
     try {
       const opportunities = await scanSource(source, state, config, logger);
-      allCandidates.push(...opportunities);
+      scanned.push(...opportunities);
+      sourceReport.push({ id: source.id, ok: true, candidates: opportunities.length, ms: Date.now() - sourceStartedAt });
     } catch (error) {
       logger.warn("Fallo el escaneo de fuente.", { source: source.name, error: error.message });
+      sourceReport.push({ id: source.id, ok: false, candidates: 0, error: error.message, ms: Date.now() - sourceStartedAt });
     }
   }
 
-  let viableCount = 0;
-  let sentCount = 0;
-  const evaluatedCandidates = [];
+  const now = new Date();
+  const freshCandidates = dedupeOpportunities(scanned);
+  const freshIds = new Set(freshCandidates.map((opportunity) => opportunity.id));
+  const fromCatalog = listCatalogOpportunities(state).filter((opportunity) => !freshIds.has(opportunity.id));
+  const pool = dedupeOpportunities([...freshCandidates, ...fromCatalog]);
+  const evaluated = pool.map((opportunity) => ({ opportunity, ...wrapEvaluation(opportunity, config, now) }));
 
-  for (const opportunity of allCandidates) {
-    const fingerprint = hashString(opportunity.url);
-    if (hasSeen(state, fingerprint)) {
+  // Solo se conservan en el catalogo las pertinentes: tema afin, territorio y postulante compatibles.
+  const worthKeeping = evaluated
+    .filter((item) => item.evaluation.filters.territorialOrSocialFocus &&
+      item.evaluation.filters.geographyCompatible &&
+      item.evaluation.filters.esalEligible)
+    .map((item) => item.opportunity);
+  mergeIntoCatalog(state, worthKeeping.filter((opportunity) => freshIds.has(opportunity.id)), now);
+  pruneCatalog(state, now);
+
+  const viableCandidates = rankCandidates(evaluated.filter((item) => item.viable));
+  for (const item of evaluated) {
+    if (item.viable || !freshIds.has(item.opportunity.id) || item.opportunity.refreshable) {
       continue;
     }
-
-    const filters = evaluateFilters(opportunity, config);
-    const matrix = evaluateMatrix(opportunity);
-    const evaluation = { filters, matrix };
-    const viable = isViable(filters, matrix);
-
-    evaluatedCandidates.push({
-      opportunity,
-      evaluation,
-      viable,
-    });
-
-    if (!viable) {
-      logger.info("Candidata descartada por filtros o puntaje.", {
-        source: opportunity.sourceName,
-        title: opportunity.title,
-        totalScore: matrix.total,
-        recommendation: matrix.recommendation,
-        filters,
-      });
+    const fingerprint = hashString(item.opportunity.url);
+    if (!state.seen[fingerprint]) {
       markSeen(state, fingerprint, {
-        sourceId: opportunity.sourceId,
-        url: opportunity.url,
+        sourceId: item.opportunity.sourceId,
+        url: item.opportunity.url,
         viable: false,
-        reason: matrix.recommendation,
-      });
-      continue;
-    }
-
-    viableCount += 1;
-
-    const pkg = writeOpportunityPackage(config.outputDir, opportunity, evaluation);
-    try {
-      const result = await sendOpportunityEmail(
-        config,
-        logger,
-        opportunity,
-        evaluation,
-        pkg.emailAttachments
-      );
-      if (result.sent) {
-        sentCount += 1;
-      }
-      markSeen(state, fingerprint, {
-        sourceId: opportunity.sourceId,
-        url: opportunity.url,
-        viable: true,
-        emailMode: result.mode,
-        packageDir: pkg.packageDir,
-      });
-    } catch (error) {
-      logger.error("No se pudo enviar correo de oportunidad.", {
-        title: opportunity.title,
-        error: error.message,
-      });
-      markSeen(state, fingerprint, {
-        sourceId: opportunity.sourceId,
-        url: opportunity.url,
-        viable: true,
-        emailError: error.message,
-        packageDir: pkg.packageDir,
+        reason: item.evaluation.matrix.recommendation,
       });
     }
   }
 
-  const snapshotCandidates = allCandidates.map((opportunity) => {
-    const filters = evaluateFilters(opportunity, config);
-    const matrix = evaluateMatrix(opportunity);
-    return {
-      opportunity,
-      evaluation: { filters, matrix },
-      viable: isViable(filters, matrix),
-    };
+  const sentCount = dryRun ? 0 : await notifyViableCandidates(viableCandidates, state, config, logger);
+
+  const previousSnapshot = readJsonFile(config.publicOpportunityFile);
+  const previousHistory = readJsonFile(config.publicOpportunityHistoryFile);
+  const snapshot = buildPublicSnapshot(viableCandidates, {
+    now,
+    previousSnapshot,
+    previousHistory,
+    // Reiniciar el historico implica recalcular el listado del dia sin memoria previa.
+    forceRefresh: Boolean(options.forceRefresh || options.resetHistory),
+    ignorePublicationMemory: Boolean(options.resetHistory),
+  });
+  const history = buildPublicHistory(snapshot, {
+    now,
+    previousHistory,
+    reset: Boolean(options.resetHistory),
   });
 
-  const previousPublicSnapshot = readPublicOpportunitySnapshot(config.publicOpportunityFile);
-  let publicSnapshot = null;
-
-  try {
-    publicSnapshot = buildPublicSnapshot(
-      snapshotCandidates,
-      config.publicOpportunityHistoryFile,
-      previousPublicSnapshot
-    );
-    writePublicOpportunitySnapshot(config.publicOpportunityFile, publicSnapshot);
-  } catch (error) {
-    logger.warn("No se pudo actualizar el snapshot publico de oportunidades.", {
-      file: config.publicOpportunityFile,
-      error: error.message,
-    });
+  const snapshotFile = dryRun && options.outputDir
+    ? path.join(options.outputDir, "uci-opportunity.json")
+    : config.publicOpportunityFile;
+  const historyFile = dryRun && options.outputDir
+    ? path.join(options.outputDir, "uci-opportunity-history.json")
+    : config.publicOpportunityHistoryFile;
+  if (!dryRun || options.outputDir) {
+    writePublicOpportunitySnapshot(snapshotFile, snapshot);
+    writePublicOpportunityHistory(historyFile, history);
   }
 
-  try {
-    writePublicOpportunityHistory(
-      config.publicOpportunityHistoryFile,
-      buildPublicHistory(
-        snapshotCandidates,
-        config.publicOpportunityHistoryFile,
-        publicSnapshot,
-        previousPublicSnapshot
-      )
-    );
-  } catch (error) {
-    logger.warn("No se pudo actualizar el historico publico de oportunidades.", {
-      file: config.publicOpportunityHistoryFile,
-      error: error.message,
-    });
-  }
-
-  state.scans.push({
+  const scanSummary = {
     startedAt,
     endedAt: new Date().toISOString(),
-    scannedCandidates: allCandidates.length,
-    viableCandidates: viableCount,
+    agentVersion: AGENT_VERSION,
+    scannedCandidates: freshCandidates.length,
+    catalogCandidates: fromCatalog.length,
+    evaluatedCandidates: evaluated.length,
+    viableCandidates: viableCandidates.length,
+    publishedOpportunities: snapshot.opportunities.length,
     sentNotifications: sentCount,
-    transport: config.transport,
-  });
-  saveState(config.stateFile, state);
+    transport: dryRun ? "dry-run" : config.transport,
+    sources: sourceReport,
+  };
+
+  if (!dryRun) {
+    state.scans.push(scanSummary);
+    saveState(config.stateFile, state);
+  }
+
+  if (options.outputDir) {
+    fs.mkdirSync(options.outputDir, { recursive: true });
+    fs.writeFileSync(
+      path.join(options.outputDir, "uci-cycle-report.json"),
+      JSON.stringify(
+        {
+          ...scanSummary,
+          published: snapshot.opportunities,
+          viable: viableCandidates.map(describeCandidate),
+          topRejected: rankCandidates(evaluated.filter((item) => !item.viable))
+            .slice(0, 40)
+            .map(describeCandidate),
+        },
+        null,
+        2
+      ),
+      "utf-8"
+    );
+  }
 
   logger.info("Ciclo finalizado.", {
-    scannedCandidates: allCandidates.length,
-    viableCandidates: viableCount,
+    scannedCandidates: freshCandidates.length,
+    catalogCandidates: fromCatalog.length,
+    viableCandidates: viableCandidates.length,
+    publishedOpportunities: snapshot.opportunities.length,
     sentNotifications: sentCount,
   });
 
   return {
-    scanned: allCandidates.length,
-    viable: viableCount,
+    scanned: freshCandidates.length,
+    evaluated: evaluated.length,
+    viable: viableCandidates.length,
+    published: snapshot.opportunities.length,
     sent: sentCount,
     startedAt,
     endedAt: new Date().toISOString(),
   };
 }
 
+function wrapEvaluation(opportunity, config, now) {
+  const { filters, matrix, viable } = evaluateOpportunity(opportunity, config, now);
+  return { evaluation: { filters, matrix }, viable };
+}
+
 module.exports = {
+  AGENT_VERSION,
   runAgentCycle,
   normalize,
   withinWindow,
   pageLooksRelevant,
   buildSearchQueries,
   dedupeLinks,
+  buildSourceList,
+  buildSecopWhereClause,
+  cleanSecopText,
+  shortenTitle,
+  isGrantsGovOpenToForeign,
+  parseBogotaLocalDateTime,
+  toReadableTitle,
   inferOpportunityRegion,
-  buildPublicSnapshot,
-  buildPublicHistory,
 };

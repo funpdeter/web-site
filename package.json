@@ -26,6 +26,8 @@
     "eject": "react-scripts eject",
     "uci-agent:once": "node automation/uci-agent/index.cjs",
     "uci-agent:watch": "node automation/uci-agent/index.cjs --watch",
+    "uci-agent:dry-run": "node automation/uci-agent/index.cjs --dry-run --output automation/uci-agent/output/dry-run",
+    "uci-agent:test": "node --test automation/uci-agent/tests/agent-v2.test.cjs",
     "uci-agent:schedule": "powershell -ExecutionPolicy Bypass -File automation/uci-agent/register-scheduled-task.ps1",
     "uci-agent:unschedule": "powershell -ExecutionPolicy Bypass -File automation/uci-agent/remove-scheduled-task.ps1"
   },

@@ -19,6 +19,7 @@ interface OpportunityCardData {
   isViable?: boolean;
   url?: string;
   publicationNumber?: string | null;
+  themes?: string[];
   firstSeenAt?: string;
   lastSeenAt?: string;
   lastPublishedAt?: string;
@@ -28,6 +29,7 @@ interface OpportunityCardData {
 interface OpportunitySnapshot {
   hasOpportunities?: boolean;
   updatedAt?: string;
+  startedOn?: string;
   opportunities?: OpportunityCardData[];
   message?: string;
   hasOpportunity?: boolean;
@@ -90,6 +92,10 @@ function formatDate(dateIso?: string): string {
     return 'No identificada';
   }
   return date.toISOString().slice(0, 10);
+}
+
+function formatThemes(themes?: string[]): string {
+  return Array.isArray(themes) ? themes.filter(Boolean).slice(0, 3).join(' · ') : '';
 }
 
 function makeOpportunityKey(opportunity: OpportunityCardData): string {
@@ -328,6 +334,11 @@ const GestionUCI: React.FC = () => {
                     <p>
                       <strong>Resultado de evaluación:</strong> {formatRecommendation(opportunity.recommendation)}
                     </p>
+                    {formatThemes(opportunity.themes) ? (
+                      <p>
+                        <strong>Líneas FUNDETER:</strong> {formatThemes(opportunity.themes)}
+                      </p>
+                    ) : null}
                   </div>
 
                   <div className="hero-actions opportunity-actions">
@@ -354,8 +365,10 @@ const GestionUCI: React.FC = () => {
               <div className="uci-history-heading">
                 <h3>Histórico de convocatorias</h3>
                 <p>
-                  Aquí puedes consultar oportunidades que ya salieron del listado principal pero quedaron
-                  registradas por el agente UCI-F.
+                  Aquí puedes consultar oportunidades recomendadas que ya salieron del listado principal.
+                  {historySnapshot?.startedOn
+                    ? ` Registro acumulado desde el ${formatDate(historySnapshot.startedOn)}.`
+                    : ''}
                 </p>
               </div>
 
@@ -383,7 +396,8 @@ const GestionUCI: React.FC = () => {
                           <strong>Resultado:</strong> {formatRecommendation(opportunity.recommendation)}
                         </p>
                         <p>
-                          <strong>Última aparición:</strong> {formatDate(opportunity.lastSeenAt)}
+                          <strong>Última publicación:</strong>{' '}
+                          {formatDate(opportunity.lastPublishedAt || opportunity.lastSeenAt)}
                         </p>
                       </div>
 
@@ -406,7 +420,8 @@ const GestionUCI: React.FC = () => {
                 </div>
               ) : (
                 <div className="uci-history-empty">
-                  Aún no hay convocatorias archivadas fuera del listado principal.
+                  Aún no hay convocatorias archivadas fuera del listado principal. Las oportunidades
+                  recomendadas pasarán a este histórico cuando dejen de figurar en el listado diario.
                 </div>
               )}
             </div>
