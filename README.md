@@ -12,7 +12,15 @@ Runs the app in development mode at `http://localhost:3000`.
 
 ### `npm test`
 
-Launches the test runner in interactive watch mode.
+Launches the test runner in interactive watch mode. Use `npm test -- --watchAll=false` for a single run.
+
+The suite covers routing (including the 404 page and the `/gestion-uci` redirect), the UCI opportunities
+page with mocked JSON, the project details dialog, the contact form with a mocked FormSubmit response
+(no real e-mail is sent) and a check that every referenced file in `public/` exists with the exact
+letter case, because Vercel builds on a case-sensitive file system.
+
+`package.json` maps `react-router-dom` and `react-router/dom` for Jest: React Router 7 relies on the
+`exports` field, which Jest 27 (bundled with `react-scripts` 5) does not read.
 
 ### `npm run build`
 
@@ -87,14 +95,28 @@ Optional email secrets:
 - `SMTP_HOST`, `SMTP_PORT`, `SMTP_SECURE`, `SMTP_USER`, `SMTP_PASS`, `SMTP_FROM`
 - `RESEND_API_KEY`, `RESEND_FROM`
 
+### Continuous Integration
+
+`.github/workflows/ci.yml` runs on every push and on manual dispatch: `npm ci`, a TypeScript check,
+the test suite and a production build (`CI=true`, so build warnings fail the job). It does not deploy.
+
 ### Vercel Production Deployment
 
 `www.fundeter.org` is currently served by Vercel.
 
-`.github/workflows/deploy-vercel.yml` deploys the frontend on every push to `main`,
-including the automatic commits produced by the UCI agent.
+Production deployments are created by the Vercel Git integration (`vercel[bot]`) when commits reach
+`main`, including the automatic commits produced by the UCI agent. Pushes to other branches may produce
+preview deployments, depending on the Vercel project settings.
 
-Required GitHub repository secrets:
+`.github/workflows/deploy-vercel.yml` is a separate, optional path. It runs on pushes to `main` made by
+people and on manual dispatch, and only deploys when the three secrets below are configured; otherwise
+its preflight succeeds and the deploy job is skipped. Commits pushed by the UCI workflow with the default
+`GITHUB_TOKEN` do not trigger other workflows, so this workflow does not run for them.
+
+Before running it manually, check that the Vercel Git integration has not already deployed the same
+commit, to avoid duplicate production deployments.
+
+Secrets required by `deploy-vercel.yml`:
 
 - `VERCEL_TOKEN`
 - `VERCEL_ORG_ID`
@@ -106,4 +128,5 @@ How to obtain them:
 2. Read `orgId` and `projectId` from `.vercel/project.json` after linking, or copy them from the Vercel project settings.
 3. Add the values as GitHub Actions secrets in this repository.
 
-Once those secrets are configured, every push to `main` will deploy the latest frontend bundle and the updated `public/uci-opportunity*.json` files to production.
+With those secrets configured, the workflow deploys the latest frontend bundle and the current
+`public/uci-opportunity*.json` files to production.
