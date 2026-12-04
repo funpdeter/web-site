@@ -1,8 +1,11 @@
 import React, { useEffect } from 'react';
 import { playSpacebarClick, unlockKeyboardClickAudio } from '../audioEffects';
+import { usePageTitle } from '../usePageTitle';
 import './Servicios.css';
 
 const Servicios: React.FC = () => {
+  usePageTitle('Servicios');
+
   useEffect(() => {
     window.addEventListener('pointerdown', unlockKeyboardClickAudio, { once: true });
     window.addEventListener('keydown', unlockKeyboardClickAudio, { once: true });

@@ -1,7 +1,11 @@
 import React from 'react';
+import SiteFooter from '../components/SiteFooter';
+import { usePageTitle } from '../usePageTitle';
 import './QuienesSomos.css';
 
 const QuienesSomos: React.FC = () => {
+  usePageTitle('¿Quiénes Somos?');
+
   return (
     <div className="quienes-somos">
       <section className="page-hero">
@@ -181,22 +185,7 @@ const QuienesSomos: React.FC = () => {
         </div>
       </section>
 
-      <section className="quienes-footer-bottom">
-        <div className="container home-footer-bottom-content">
-          <div className="home-footer-col">
-            <h4>FUNDETER-ORG</h4>
-            <p>
-              Somos una entidad sin ánimo de lucro con sede en Santa Marta - Magdalena, con más de 12 años de trayectoria institucional. Planeamos y transformamos territorios con sentido social.
-            </p>
-          </div>
-          <div className="home-footer-col">
-            <h4>Información de contacto</h4>
-            <p>✉️ info@fundeter.org</p>
-            <p>📲+57 313 744 9160</p>
-            <p>📍 Carrera 66 # 48 - 106 Casa M3 Urbanización San Lorenzo, Santa Marta D.T.C.H. - Colombia.</p>
-          </div>
-        </div>
-      </section>
+      <SiteFooter className="quienes-footer-bottom" />
     </div>
   );
 };

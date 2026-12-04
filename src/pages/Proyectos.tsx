@@ -1,5 +1,6 @@
-import React, { useEffect, useState } from 'react';
+import React, { useEffect, useRef, useState } from 'react';
 import { playSpacebarClick, unlockKeyboardClickAudio } from '../audioEffects';
+import { usePageTitle } from '../usePageTitle';
 import './Proyectos.css';
 
 interface Articulo {
@@ -23,6 +24,40 @@ interface Proyecto {
 
 const Proyectos: React.FC = () => {
   const [selectedProject, setSelectedProject] = useState<number | null>(null);
+  const closeButtonRef = useRef<HTMLButtonElement>(null);
+  const modalTriggerRef = useRef<HTMLElement | null>(null);
+  usePageTitle('Proyectos');
+
+  const openProject = (projectId: number, trigger: HTMLElement) => {
+    modalTriggerRef.current = trigger;
+    setSelectedProject(projectId);
+  };
+
+  const closeProject = () => setSelectedProject(null);
+
+  // Modal accesible por teclado: foco inicial en "Cerrar", Escape para salir
+  // y retorno del foco al botón que lo abrió.
+  useEffect(() => {
+    if (selectedProject === null) {
+      return undefined;
+    }
+
+    closeButtonRef.current?.focus();
+
+    const closeOnEscape = (event: KeyboardEvent) => {
+      if (event.key === 'Escape') {
+        setSelectedProject(null);
+      }
+    };
+
+    window.addEventListener('keydown', closeOnEscape);
+
+    return () => {
+      window.removeEventListener('keydown', closeOnEscape);
+      modalTriggerRef.current?.focus();
+    };
+  }, [selectedProject]);
+
   const getEstadoClass = (estado: string) =>
     estado
       .toLowerCase()
@@ -143,7 +178,12 @@ const Proyectos: React.FC = () => {
                   <div className="proyecto-categoria">{proyecto.categoria}</div>
                   <h3>{proyecto.titulo}</h3>
                   <p>{proyecto.descripcion}</p>
-                  <button className="ver-mas-btn" onClick={() => setSelectedProject(proyecto.id)}>
+                  <button
+                    type="button"
+                    className="ver-mas-btn"
+                    aria-haspopup="dialog"
+                    onClick={(event) => openProject(proyecto.id, event.currentTarget)}
+                  >
                     Ver más detalles
                   </button>
                 </div>
@@ -151,17 +191,29 @@ const Proyectos: React.FC = () => {
             ))}
           </div>
 
-          {selectedProject && (
-            <div className="modal-overlay" onClick={() => setSelectedProject(null)}>
-              <div className="modal-content" onClick={(e) => e.stopPropagation()}>
-                <button className="modal-close" onClick={() => setSelectedProject(null)}>
+          {selectedProject !== null && (
+            <div className="modal-overlay" onClick={closeProject}>
+              <div
+                className="modal-content"
+                role="dialog"
+                aria-modal="true"
+                aria-labelledby="proyecto-modal-titulo"
+                onClick={(e) => e.stopPropagation()}
+              >
+                <button
+                  type="button"
+                  ref={closeButtonRef}
+                  className="modal-close"
+                  aria-label="Cerrar detalles del proyecto"
+                  onClick={closeProject}
+                >
                   ×
                 </button>
                 {(() => {
                   const proyecto = proyectos.find((p) => p.id === selectedProject);
                   return proyecto ? (
                     <div>
-                      <h2>{proyecto.titulo}</h2>
+                      <h2 id="proyecto-modal-titulo">{proyecto.titulo}</h2>
                       <div className="modal-body">
                         <div className="proyecto-info">
                           <div className="proyecto-meta">

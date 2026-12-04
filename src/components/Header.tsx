@@ -1,4 +1,4 @@
-import React, { useState } from 'react';
+import React, { useEffect, useState } from 'react';
 import { useLocation } from 'react-router-dom';
 import { playSpacebarClick } from '../audioEffects';
 import './Header.css';
@@ -7,6 +7,15 @@ interface HeaderProps {
   heroContentVisible: boolean;
   onToggleHeroContent: () => void;
 }
+
+const NAV_LINKS = [
+  { href: '/', label: 'Inicio' },
+  { href: '/quienes-somos', label: '¿Quiénes Somos?' },
+  { href: '/proyectos', label: 'Proyectos' },
+  { href: '/servicios', label: 'Servicios' },
+  { href: '/gestion-int', label: 'Gestión-Int' },
+  { href: '/contactos', label: 'Contactos' }
+];
 
 const Header: React.FC<HeaderProps> = ({ heroContentVisible, onToggleHeroContent }) => {
   const [isMenuOpen, setIsMenuOpen] = useState(false);
@@ -18,25 +27,50 @@ const Header: React.FC<HeaderProps> = ({ heroContentVisible, onToggleHeroContent
     setIsMenuOpen(!isMenuOpen);
   };
 
+  useEffect(() => {
+    if (!isMenuOpen) {
+      return undefined;
+    }
+
+    const closeOnEscape = (event: KeyboardEvent) => {
+      if (event.key === 'Escape') {
+        setIsMenuOpen(false);
+      }
+    };
+
+    window.addEventListener('keydown', closeOnEscape);
+    return () => window.removeEventListener('keydown', closeOnEscape);
+  }, [isMenuOpen]);
+
   return (
     <header className="header">
       <div className="header-container">
         <div className="logo">
-          <img
-            src="/FUNDETER/FUNDETER/VARIACIONES/1.webp"
-            alt="FUNPDETER Logo"
-            className="logo-img"
-            decoding="async"
-          />
+          <a href="/" className="logo-link">
+            <img
+              src="/FUNDETER/FUNDETER/VARIACIONES/1.webp"
+              alt="FUNDETER - Ir al inicio"
+              className="logo-img"
+              decoding="async"
+            />
+          </a>
         </div>
 
-        <nav className={`nav ${isMenuOpen ? 'nav-open' : ''}`}>
-          <a href="/" className="nav-link">Inicio</a>
-          <a href="/quienes-somos" className="nav-link">¿Quiénes Somos?</a>
-          <a href="/proyectos" className="nav-link">Proyectos</a>
-          <a href="/servicios" className="nav-link">Servicios</a>
-          <a href="/gestion-int" className="nav-link">Gestión-Int</a>
-          <a href="/contactos" className="nav-link">Contactos</a>
+        <nav
+          id="site-navigation"
+          aria-label="Navegación principal"
+          className={`nav ${isMenuOpen ? 'nav-open' : ''}`}
+        >
+          {NAV_LINKS.map((link) => (
+            <a
+              key={link.href}
+              href={link.href}
+              className="nav-link"
+              aria-current={location.pathname === link.href ? 'page' : undefined}
+            >
+              {link.label}
+            </a>
+          ))}
           <div className="paypal-donation">
             <form
               action="https://www.paypal.com/ncp/payment/6AUVVCR8C3J4N"
@@ -48,13 +82,13 @@ const Header: React.FC<HeaderProps> = ({ heroContentVisible, onToggleHeroContent
               <img
                 className="paypal-cards"
                 src="https://www.paypalobjects.com/images/Debit_Credit_APM.svg"
-                alt="cards"
+                alt="Tarjetas de débito y crédito aceptadas"
               />
               <section className="paypal-tech">
                 Con la tecnología de{' '}
                 <img
                   src="https://www.paypalobjects.com/paypal-ui/logos/svg/paypal-wordmark-color.svg"
-                  alt="paypal"
+                  alt="PayPal"
                 />
               </section>
             </form>
@@ -76,10 +110,13 @@ const Header: React.FC<HeaderProps> = ({ heroContentVisible, onToggleHeroContent
         )}
 
         <button
+          type="button"
           className="menu-toggle"
           onClick={toggleMenu}
           onPointerDown={playSpacebarClick}
-          aria-label="Toggle navigation menu"
+          aria-label={isMenuOpen ? 'Cerrar menú de navegación' : 'Abrir menú de navegación'}
+          aria-expanded={isMenuOpen}
+          aria-controls="site-navigation"
         >
           <span></span>
           <span></span>
@@ -91,5 +128,3 @@ const Header: React.FC<HeaderProps> = ({ heroContentVisible, onToggleHeroContent
 };
 
 export default Header;
-
-

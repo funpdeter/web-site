@@ -371,9 +371,15 @@
   transition: all 0.3s ease;
 }
 
-.modal-close:hover {
+.modal-close:hover,
+.modal-close:focus-visible {
   background-color: #f5f5f5;
   color: #333;
+}
+
+.modal-close:focus-visible {
+  outline: 2px solid #2E79CB;
+  outline-offset: 2px;
 }
 
 .modal-content h2 {

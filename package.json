@@ -29,6 +29,12 @@
     "uci-agent:schedule": "powershell -ExecutionPolicy Bypass -File automation/uci-agent/register-scheduled-task.ps1",
     "uci-agent:unschedule": "powershell -ExecutionPolicy Bypass -File automation/uci-agent/remove-scheduled-task.ps1"
   },
+  "jest": {
+    "moduleNameMapper": {
+      "^react-router-dom$": "<rootDir>/node_modules/react-router-dom/dist/index.js",
+      "^react-router/dom$": "<rootDir>/node_modules/react-router/dist/development/dom-export.js"
+    }
+  },
   "eslintConfig": {
     "extends": [
       "react-app",

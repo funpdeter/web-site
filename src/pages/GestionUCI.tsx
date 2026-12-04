@@ -1,4 +1,6 @@
 import React, { useEffect, useMemo, useState } from 'react';
+import SiteFooter from '../components/SiteFooter';
+import { usePageTitle } from '../usePageTitle';
 import './GestionUCI.css';
 
 interface OpportunityCardData {
@@ -40,60 +42,43 @@ interface OpportunitySnapshot {
   url?: string;
 }
 
-const fallbackUSA: OpportunityCardData = {
-  title: 'Tribal Colleges and Universities Program',
-  source: 'USAID',
-  region: 'USA',
-  deadline: '2026-04-01T00:00:00.000Z',
-  amount: 3500000,
-  currency: 'USD',
-  amountUsd: 3500000,
-  scoreTotal: 16,
-  recommendation: 'Aplicar con alianza',
-  isViable: true,
-  url: 'https://www.grants.gov/search-results-detail/334326',
+type LoadStatus = 'loading' | 'ready' | 'error';
+
+const REGION_LABELS: Record<string, string> = {
+  COLOMBIA: 'Colombia',
+  NACIONAL: 'Colombia',
+  CO: 'Colombia',
+  USA: 'USA',
+  US: 'USA',
+  'ESTADOS UNIDOS': 'USA',
+  'UNITED STATES': 'USA',
+  EUROPA: 'Europa',
+  EUROPE: 'Europa',
+  EU: 'Europa',
+  UE: 'Europa',
+  'UNION EUROPEA': 'Europa',
+  'EUROPEAN UNION': 'Europa',
+  INTERNACIONAL: 'Internacional',
+  INTERNATIONAL: 'Internacional',
 };
 
-const fallbackEurope: OpportunityCardData = {
-  title: 'Emerging Technologies in Digital Policing',
-  source: 'TED Europa',
-  region: 'Europa',
-  deadline: '2026-05-09T00:00:00.000Z',
-  amount: 238328245,
-  currency: 'EUR',
-  amountUsd: 257394504,
-  scoreTotal: 16,
-  recommendation: 'Aplicar con alianza',
-  isViable: true,
-  url: 'https://ted.europa.eu/en/notice/-/detail/183121-2026',
-};
+// El agente UCI publica COLOMBIA, USA, EUROPA o INTERNACIONAL. Se compara el valor
+// completo: una búsqueda por subcadena clasificaba INTERNACIONAL ("…NACIONAL") y
+// cualquier texto con "CO" como Colombia.
+export function normalizeRegion(value?: string): string {
+  const raw = String(value || '').trim();
+  if (!raw) {
+    return 'Internacional';
+  }
 
-const fallbackColombia: OpportunityCardData = {
-  title: 'Convocatoria nacional en evaluación',
-  source: 'Fuentes Colombia',
-  region: 'Colombia',
-  deadline: '',
-  amount: null,
-  currency: 'COP',
-  amountUsd: null,
-  scoreTotal: 0,
-  recommendation: 'En monitoreo',
-  isViable: false,
-  url: '',
-};
+  const key = raw
+    .normalize('NFD')
+    .replace(/[\u0300-\u036f]/g, '')
+    .replace(/\./g, '')
+    .replace(/\s+/g, ' ')
+    .toUpperCase();
 
-function normalizeRegion(value?: string): string {
-  const raw = String(value || '').trim().toUpperCase();
-  if (raw.includes('COLOMBIA') || raw.includes('NACIONAL') || raw.includes('CO')) {
-    return 'Colombia';
-  }
-  if (raw.includes('USA') || raw.includes('UNITED')) {
-    return 'USA';
-  }
-  if (raw.includes('EUROPA') || raw.includes('EUROPE') || raw.includes('EU')) {
-    return 'Europa';
-  }
-  return raw ? value || 'Internacional' : 'Internacional';
+  return REGION_LABELS[key] || raw;
 }
 
 function formatDate(dateIso?: string): string {
@@ -172,51 +157,52 @@ function normalizeLegacySnapshot(data: OpportunitySnapshot): OpportunityCardData
 const GestionUCI: React.FC = () => {
   const [snapshot, setSnapshot] = useState<OpportunitySnapshot | null>(null);
   const [historySnapshot, setHistorySnapshot] = useState<OpportunitySnapshot | null>(null);
+  const [snapshotStatus, setSnapshotStatus] = useState<LoadStatus>('loading');
   const [showHistory, setShowHistory] = useState(false);
+  usePageTitle('Gestión Internacional');
 
   useEffect(() => {
     let mounted = true;
 
-    const loadSnapshot = async () => {
-      try {
-        const response = await fetch(`${process.env.PUBLIC_URL}/uci-opportunity.json?ts=${Date.now()}`, {
-          cache: 'no-store',
-        });
+    const fetchSnapshot = async (fileName: string): Promise<OpportunitySnapshot> => {
+      const response = await fetch(`${process.env.PUBLIC_URL}/${fileName}?ts=${Date.now()}`, {
+        cache: 'no-store',
+      });
 
-        if (!response.ok) {
-          return;
-        }
-
-        const data = (await response.json()) as OpportunitySnapshot;
-        if (mounted && data && typeof data === 'object') {
-          setSnapshot(data);
-        }
-      } catch (_error) {
-        // Fallback silencioso al contenido base.
+      if (!response.ok) {
+        throw new Error(`HTTP ${response.status} al cargar ${fileName}`);
       }
 
-      try {
-        const historyResponse = await fetch(
-          `${process.env.PUBLIC_URL}/uci-opportunity-history.json?ts=${Date.now()}`,
-          {
-            cache: 'no-store',
-          }
-        );
-
-        if (!historyResponse.ok) {
-          return;
-        }
-
-        const historyData = (await historyResponse.json()) as OpportunitySnapshot;
-        if (mounted && historyData && typeof historyData === 'object') {
-          setHistorySnapshot(historyData);
-        }
-      } catch (_error) {
-        // Fallback silencioso al contenido base.
+      const data = (await response.json()) as OpportunitySnapshot;
+      if (!data || typeof data !== 'object') {
+        throw new Error(`Formato no válido en ${fileName}`);
       }
+
+      return data;
     };
 
-    loadSnapshot();
+    // El listado actual y el histórico se cargan por separado: un fallo en uno
+    // no impide mostrar el otro.
+    fetchSnapshot('uci-opportunity.json')
+      .then((data) => {
+        if (mounted) {
+          setSnapshot(data);
+          setSnapshotStatus('ready');
+        }
+      })
+      .catch(() => {
+        if (mounted) {
+          setSnapshotStatus('error');
+        }
+      });
+
+    fetchSnapshot('uci-opportunity-history.json')
+      .then((data) => {
+        if (mounted) {
+          setHistorySnapshot(data);
+        }
+      })
+      .catch(() => undefined);
 
     return () => {
       mounted = false;
@@ -256,13 +242,14 @@ const GestionUCI: React.FC = () => {
     return prioritized;
   }, [snapshot]);
 
-  const opportunities = useMemo(() => {
-    if (liveOpportunities.length) {
-      return liveOpportunities;
-    }
+  const opportunities = liveOpportunities;
 
-    return [fallbackColombia, fallbackUSA, fallbackEurope];
-  }, [liveOpportunities]);
+  const emptyStateMessage =
+    snapshotStatus === 'loading'
+      ? 'Cargando oportunidades…'
+      : snapshotStatus === 'error'
+      ? 'No fue posible cargar las oportunidades en este momento. Intenta nuevamente más tarde.'
+      : 'En este momento no hay oportunidades vigentes publicadas. Puedes consultar el histórico de convocatorias o escribirnos para explorar alianzas.';
 
   const historyOpportunities = useMemo(() => {
     const historyItems = historySnapshot?.opportunities;
@@ -308,53 +295,59 @@ const GestionUCI: React.FC = () => {
             </p>
           </div>
 
-          <div className="opportunity-list">
-            {opportunities.map((opportunity, index) => (
-              <article className="opportunity-card" key={`${opportunity.title || 'op'}-${index}`}>
-                <div className="opportunity-status">Oportunidad recomendada</div>
-                <h3>{opportunity.title || 'Sin título disponible'}</h3>
-                <p className="opportunity-note">
-                  Detectada por el agente UCI-F y evaluada con la matriz de elegibilidad.
-                </p>
+          {opportunities.length === 0 ? (
+            <div className="uci-history-empty uci-opportunities-status" role="status">
+              {emptyStateMessage}
+            </div>
+          ) : (
+            <div className="opportunity-list">
+              {opportunities.map((opportunity, index) => (
+                <article className="opportunity-card" key={`${opportunity.title || 'op'}-${index}`}>
+                  <div className="opportunity-status">Oportunidad recomendada</div>
+                  <h3>{opportunity.title || 'Sin título disponible'}</h3>
+                  <p className="opportunity-note">
+                    Detectada por el agente UCI-F y evaluada con la matriz de elegibilidad.
+                  </p>
 
-                <div className="opportunity-meta">
-                  <p>
-                    <strong>Región:</strong> {normalizeRegion(opportunity.region)}
-                  </p>
-                  <p>
-                    <strong>Fuente:</strong> {opportunity.source || 'No identificada'}
-                  </p>
-                  <p>
-                    <strong>Fecha límite:</strong> {formatDate(opportunity.deadline)}
-                  </p>
-                  <p>
-                    <strong>Monto detectado:</strong> {formatAmount(opportunity)}
-                  </p>
-                  <p>
-                    <strong>Puntaje de elegibilidad:</strong> {opportunity.scoreTotal ?? 'No disponible'}
-                  </p>
-                  <p>
-                    <strong>Resultado de evaluación:</strong> {formatRecommendation(opportunity.recommendation)}
-                  </p>
-                </div>
+                  <div className="opportunity-meta">
+                    <p>
+                      <strong>Región:</strong> {normalizeRegion(opportunity.region)}
+                    </p>
+                    <p>
+                      <strong>Fuente:</strong> {opportunity.source || 'No identificada'}
+                    </p>
+                    <p>
+                      <strong>Fecha límite:</strong> {formatDate(opportunity.deadline)}
+                    </p>
+                    <p>
+                      <strong>Monto detectado:</strong> {formatAmount(opportunity)}
+                    </p>
+                    <p>
+                      <strong>Puntaje de elegibilidad:</strong> {opportunity.scoreTotal ?? 'No disponible'}
+                    </p>
+                    <p>
+                      <strong>Resultado de evaluación:</strong> {formatRecommendation(opportunity.recommendation)}
+                    </p>
+                  </div>
 
-                <div className="hero-actions opportunity-actions">
-                  {opportunity.url ? (
-                    <a
-                      href={opportunity.url}
-                      className="cta-button"
-                      target="_blank"
-                      rel="noopener noreferrer"
-                    >
-                      Ver oportunidad oficial
-                    </a>
-                  ) : (
-                    <span className="cta-button secondary disabled">Enlace no disponible</span>
-                  )}
-                </div>
-              </article>
-            ))}
-          </div>
+                  <div className="hero-actions opportunity-actions">
+                    {opportunity.url ? (
+                      <a
+                        href={opportunity.url}
+                        className="cta-button"
+                        target="_blank"
+                        rel="noopener noreferrer"
+                      >
+                        Ver oportunidad oficial
+                      </a>
+                    ) : (
+                      <span className="cta-button secondary disabled">Enlace no disponible</span>
+                    )}
+                  </div>
+                </article>
+              ))}
+            </div>
+          )}
 
           {showHistory ? (
             <div className="uci-history-shell">
@@ -423,6 +416,7 @@ const GestionUCI: React.FC = () => {
             <button
               type="button"
               className="cta-button history-toggle-button"
+              aria-expanded={showHistory}
               onClick={() => setShowHistory((current) => !current)}
             >
               {showHistory
@@ -442,23 +436,7 @@ const GestionUCI: React.FC = () => {
         </div>
       </section>
 
-      <section className="home-footer-bottom gestion-uci-footer">
-        <div className="container home-footer-bottom-content">
-          <div className="home-footer-col">
-            <h4>FUNDETER-ORG</h4>
-            <p>
-              Somos una entidad sin ánimo de lucro con sede en Santa Marta - Magdalena, con más de 12 años de
-              trayectoria institucional. Planeamos y transformamos territorios con sentido social.
-            </p>
-          </div>
-          <div className="home-footer-col">
-            <h4>Información de contacto</h4>
-            <p>✉️ info@fundeter.org</p>
-            <p>📲+57 313 744 9160</p>
-            <p>📍 Carrera 66 # 48 - 106 Casa M3 Urbanización San Lorenzo, Santa Marta D.T.C.H. - Colombia.</p>
-          </div>
-        </div>
-      </section>
+      <SiteFooter className="home-footer-bottom gestion-uci-footer" />
     </div>
   );
 };

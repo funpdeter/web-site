@@ -23,11 +23,24 @@
   flex-shrink: 0;
 }
 
+.logo-link {
+  display: flex;
+  align-items: center;
+  border-radius: 8px;
+}
+
 .logo-img {
   height: clamp(96px, 11vw, 132px);
   width: auto;
   display: block;
   object-fit: contain;
+}
+
+.logo-link:focus-visible,
+.nav-link:focus-visible,
+.menu-toggle:focus-visible {
+  outline: 2px solid #64FFAE;
+  outline-offset: 4px;
 }
 
 .nav {
@@ -47,7 +60,8 @@
   position: relative;
 }
 
-.nav-link:hover {
+.nav-link:hover,
+.nav-link:focus-visible {
   color: #64FFAE;
 }
 

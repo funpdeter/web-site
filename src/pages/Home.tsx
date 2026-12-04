@@ -1,5 +1,7 @@
 import React, { useEffect, useState } from 'react';
 import { playSpacebarClick, unlockKeyboardClickAudio } from '../audioEffects';
+import SiteFooter from '../components/SiteFooter';
+import { usePageTitle } from '../usePageTitle';
 import './Home.css';
 
 const heroSlides = [
@@ -13,6 +15,7 @@ interface HomeProps {
 
 const Home: React.FC<HomeProps> = ({ heroContentVisible }) => {
   const [heroImageIndex, setHeroImageIndex] = useState(0);
+  usePageTitle();
 
   useEffect(() => {
     const intervalId = window.setInterval(() => {
@@ -41,7 +44,11 @@ const Home: React.FC<HomeProps> = ({ heroContentVisible }) => {
           backgroundPosition: heroSlides[heroImageIndex].position
         }}
       >
-        <div className={`hero-content ${heroContentVisible ? '' : 'hero-content-collapsed'}`} aria-hidden={!heroContentVisible}>
+        <div
+          className={`hero-content ${heroContentVisible ? '' : 'hero-content-collapsed'}`}
+          aria-hidden={!heroContentVisible}
+          inert={!heroContentVisible}
+        >
           <h1 className="hero-title" aria-label="FUNDETER">
             <span className="hero-title-letter">F</span>
             <span className="hero-title-letter">U</span>
@@ -89,22 +96,7 @@ const Home: React.FC<HomeProps> = ({ heroContentVisible }) => {
         </div>
       </section>
 
-      <section className="home-footer-bottom">
-        <div className="container home-footer-bottom-content">
-          <div className="home-footer-col">
-            <h4>FUNDETER-ORG</h4>
-            <p>
-              Somos una entidad sin ánimo de lucro con sede en Santa Marta - Magdalena, con más de 12 años de trayectoria institucional. Planeamos y transformamos territorios con sentido social.
-            </p>
-          </div>
-          <div className="home-footer-col">
-            <h4>Información de contacto</h4>
-            <p>✉️ info@fundeter.org</p>
-            <p>📲+57 313 744 9160</p>
-            <p>📍 Carrera 66 # 48 - 106 Casa M3 Urbanización San Lorenzo, Santa Marta D.T.C.H. - Colombia.</p>
-          </div>
-        </div>
-      </section>
+      <SiteFooter />
     </div>
   );
 };

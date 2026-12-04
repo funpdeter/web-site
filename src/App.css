@@ -39,6 +39,32 @@ main {
   color: #2E79CB;
 }
 
+/* Enlaces de correo y teléfono en pies y tarjetas de contacto. */
+.home-footer-col a,
+.info-content a {
+  color: inherit;
+  text-decoration: none;
+}
+
+.home-footer-col a:hover,
+.home-footer-col a:focus-visible,
+.info-content a:hover,
+.info-content a:focus-visible {
+  text-decoration: underline;
+}
+
+.not-found .page-hero {
+  min-height: 60vh;
+}
+
+.not-found-actions {
+  margin-top: 2rem;
+}
+
+.not-found-actions .cta-button.secondary {
+  border-color: #2E79CB !important;
+}
+
 @media (max-width: 768px) {
   .container {
     padding: 0 0.75rem;

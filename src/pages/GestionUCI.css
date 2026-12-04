@@ -251,6 +251,13 @@
   border: 1px dashed rgba(35, 79, 39, 0.18);
 }
 
+.uci-opportunities-status {
+  max-width: 760px;
+  margin: 0 auto 2.5rem;
+  text-align: center;
+  line-height: 1.6;
+}
+
 .opportunity-card {
   background-color: white;
   border: 2px solid #f0f0f0;
