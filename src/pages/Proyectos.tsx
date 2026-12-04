@@ -21,6 +21,8 @@ interface Proyecto {
   evidenciasListado?: string[];
   detalles: string;
   articulos?: Articulo[];
+  /** Justifica la descripción de la tarjeta. */
+  descripcionJustificada?: boolean;
 }
 
 const Proyectos: React.FC = () => {
@@ -146,6 +148,7 @@ const Proyectos: React.FC = () => {
         'Proyecto de asesoría técnica y científica para el suministro de una página web y disponibilidad de alojamiento web, con procesos de computación en la nube, destinados al almacenamiento, procesamiento, disponibilidad y acceso remoto a productos, documentos y conjuntos de datos generados en proyectos de ciencia, tecnología e innovación desarrollados por el grupo de investigación GIDEAM de la Universidad del Magdalena.',
       categoria: 'Investigación y Desarrollo',
       estado: 'En Ejecución',
+      descripcionJustificada: true,
       imagen: '/Proyecto_Cloud_GIDEAM_UM_FUNDETER.webp',
       evidencias: ['/Proyecto_Cloud_GIDEAM_UM_FUNDETER.webp', '/Aliado 2 con fondo.webp'],
       evidenciasListado: [
@@ -195,7 +198,9 @@ const Proyectos: React.FC = () => {
                 <div className="proyecto-content">
                   <div className="proyecto-categoria">{proyecto.categoria}</div>
                   <h3>{proyecto.titulo}</h3>
-                  <p>{proyecto.descripcion}</p>
+                  <p className={proyecto.descripcionJustificada ? 'proyecto-descripcion-justificada' : undefined}>
+                    {proyecto.descripcion}
+                  </p>
                   <button
                     type="button"
                     className="ver-mas-btn"

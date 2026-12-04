@@ -131,12 +131,15 @@
   text-align: center;
 }
 
-/* Justificado como en Quiénes Somos; la separación silábica (el documento es lang="es")
-   evita huecos grandes entre palabras en tarjetas angostas. */
 .proyecto-content p {
   color: #666;
   line-height: 1.6;
   margin-bottom: 1.5rem;
+}
+
+/* Solo para los proyectos marcados con descripcionJustificada. La separación silábica
+   (el documento es lang="es") reduce los huecos entre palabras en tarjetas angostas. */
+.proyecto-content p.proyecto-descripcion-justificada {
   text-align: justify;
   hyphens: auto;
 }

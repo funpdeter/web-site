@@ -8,6 +8,16 @@ export const CONTACT = {
     'Carrera 66 # 48 - 106 Casa M3 Urbanización San Lorenzo, Santa Marta D.T.C.H. - Colombia.'
 };
 
+// WhatsApp: número en formato internacional, solo dígitos.
+export const WHATSAPP_NUMBER = '573137449160';
+
+// En computador abre el chat en WhatsApp Web. En celulares WhatsApp Web no funciona
+// (redirige a la página de descarga), así que se usa wa.me, que abre la aplicación.
+export const getWhatsAppHref = (userAgent: string = typeof navigator === 'undefined' ? '' : navigator.userAgent) =>
+  /Android|iPhone|iPad|iPod|Mobile|Windows Phone/i.test(userAgent)
+    ? `https://wa.me/${WHATSAPP_NUMBER}`
+    : `https://web.whatsapp.com/send?phone=${WHATSAPP_NUMBER}`;
+
 export const ORGANIZATION_NAME = 'Fundación para la Planeación y el Desarrollo Territorial';
 
 export const ORGANIZATION_SUMMARY =
