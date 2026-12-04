@@ -127,7 +127,7 @@ const Proyectos: React.FC = () => {
       descripcion:
         'Proyecto de asesoría técnica en formulación de proyectos de infraestructura tecnológica y especializada con el fin de generar capacidades para el desarrollo integral de la formación, investigación e innovación.',
       categoria: 'Proyectos de Infraestructura',
-      estado: 'En Ejecución',
+      estado: 'Finalizado',
       imagen: '/Investigaciones2.webp',
       evidencias: ['/Investigaciones2.webp', '/Aluna_IA.webp'],
       evidenciasListado: [
@@ -137,6 +137,23 @@ const Proyectos: React.FC = () => {
       ],
       detalles:
         'Proyecto de asesoría técnica en formulación de proyectos de infraestructura tecnológica y especializada con el fin de generar capacidades para el desarrollo integral de la formación, investigación e innovación.'
+    },
+    {
+      id: 4,
+      titulo:
+        'ASESORÍA PARA EL SUMINISTRO DE UNA PÁGINA WEB Y DISPONIBILIDAD DE ALOJAMIENTO WEB (HOSTING), CON PROCESOS DE COMPUTACIÓN EN LA NUBE',
+      descripcion:
+        'Proyecto de asesoría técnica y científica para el suministro de una página web y disponibilidad de alojamiento web, con procesos de computación en la nube, destinados al almacenamiento, procesamiento, disponibilidad y acceso remoto a productos, documentos y conjuntos de datos generados en proyectos de ciencia, tecnología e innovación desarrollados por el grupo de investigación GIDEAM de la Universidad del Magdalena.',
+      categoria: 'Investigación y Desarrollo',
+      estado: 'En Ejecución',
+      imagen: '/Proyecto_Cloud_GIDEAM_UM_FUNDETER.webp',
+      evidencias: ['/Proyecto_Cloud_GIDEAM_UM_FUNDETER.webp', '/Aliado 2 con fondo.webp'],
+      evidenciasListado: [
+        'Asesoría en procesos landing, hosting y cloud computing',
+        'Divulgación de conocimiento'
+      ],
+      detalles:
+        'Proyecto de asesoría técnica y científica para el suministro de una página web y disponibilidad de alojamiento web, con procesos de computación en la nube, destinados al almacenamiento, procesamiento, disponibilidad y acceso remoto a productos, documentos y conjuntos de datos generados en proyectos de ciencia, tecnología e innovación desarrollados por el grupo de investigación GIDEAM de la Universidad del Magdalena.'
     }
   ];
 
