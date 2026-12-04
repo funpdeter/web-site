@@ -14,7 +14,7 @@ Este agente busca convocatorias y oportunidades de cooperacion, las evalua con e
   - Portal de Financiacion y Licitaciones de la UE (Erasmus+, EuropeAid y otras convocatorias para America Latina).
   - Banco Mundial: avisos de adquisiciones de proyectos en Colombia.
   - Grants.gov: solo convocatorias abiertas a cualquier postulante o a organizaciones extranjeras.
-- **Catalogo persistente** (`catalog.cjs`): las oportunidades pertinentes se guardan en el estado y se reevaluan en cada ciclo hasta su cierre, aunque la fuente falle un dia.
+- **Catalogo persistente** (`catalog.cjs`): guarda en el estado las oportunidades viables de las fuentes con API (respaldo si la fuente falla un dia) y las pertinentes de las fuentes de rastreo, que no se vuelven a visitar. Se reevaluan en cada ciclo hasta su cierre.
 - **Publicacion diaria e historico** (`publication.cjs`): el listado se fija por dia de Bogota; ciclos posteriores del mismo dia retiran lo vencido y completan cupos. El historico acumula solo lo que llego a publicarse.
 - **Robustez**: reintentos ante errores de red y respuestas 429/5xx, informe por fuente en cada ciclo, y pruebas automaticas que el workflow ejecuta antes de publicar.
 

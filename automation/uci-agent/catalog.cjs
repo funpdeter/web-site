@@ -8,8 +8,8 @@ const MAX_CATALOG_ENTRIES = 300;
 // Las fuentes con API se consultan en cada ciclo: si una convocatoria deja de aparecer
 // durante este plazo, se presume cerrada, cancelada o adjudicada.
 const REFRESHABLE_STALE_DAYS = 3;
-const MAX_DETAILS_LENGTH = 4000;
-const MAX_ELIGIBILITY_LENGTH = 2000;
+const MAX_DETAILS_LENGTH = 1500;
+const MAX_ELIGIBILITY_LENGTH = 1500;
 
 const STORED_FIELDS = [
   "id",
@@ -100,10 +100,19 @@ function listCatalogOpportunities(state) {
   return Object.values(ensureCatalog(state)).map((entry) => ({ ...entry }));
 }
 
+function removeFromCatalog(state, ids) {
+  const catalog = ensureCatalog(state);
+  for (const id of ids) {
+    delete catalog[id];
+  }
+  return catalog;
+}
+
 module.exports = {
   MAX_CATALOG_ENTRIES,
   compactOpportunity,
   mergeIntoCatalog,
+  removeFromCatalog,
   pruneCatalog,
   listCatalogOpportunities,
 };

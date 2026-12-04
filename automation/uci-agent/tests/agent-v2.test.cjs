@@ -12,7 +12,7 @@ const {
   buildPublicHistory,
   getPublicationDateKey,
 } = require("../publication.cjs");
-const { mergeIntoCatalog, pruneCatalog, listCatalogOpportunities } = require("../catalog.cjs");
+const { mergeIntoCatalog, removeFromCatalog, pruneCatalog, listCatalogOpportunities } = require("../catalog.cjs");
 const { parseEuropeAidIdentifier, mapSediaResult, mapWorldBankNotice } = require("../connectors-intl.cjs");
 const {
   buildSourceList,
@@ -278,7 +278,7 @@ test("el catálogo conserva convocatorias vigentes y depura vencidas o desaparec
     ],
     NOW
   );
-  assert.equal(state.catalog.vigente.detailsText.length, 4000);
+  assert.equal(state.catalog.vigente.detailsText.length, 1500);
   state.catalog.api.lastSeenAt = daysFromNow(-5);
   pruneCatalog(state, NOW);
   assert.deepEqual(listCatalogOpportunities(state).map((item) => item.id), ["vigente"]);
@@ -436,4 +436,20 @@ test("al reiniciar el histórico la selección ignora publicaciones anteriores",
     { now: NOW, previousHistory, ignorePublicationMemory: true }
   );
   assert.ok(reset.opportunities.some((record) => record.id === "mejor"));
+});
+
+test("el catálogo guarda solo viables de fuentes con API y pertinentes de rastreo", () => {
+  const { selectForCatalog } = require("../agent.cjs");
+  const apiViable = viableCandidate("api-viable", { refreshable: true });
+  const apiNotViable = viableCandidate("api-no", { refreshable: true, title: "Suministro de combustible", categoryCode: "V1.15101500" });
+  const crawled = viableCandidate("rastreo", { refreshable: false, deadlineIso: daysFromNow(1) });
+  assert.equal(apiViable.viable, true);
+  assert.equal(apiNotViable.viable, false);
+  assert.equal(crawled.viable, false);
+  assert.deepEqual(selectForCatalog([apiViable, apiNotViable, crawled]).map((item) => item.id).sort(), ["api-viable", "rastreo"]);
+
+  const state = { catalog: {} };
+  mergeIntoCatalog(state, [apiViable.opportunity, apiNotViable.opportunity], NOW);
+  removeFromCatalog(state, ["api-no"]);
+  assert.deepEqual(Object.keys(state.catalog), ["api-viable"]);
 });
