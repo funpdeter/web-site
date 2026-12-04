@@ -7,6 +7,7 @@ import Proyectos from './pages/Proyectos';
 import Servicios from './pages/Servicios';
 import GestionUCI from './pages/GestionUCI';
 import Contactos from './pages/Contactos';
+import NotFound from './pages/NotFound';
 import './App.css';
 
 function App() {
@@ -28,6 +29,7 @@ function App() {
             <Route path="/gestion-int" element={<GestionUCI />} />
             <Route path="/gestion-uci" element={<Navigate to="/gestion-int" replace />} />
             <Route path="/contactos" element={<Contactos />} />
+            <Route path="*" element={<NotFound />} />
           </Routes>
         </main>
       </div>

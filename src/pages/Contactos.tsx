@@ -1,8 +1,12 @@
 import React, { useEffect, useState } from 'react';
 import { playSpacebarClick, unlockKeyboardClickAudio } from '../audioEffects';
+import SiteFooter from '../components/SiteFooter';
+import { CONTACT } from '../siteInfo';
+import { usePageTitle } from '../usePageTitle';
 import './Contactos.css';
 
 const Contactos: React.FC = () => {
+  usePageTitle('Contactos');
   const [formData, setFormData] = useState({
     nombre: '',
     email: '',
@@ -111,7 +115,9 @@ const Contactos: React.FC = () => {
                   <div className="info-icon">✉️</div>
                   <div className="info-content">
                     <h3>Email</h3>
-                    <p>info@fundeter.org</p>
+                    <p>
+                      <a href={`mailto:${CONTACT.email}`}>{CONTACT.email}</a>
+                    </p>
                   </div>
                 </div>
 
@@ -119,7 +125,9 @@ const Contactos: React.FC = () => {
                   <div className="info-icon">📲</div>
                   <div className="info-content">
                     <h3>Teléfono</h3>
-                    <p>+57 313 744 9160</p>
+                    <p>
+                      <a href={CONTACT.phoneHref}>{CONTACT.phoneDisplay}</a>
+                    </p>
                   </div>
                 </div>
 
@@ -152,6 +160,7 @@ const Contactos: React.FC = () => {
                     type="text"
                     id="nombre"
                     name="nombre"
+                    autoComplete="name"
                     value={formData.nombre}
                     onChange={handleChange}
                     required
@@ -164,6 +173,7 @@ const Contactos: React.FC = () => {
                     type="email"
                     id="email"
                     name="email"
+                    autoComplete="email"
                     value={formData.email}
                     onChange={handleChange}
                     required
@@ -176,6 +186,7 @@ const Contactos: React.FC = () => {
                     type="tel"
                     id="telefono"
                     name="telefono"
+                    autoComplete="tel"
                     value={formData.telefono}
                     onChange={handleChange}
                   />
@@ -224,7 +235,10 @@ const Contactos: React.FC = () => {
                   {isSubmitting ? 'Enviando...' : 'Enviar mensaje'}
                 </button>
                 {submitStatus && (
-                  <p className={`form-status ${submitStatus.type}`}>
+                  <p
+                    className={`form-status ${submitStatus.type}`}
+                    role={submitStatus.type === 'error' ? 'alert' : 'status'}
+                  >
                     {submitStatus.message}
                   </p>
                 )}
@@ -260,22 +274,7 @@ const Contactos: React.FC = () => {
         </div>
       </section>
 
-      <section className="home-footer-bottom">
-        <div className="container home-footer-bottom-content">
-          <div className="home-footer-col">
-            <h4>FUNDETER-ORG</h4>
-            <p>
-              Somos una entidad sin ánimo de lucro con sede en Santa Marta - Magdalena, con más de 12 años de trayectoria institucional. Planeamos y transformamos territorios con sentido social.
-            </p>
-          </div>
-          <div className="home-footer-col">
-            <h4>Información de contacto</h4>
-            <p>✉️ info@fundeter.org</p>
-            <p>📲+57 313 744 9160</p>
-            <p>📍 Carrera 66 # 48 - 106 Casa M3 Urbanización San Lorenzo, Santa Marta D.T.C.H. - Colombia.</p>
-          </div>
-        </div>
-      </section>
+      <SiteFooter />
     </div>
   );
 };
