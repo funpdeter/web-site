@@ -1,8 +1,287 @@
 {
   "version": 2,
-  "updatedAt": "2026-12-04T21:33:11.377Z",
+  "updatedAt": "2026-12-05T05:04:54.591Z",
   "startedOn": "2026-12-04",
   "opportunities": [
+    {
+      "id": "h25f69253",
+      "sourceId": "eu-funding-tenders",
+      "title": "Capacity Building in Higher Education: Latin America",
+      "source": "Portal de Financiación y Licitaciones UE",
+      "sourceTier": "internacional",
+      "region": "EUROPA",
+      "deadline": "2027-02-09T00:00:00.000Z",
+      "amount": null,
+      "currency": "",
+      "amountUsd": null,
+      "scoreTotal": 18,
+      "recommendation": "Aplicar con alianza",
+      "isViable": true,
+      "themes": [
+        "Educación y formación",
+        "Fortalecimiento institucional y comunicación"
+      ],
+      "url": "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/topic-details/ERASMUS-EDU-2027-CBHE-REGION-10",
+      "publicationNumber": "ERASMUS-EDU-2027-CBHE-REGION-10",
+      "firstPublishedAt": "2026-12-04T21:22:55.028Z",
+      "firstSeenAt": "2026-12-04T21:22:55.028Z",
+      "lastSeenAt": "2026-12-05T05:04:54.591Z",
+      "lastPublishedAt": "2026-12-05T05:04:54.591Z",
+      "lastPublishedOn": "2026-12-05",
+      "publishCount": 2,
+      "isArchived": false
+    },
+    {
+      "id": "hc2bdd49f",
+      "sourceId": "eu-funding-tenders",
+      "title": "Capacity building in VET in Latin America",
+      "source": "Portal de Financiación y Licitaciones UE",
+      "sourceTier": "internacional",
+      "region": "EUROPA",
+      "deadline": "2027-05-12T00:00:00.000Z",
+      "amount": null,
+      "currency": "",
+      "amountUsd": null,
+      "scoreTotal": 18,
+      "recommendation": "Aplicar con alianza",
+      "isViable": true,
+      "themes": [
+        "Educación y formación",
+        "Fortalecimiento institucional y comunicación"
+      ],
+      "url": "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/topic-details/ERASMUS-EDU-2027-CB-VET-LA",
+      "publicationNumber": "ERASMUS-EDU-2027-CB-VET-LA",
+      "firstPublishedAt": "2026-12-04T21:22:55.028Z",
+      "firstSeenAt": "2026-12-04T21:22:55.028Z",
+      "lastSeenAt": "2026-12-05T05:04:54.591Z",
+      "lastPublishedAt": "2026-12-05T05:04:54.591Z",
+      "lastPublishedOn": "2026-12-05",
+      "publishCount": 2,
+      "isArchived": false
+    },
+    {
+      "id": "h45fb162f",
+      "sourceId": "secop-ii",
+      "title": "Prestación de servicios de capacitación integral a los servidores públicos de la administración municipal de el cerrito, con el…",
+      "source": "SECOP II",
+      "sourceTier": "nacional",
+      "region": "COLOMBIA",
+      "deadline": "2026-12-08T23:00:00.000Z",
+      "amount": 93000000,
+      "currency": "COP",
+      "amountUsd": 23250,
+      "scoreTotal": 21,
+      "recommendation": "Aplicar inmediatamente",
+      "isViable": true,
+      "themes": [
+        "Educación y formación"
+      ],
+      "url": "https://community.secop.gov.co/Public/Tendering/OpportunityDetail/Index?noticeUID=CO1.NTC.11302034",
+      "publicationNumber": "CO1.NTC.11302034",
+      "firstPublishedAt": "2026-12-05T05:04:54.591Z",
+      "firstSeenAt": "2026-12-05T05:04:54.591Z",
+      "lastSeenAt": "2026-12-05T05:04:54.591Z",
+      "lastPublishedAt": "2026-12-05T05:04:54.591Z",
+      "lastPublishedOn": "2026-12-05",
+      "publishCount": 1,
+      "isArchived": false
+    },
+    {
+      "id": "hf52965fe",
+      "sourceId": "secop-ii",
+      "title": "Prestacion de servicios de apoyo para el desarrollo de la actividad de capacitacion, recreación y esparcimiento para los…",
+      "source": "SECOP II",
+      "sourceTier": "nacional",
+      "region": "COLOMBIA",
+      "deadline": "2026-12-09T14:00:00.000Z",
+      "amount": 249770667,
+      "currency": "COP",
+      "amountUsd": 62442.66675,
+      "scoreTotal": 21,
+      "recommendation": "Aplicar inmediatamente",
+      "isViable": true,
+      "themes": [
+        "Educación y formación",
+        "Intervención social y comunitaria"
+      ],
+      "url": "https://community.secop.gov.co/Public/Tendering/OpportunityDetail/Index?noticeUID=CO1.NTC.11315640",
+      "publicationNumber": "CO1.NTC.11315640",
+      "firstPublishedAt": "2026-12-05T05:04:54.591Z",
+      "firstSeenAt": "2026-12-05T05:04:54.591Z",
+      "lastSeenAt": "2026-12-05T05:04:54.591Z",
+      "lastPublishedAt": "2026-12-05T05:04:54.591Z",
+      "lastPublishedOn": "2026-12-05",
+      "publishCount": 1,
+      "isArchived": false
+    },
+    {
+      "id": "h86b48544",
+      "sourceId": "secop-ii",
+      "title": "Servicios para la implementación y desarrollo de procesos pedagógicos, formativos y de apropiación social de la memoria, la…",
+      "source": "SECOP II",
+      "sourceTier": "nacional",
+      "region": "COLOMBIA",
+      "deadline": "2026-12-10T14:00:00.000Z",
+      "amount": 402327000,
+      "currency": "COP",
+      "amountUsd": 100581.75,
+      "scoreTotal": 21,
+      "recommendation": "Aplicar inmediatamente",
+      "isViable": true,
+      "themes": [
+        "Intervención social y comunitaria",
+        "Planeación y desarrollo territorial"
+      ],
+      "url": "https://community.secop.gov.co/Public/Tendering/OpportunityDetail/Index?noticeUID=CO1.NTC.11311453",
+      "publicationNumber": "CO1.NTC.11311453",
+      "firstPublishedAt": "2026-12-05T05:04:54.591Z",
+      "firstSeenAt": "2026-12-05T05:04:54.591Z",
+      "lastSeenAt": "2026-12-05T05:04:54.591Z",
+      "lastPublishedAt": "2026-12-05T05:04:54.591Z",
+      "lastPublishedOn": "2026-12-05",
+      "publishCount": 1,
+      "isArchived": false
+    },
+    {
+      "id": "h24ddf27",
+      "sourceId": "secop-ii",
+      "title": "Ejecución de acciones de transformación ambiental y paisajistica en el predio denominado antiguo campamento del corregimiento…",
+      "source": "SECOP II",
+      "sourceTier": "nacional",
+      "region": "COLOMBIA",
+      "deadline": "2026-12-13T00:00:00.000Z",
+      "amount": 174011305,
+      "currency": "COP",
+      "amountUsd": 43502.82625,
+      "scoreTotal": 21,
+      "recommendation": "Aplicar inmediatamente",
+      "isViable": true,
+      "themes": [
+        "Medio ambiente y gestión del riesgo"
+      ],
+      "url": "https://community.secop.gov.co/Public/Tendering/OpportunityDetail/Index?noticeUID=CO1.NTC.11312097",
+      "publicationNumber": "CO1.NTC.11312097",
+      "firstPublishedAt": "2026-12-05T05:04:54.591Z",
+      "firstSeenAt": "2026-12-05T05:04:54.591Z",
+      "lastSeenAt": "2026-12-05T05:04:54.591Z",
+      "lastPublishedAt": "2026-12-05T05:04:54.591Z",
+      "lastPublishedOn": "2026-12-05",
+      "publishCount": 1,
+      "isArchived": false
+    },
+    {
+      "id": "hc8534093",
+      "sourceId": "secop-ii",
+      "title": "Realizar la interventoría técnica, administrativa, financiera, social, ambiental, contable y juridica al contrato cuyo objeto…",
+      "source": "SECOP II",
+      "sourceTier": "nacional",
+      "region": "COLOMBIA",
+      "deadline": "2026-12-10T13:00:00.000Z",
+      "amount": 173942139,
+      "currency": "COP",
+      "amountUsd": 43485.53475,
+      "scoreTotal": 20,
+      "recommendation": "Aplicar inmediatamente",
+      "isViable": true,
+      "themes": [
+        "Medio ambiente y gestión del riesgo",
+        "Intervención social y comunitaria"
+      ],
+      "url": "https://community.secop.gov.co/Public/Tendering/OpportunityDetail/Index?noticeUID=CO1.NTC.11282947",
+      "publicationNumber": "CO1.NTC.11282947",
+      "firstPublishedAt": "2026-12-05T05:04:54.591Z",
+      "firstSeenAt": "2026-12-05T05:04:54.591Z",
+      "lastSeenAt": "2026-12-05T05:04:54.591Z",
+      "lastPublishedAt": "2026-12-05T05:04:54.591Z",
+      "lastPublishedOn": "2026-12-05",
+      "publishCount": 1,
+      "isArchived": false
+    },
+    {
+      "id": "hdcb64649",
+      "sourceId": "secop-ii",
+      "title": "Prestar los servicios para la implementación y puesta en operación de cinco (5) centros de experiencias tic en san cristóbal…",
+      "source": "SECOP II",
+      "sourceTier": "nacional",
+      "region": "COLOMBIA",
+      "deadline": "2026-12-10T14:00:00.000Z",
+      "amount": 1175010049,
+      "currency": "COP",
+      "amountUsd": 293752.51225,
+      "scoreTotal": 20,
+      "recommendation": "Aplicar inmediatamente",
+      "isViable": true,
+      "themes": [
+        "TIC, innovación y tecnologías emergentes",
+        "Educación y formación",
+        "Intervención social y comunitaria"
+      ],
+      "url": "https://community.secop.gov.co/Public/Tendering/OpportunityDetail/Index?noticeUID=CO1.NTC.11230122",
+      "publicationNumber": "CO1.NTC.11230122",
+      "firstPublishedAt": "2026-12-05T05:04:54.591Z",
+      "firstSeenAt": "2026-12-05T05:04:54.591Z",
+      "lastSeenAt": "2026-12-05T05:04:54.591Z",
+      "lastPublishedAt": "2026-12-05T05:04:54.591Z",
+      "lastPublishedOn": "2026-12-05",
+      "publishCount": 1,
+      "isArchived": false
+    },
+    {
+      "id": "h66cfb44e",
+      "sourceId": "secop-ii",
+      "title": "Realizar la interventoría técnica, administrativa, jurídica, financiera, contable, social, ambiental y de seguridad y salud en…",
+      "source": "SECOP II",
+      "sourceTier": "nacional",
+      "region": "COLOMBIA",
+      "deadline": "2026-12-10T15:00:00.000Z",
+      "amount": 122307957,
+      "currency": "COP",
+      "amountUsd": 30576.98925,
+      "scoreTotal": 20,
+      "recommendation": "Aplicar inmediatamente",
+      "isViable": true,
+      "themes": [
+        "Medio ambiente y gestión del riesgo",
+        "Intervención social y comunitaria"
+      ],
+      "url": "https://community.secop.gov.co/Public/Tendering/OpportunityDetail/Index?noticeUID=CO1.NTC.11253524",
+      "publicationNumber": "CO1.NTC.11253524",
+      "firstPublishedAt": "2026-12-05T05:04:54.591Z",
+      "firstSeenAt": "2026-12-05T05:04:54.591Z",
+      "lastSeenAt": "2026-12-05T05:04:54.591Z",
+      "lastPublishedAt": "2026-12-05T05:04:54.591Z",
+      "lastPublishedOn": "2026-12-05",
+      "publishCount": 1,
+      "isArchived": false
+    },
+    {
+      "id": "h86607570",
+      "sourceId": "secop-ii",
+      "title": "Realizar la interventoría técnica, administrativa, legal, financiera, social, ambiental, siso y contable para el contrato de…",
+      "source": "SECOP II",
+      "sourceTier": "nacional",
+      "region": "COLOMBIA",
+      "deadline": "2026-12-11T15:00:00.000Z",
+      "amount": 120000000,
+      "currency": "COP",
+      "amountUsd": 30000,
+      "scoreTotal": 20,
+      "recommendation": "Aplicar inmediatamente",
+      "isViable": true,
+      "themes": [
+        "Medio ambiente y gestión del riesgo",
+        "Intervención social y comunitaria"
+      ],
+      "url": "https://community.secop.gov.co/Public/Tendering/OpportunityDetail/Index?noticeUID=CO1.NTC.11305629",
+      "publicationNumber": "CO1.NTC.11305629",
+      "firstPublishedAt": "2026-12-05T05:04:54.591Z",
+      "firstSeenAt": "2026-12-05T05:04:54.591Z",
+      "lastSeenAt": "2026-12-05T05:04:54.591Z",
+      "lastPublishedAt": "2026-12-05T05:04:54.591Z",
+      "lastPublishedOn": "2026-12-05",
+      "publishCount": 1,
+      "isArchived": false
+    },
     {
       "id": "h4cf6c807",
       "sourceId": "secop-ii",
@@ -30,7 +309,7 @@
       "lastPublishedAt": "2026-12-04T21:33:11.377Z",
       "lastPublishedOn": "2026-12-04",
       "publishCount": 1,
-      "isArchived": false
+      "isArchived": true
     },
     {
       "id": "h8583c439",
@@ -59,7 +338,7 @@
       "lastPublishedAt": "2026-12-04T21:33:11.377Z",
       "lastPublishedOn": "2026-12-04",
       "publishCount": 1,
-      "isArchived": false
+      "isArchived": true
     },
     {
       "id": "h708e99e0",
@@ -88,7 +367,7 @@
       "lastPublishedAt": "2026-12-04T21:33:11.377Z",
       "lastPublishedOn": "2026-12-04",
       "publishCount": 1,
-      "isArchived": false
+      "isArchived": true
     },
     {
       "id": "h8e62c09f",
@@ -117,7 +396,7 @@
       "lastPublishedAt": "2026-12-04T21:33:11.377Z",
       "lastPublishedOn": "2026-12-04",
       "publishCount": 1,
-      "isArchived": false
+      "isArchived": true
     },
     {
       "id": "h24e450db",
@@ -145,7 +424,7 @@
       "lastPublishedAt": "2026-12-04T21:33:11.377Z",
       "lastPublishedOn": "2026-12-04",
       "publishCount": 1,
-      "isArchived": false
+      "isArchived": true
     },
     {
       "id": "ha9d5e86f",
@@ -173,7 +452,7 @@
       "lastPublishedAt": "2026-12-04T21:33:11.377Z",
       "lastPublishedOn": "2026-12-04",
       "publishCount": 1,
-      "isArchived": false
+      "isArchived": true
     },
     {
       "id": "hef144d90",
@@ -201,7 +480,7 @@
       "lastPublishedAt": "2026-12-04T21:33:11.377Z",
       "lastPublishedOn": "2026-12-04",
       "publishCount": 1,
-      "isArchived": false
+      "isArchived": true
     },
     {
       "id": "h2feaa710",
@@ -230,63 +509,7 @@
       "lastPublishedAt": "2026-12-04T21:33:11.377Z",
       "lastPublishedOn": "2026-12-04",
       "publishCount": 1,
-      "isArchived": false
-    },
-    {
-      "id": "h25f69253",
-      "sourceId": "eu-funding-tenders",
-      "title": "Capacity Building in Higher Education: Latin America",
-      "source": "Portal de Financiación y Licitaciones UE",
-      "sourceTier": "internacional",
-      "region": "EUROPA",
-      "deadline": "2027-02-09T00:00:00.000Z",
-      "amount": null,
-      "currency": "",
-      "amountUsd": null,
-      "scoreTotal": 18,
-      "recommendation": "Aplicar con alianza",
-      "isViable": true,
-      "themes": [
-        "Educación y formación",
-        "Fortalecimiento institucional y comunicación"
-      ],
-      "url": "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/topic-details/ERASMUS-EDU-2027-CBHE-REGION-10",
-      "publicationNumber": "ERASMUS-EDU-2027-CBHE-REGION-10",
-      "firstPublishedAt": "2026-12-04T21:22:55.028Z",
-      "firstSeenAt": "2026-12-04T21:22:55.028Z",
-      "lastSeenAt": "2026-12-04T21:33:11.377Z",
-      "lastPublishedAt": "2026-12-04T21:33:11.377Z",
-      "lastPublishedOn": "2026-12-04",
-      "publishCount": 1,
-      "isArchived": false
-    },
-    {
-      "id": "hc2bdd49f",
-      "sourceId": "eu-funding-tenders",
-      "title": "Capacity building in VET in Latin America",
-      "source": "Portal de Financiación y Licitaciones UE",
-      "sourceTier": "internacional",
-      "region": "EUROPA",
-      "deadline": "2027-05-12T00:00:00.000Z",
-      "amount": null,
-      "currency": "",
-      "amountUsd": null,
-      "scoreTotal": 18,
-      "recommendation": "Aplicar con alianza",
-      "isViable": true,
-      "themes": [
-        "Educación y formación",
-        "Fortalecimiento institucional y comunicación"
-      ],
-      "url": "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/topic-details/ERASMUS-EDU-2027-CB-VET-LA",
-      "publicationNumber": "ERASMUS-EDU-2027-CB-VET-LA",
-      "firstPublishedAt": "2026-12-04T21:22:55.028Z",
-      "firstSeenAt": "2026-12-04T21:22:55.028Z",
-      "lastSeenAt": "2026-12-04T21:33:11.377Z",
-      "lastPublishedAt": "2026-12-04T21:33:11.377Z",
-      "lastPublishedOn": "2026-12-04",
-      "publishCount": 1,
-      "isArchived": false
+      "isArchived": true
     }
   ]
 }
