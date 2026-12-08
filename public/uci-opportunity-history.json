@@ -1,6 +1,6 @@
 {
   "version": 2,
-  "updatedAt": "2026-12-07T17:50:31.574Z",
+  "updatedAt": "2026-12-08T05:54:06.369Z",
   "startedOn": "2026-12-04",
   "opportunities": [
     {
@@ -25,10 +25,10 @@
       "publicationNumber": "ERASMUS-EDU-2027-CBHE-REGION-10",
       "firstPublishedAt": "2026-12-04T21:22:55.028Z",
       "firstSeenAt": "2026-12-04T21:22:55.028Z",
-      "lastSeenAt": "2026-12-07T17:50:31.574Z",
-      "lastPublishedAt": "2026-12-07T17:50:31.574Z",
-      "lastPublishedOn": "2026-12-07",
-      "publishCount": 4,
+      "lastSeenAt": "2026-12-08T05:54:06.369Z",
+      "lastPublishedAt": "2026-12-08T05:54:06.369Z",
+      "lastPublishedOn": "2026-12-08",
+      "publishCount": 5,
       "isArchived": false
     },
     {
@@ -53,10 +53,231 @@
       "publicationNumber": "ERASMUS-EDU-2027-CB-VET-LA",
       "firstPublishedAt": "2026-12-04T21:22:55.028Z",
       "firstSeenAt": "2026-12-04T21:22:55.028Z",
-      "lastSeenAt": "2026-12-07T17:50:31.574Z",
-      "lastPublishedAt": "2026-12-07T17:50:31.574Z",
-      "lastPublishedOn": "2026-12-07",
-      "publishCount": 4,
+      "lastSeenAt": "2026-12-08T05:54:06.369Z",
+      "lastPublishedAt": "2026-12-08T05:54:06.369Z",
+      "lastPublishedOn": "2026-12-08",
+      "publishCount": 5,
+      "isArchived": false
+    },
+    {
+      "id": "h19ced2b6",
+      "sourceId": "secop-ii",
+      "title": "Realizar los estudios y diseños a detalle, permisos y licenciamiento de la nueva biblioteca comunitaria rafael pombo, ubicada en…",
+      "source": "SECOP II",
+      "sourceTier": "nacional",
+      "region": "COLOMBIA",
+      "deadline": "2026-12-14T16:00:00.000Z",
+      "amount": 288239262,
+      "currency": "COP",
+      "amountUsd": 72059.8155,
+      "scoreTotal": 20,
+      "recommendation": "Aplicar inmediatamente",
+      "isViable": true,
+      "themes": [
+        "Intervención social y comunitaria"
+      ],
+      "url": "https://community.secop.gov.co/Public/Tendering/OpportunityDetail/Index?noticeUID=CO1.NTC.11312973",
+      "publicationNumber": "CO1.NTC.11312973",
+      "firstPublishedAt": "2026-12-08T05:54:06.369Z",
+      "firstSeenAt": "2026-12-08T05:54:06.369Z",
+      "lastSeenAt": "2026-12-08T05:54:06.369Z",
+      "lastPublishedAt": "2026-12-08T05:54:06.369Z",
+      "lastPublishedOn": "2026-12-08",
+      "publishCount": 1,
+      "isArchived": false
+    },
+    {
+      "id": "h6990a969",
+      "sourceId": "secop-ii",
+      "title": "Prestación del servicio de transporte para los estudiantes beneficiarios de rutas escolares de las instituciones educativas…",
+      "source": "SECOP II",
+      "sourceTier": "nacional",
+      "region": "COLOMBIA",
+      "deadline": "2026-12-15T14:00:00.000Z",
+      "amount": 3500000000,
+      "currency": "COP",
+      "amountUsd": 875000,
+      "scoreTotal": 20,
+      "recommendation": "Aplicar inmediatamente",
+      "isViable": true,
+      "themes": [
+        "Educación y formación",
+        "Intervención social y comunitaria"
+      ],
+      "url": "https://community.secop.gov.co/Public/Tendering/OpportunityDetail/Index?noticeUID=CO1.NTC.11240239",
+      "publicationNumber": "CO1.NTC.11240239",
+      "firstPublishedAt": "2026-12-08T05:54:06.369Z",
+      "firstSeenAt": "2026-12-08T05:54:06.369Z",
+      "lastSeenAt": "2026-12-08T05:54:06.369Z",
+      "lastPublishedAt": "2026-12-08T05:54:06.369Z",
+      "lastPublishedOn": "2026-12-08",
+      "publishCount": 1,
+      "isArchived": false
+    },
+    {
+      "id": "h5fc6363b",
+      "sourceId": "secop-ii",
+      "title": "Prestar servicios especializados para implementar la fase i del proyecto de preservación digital",
+      "source": "SECOP II",
+      "sourceTier": "nacional",
+      "region": "COLOMBIA",
+      "deadline": "2026-12-15T15:00:00.000Z",
+      "amount": 822086906,
+      "currency": "COP",
+      "amountUsd": 205521.7265,
+      "scoreTotal": 20,
+      "recommendation": "Aplicar inmediatamente",
+      "isViable": true,
+      "themes": [
+        "TIC, innovación y tecnologías emergentes",
+        "Medio ambiente y gestión del riesgo"
+      ],
+      "url": "https://community.secop.gov.co/Public/Tendering/OpportunityDetail/Index?noticeUID=CO1.NTC.11242006",
+      "publicationNumber": "CO1.NTC.11242006",
+      "firstPublishedAt": "2026-12-08T05:54:06.369Z",
+      "firstSeenAt": "2026-12-08T05:54:06.369Z",
+      "lastSeenAt": "2026-12-08T05:54:06.369Z",
+      "lastPublishedAt": "2026-12-08T05:54:06.369Z",
+      "lastPublishedOn": "2026-12-08",
+      "publishCount": 1,
+      "isArchived": false
+    },
+    {
+      "id": "hd7b6dc39",
+      "sourceId": "secop-ii",
+      "title": "RESTAURACIÓN AMBIENTAL, DESARROLLO AGROFORESTAL Y FORTALECIMIENTO (Presentación de oferta)",
+      "source": "SECOP II",
+      "sourceTier": "nacional",
+      "region": "COLOMBIA",
+      "deadline": "2026-12-16T12:00:00.000Z",
+      "amount": 2599103667,
+      "currency": "COP",
+      "amountUsd": 649775.91675,
+      "scoreTotal": 20,
+      "recommendation": "Aplicar inmediatamente",
+      "isViable": true,
+      "themes": [
+        "Medio ambiente y gestión del riesgo",
+        "Intervención social y comunitaria"
+      ],
+      "url": "https://community.secop.gov.co/Public/Tendering/OpportunityDetail/Index?noticeUID=CO1.NTC.11315704",
+      "publicationNumber": "CO1.NTC.11315704",
+      "firstPublishedAt": "2026-12-08T05:54:06.369Z",
+      "firstSeenAt": "2026-12-08T05:54:06.369Z",
+      "lastSeenAt": "2026-12-08T05:54:06.369Z",
+      "lastPublishedAt": "2026-12-08T05:54:06.369Z",
+      "lastPublishedOn": "2026-12-08",
+      "publishCount": 1,
+      "isArchived": false
+    },
+    {
+      "id": "hf414556f",
+      "sourceId": "secop-ii",
+      "title": "PROMOCIÓN DEL EJERCICIO DE DERECHOS, LA AUTONOMÍA ECONÓMICA DE LAS MUJERES DE TUNJUELITO (Presentación de oferta)",
+      "source": "SECOP II",
+      "sourceTier": "nacional",
+      "region": "COLOMBIA",
+      "deadline": "2026-12-16T14:00:00.000Z",
+      "amount": 1862421333,
+      "currency": "COP",
+      "amountUsd": 465605.33325,
+      "scoreTotal": 20,
+      "recommendation": "Aplicar inmediatamente",
+      "isViable": true,
+      "themes": [
+        "Intervención social y comunitaria",
+        "Educación y formación"
+      ],
+      "url": "https://community.secop.gov.co/Public/Tendering/OpportunityDetail/Index?noticeUID=CO1.NTC.11313564",
+      "publicationNumber": "CO1.NTC.11313564",
+      "firstPublishedAt": "2026-12-08T05:54:06.369Z",
+      "firstSeenAt": "2026-12-08T05:54:06.369Z",
+      "lastSeenAt": "2026-12-08T05:54:06.369Z",
+      "lastPublishedAt": "2026-12-08T05:54:06.369Z",
+      "lastPublishedOn": "2026-12-08",
+      "publishCount": 1,
+      "isArchived": false
+    },
+    {
+      "id": "h6f8e4268",
+      "sourceId": "secop-ii",
+      "title": "Promoción y prevención en salud mental dirigidas a la comunidad de la Localidad de Usaquén (Manifestación de interés (Menor…",
+      "source": "SECOP II",
+      "sourceTier": "nacional",
+      "region": "COLOMBIA",
+      "deadline": "2026-12-17T21:00:00.000Z",
+      "amount": 487140516,
+      "currency": "COP",
+      "amountUsd": 121785.129,
+      "scoreTotal": 20,
+      "recommendation": "Aplicar inmediatamente",
+      "isViable": true,
+      "themes": [
+        "Intervención social y comunitaria"
+      ],
+      "url": "https://community.secop.gov.co/Public/Tendering/OpportunityDetail/Index?noticeUID=CO1.NTC.11311596",
+      "publicationNumber": "CO1.NTC.11311596",
+      "firstPublishedAt": "2026-12-08T05:54:06.369Z",
+      "firstSeenAt": "2026-12-08T05:54:06.369Z",
+      "lastSeenAt": "2026-12-08T05:54:06.369Z",
+      "lastPublishedAt": "2026-12-08T05:54:06.369Z",
+      "lastPublishedOn": "2026-12-08",
+      "publishCount": 1,
+      "isArchived": false
+    },
+    {
+      "id": "h2922d0b8",
+      "sourceId": "secop-ii",
+      "title": "Implementación de acciones de restauración, conservación y uso sostenible de la biodiversidad en áreas de alto valor ambiental y…",
+      "source": "SECOP II",
+      "sourceTier": "nacional",
+      "region": "COLOMBIA",
+      "deadline": "2026-12-17T21:30:00.000Z",
+      "amount": 2714413073,
+      "currency": "COP",
+      "amountUsd": 678603.26825,
+      "scoreTotal": 20,
+      "recommendation": "Aplicar inmediatamente",
+      "isViable": true,
+      "themes": [
+        "Medio ambiente y gestión del riesgo",
+        "Intervención social y comunitaria"
+      ],
+      "url": "https://community.secop.gov.co/Public/Tendering/OpportunityDetail/Index?noticeUID=CO1.NTC.11274301",
+      "publicationNumber": "CO1.NTC.11274301",
+      "firstPublishedAt": "2026-12-08T05:54:06.369Z",
+      "firstSeenAt": "2026-12-08T05:54:06.369Z",
+      "lastSeenAt": "2026-12-08T05:54:06.369Z",
+      "lastPublishedAt": "2026-12-08T05:54:06.369Z",
+      "lastPublishedOn": "2026-12-08",
+      "publishCount": 1,
+      "isArchived": false
+    },
+    {
+      "id": "h13f9a7d2",
+      "sourceId": "secop-ii",
+      "title": "Estudios y diseños para proyectos de infraestructura vial y social en el municipio de florencia, departamento del caquetá",
+      "source": "SECOP II",
+      "sourceTier": "nacional",
+      "region": "COLOMBIA",
+      "deadline": "2026-12-22T13:00:00.000Z",
+      "amount": 250000000,
+      "currency": "COP",
+      "amountUsd": 62500,
+      "scoreTotal": 20,
+      "recommendation": "Aplicar inmediatamente",
+      "isViable": true,
+      "themes": [
+        "Intervención social y comunitaria"
+      ],
+      "url": "https://community.secop.gov.co/Public/Tendering/OpportunityDetail/Index?noticeUID=CO1.NTC.11276868",
+      "publicationNumber": "CO1.NTC.11276868",
+      "firstPublishedAt": "2026-12-08T05:54:06.369Z",
+      "firstSeenAt": "2026-12-08T05:54:06.369Z",
+      "lastSeenAt": "2026-12-08T05:54:06.369Z",
+      "lastPublishedAt": "2026-12-08T05:54:06.369Z",
+      "lastPublishedOn": "2026-12-08",
+      "publishCount": 1,
       "isArchived": false
     },
     {
@@ -84,7 +305,7 @@
       "lastPublishedAt": "2026-12-07T17:50:31.574Z",
       "lastPublishedOn": "2026-12-07",
       "publishCount": 1,
-      "isArchived": false
+      "isArchived": true
     },
     {
       "id": "h7b0f19c6",
@@ -112,7 +333,7 @@
       "lastPublishedAt": "2026-12-07T17:50:31.574Z",
       "lastPublishedOn": "2026-12-07",
       "publishCount": 1,
-      "isArchived": false
+      "isArchived": true
     },
     {
       "id": "hc418236a",
@@ -141,7 +362,7 @@
       "lastPublishedAt": "2026-12-07T17:50:31.574Z",
       "lastPublishedOn": "2026-12-07",
       "publishCount": 1,
-      "isArchived": false
+      "isArchived": true
     },
     {
       "id": "h4965ebe8",
@@ -168,7 +389,7 @@
       "lastPublishedAt": "2026-12-07T17:50:31.574Z",
       "lastPublishedOn": "2026-12-07",
       "publishCount": 1,
-      "isArchived": false
+      "isArchived": true
     },
     {
       "id": "h9205a71f",
@@ -195,7 +416,7 @@
       "lastPublishedAt": "2026-12-07T17:50:31.574Z",
       "lastPublishedOn": "2026-12-07",
       "publishCount": 1,
-      "isArchived": false
+      "isArchived": true
     },
     {
       "id": "h9f6a52ba",
@@ -222,7 +443,7 @@
       "lastPublishedAt": "2026-12-07T17:50:31.574Z",
       "lastPublishedOn": "2026-12-07",
       "publishCount": 1,
-      "isArchived": false
+      "isArchived": true
     },
     {
       "id": "h44bd6ced",
@@ -249,7 +470,7 @@
       "lastPublishedAt": "2026-12-07T17:50:31.574Z",
       "lastPublishedOn": "2026-12-07",
       "publishCount": 1,
-      "isArchived": false
+      "isArchived": true
     },
     {
       "id": "hf9a5097f",
@@ -276,7 +497,7 @@
       "lastPublishedAt": "2026-12-07T17:50:31.574Z",
       "lastPublishedOn": "2026-12-07",
       "publishCount": 1,
-      "isArchived": false
+      "isArchived": true
     },
     {
       "id": "hb2b49624",
