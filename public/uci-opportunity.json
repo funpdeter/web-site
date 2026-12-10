@@ -1,96 +1,117 @@
 {
   "version": 2,
   "hasOpportunities": true,
-  "updatedAt": "2026-12-09T19:37:43.937Z",
-  "publicationDate": "2026-12-09",
+  "updatedAt": "2026-12-10T11:58:23.089Z",
+  "publicationDate": "2026-12-10",
   "reusedForPublicationDay": false,
   "opportunities": [
     {
-      "id": "h33a89544",
+      "id": "h965b4aca",
       "sourceId": "secop-ii",
-      "title": "Interventoría técnica, administrativa, financiera, legal, ambiental, social y sst del contrato de estudios, diseños…",
+      "title": "Implementar estrategias de promoción de los derechos, liderazgo, participación y prevención de las violencias basadas en género…",
+      "source": "SECOP II",
+      "sourceTier": "nacional",
+      "region": "COLOMBIA",
+      "deadline": "2026-12-14T13:00:00.000Z",
+      "amount": 447264890,
+      "currency": "COP",
+      "amountUsd": 111816.2225,
+      "scoreTotal": 22,
+      "recommendation": "Aplicar inmediatamente",
+      "isViable": true,
+      "themes": [
+        "Educación y formación",
+        "Intervención social y comunitaria"
+      ],
+      "url": "https://community.secop.gov.co/Public/Tendering/OpportunityDetail/Index?noticeUID=CO1.NTC.11282768",
+      "publicationNumber": "CO1.NTC.11282768"
+    },
+    {
+      "id": "h73cb8120",
+      "sourceId": "secop-ii",
+      "title": "Plataforma integral asistida por inteligencia artificial",
+      "source": "SECOP II",
+      "sourceTier": "nacional",
+      "region": "COLOMBIA",
+      "deadline": "2026-12-15T20:30:00.000Z",
+      "amount": 511708000,
+      "currency": "COP",
+      "amountUsd": 127927,
+      "scoreTotal": 21,
+      "recommendation": "Aplicar inmediatamente",
+      "isViable": true,
+      "themes": [
+        "TIC, innovación y tecnologías emergentes",
+        "Medio ambiente y gestión del riesgo"
+      ],
+      "url": "https://community.secop.gov.co/Public/Tendering/OpportunityDetail/Index?noticeUID=CO1.NTC.11317796",
+      "publicationNumber": "CO1.NTC.11317796"
+    },
+    {
+      "id": "ha99b1979",
+      "sourceId": "secop-ii",
+      "title": "Contratar el desarrollo de acciones de promoción, prevención, formación y fortalecimiento de capacidades orientadas a la…",
+      "source": "SECOP II",
+      "sourceTier": "nacional",
+      "region": "COLOMBIA",
+      "deadline": "2026-12-14T15:00:00.000Z",
+      "amount": 1561823887,
+      "currency": "COP",
+      "amountUsd": 390455.97175,
+      "scoreTotal": 20,
+      "recommendation": "Aplicar inmediatamente",
+      "isViable": true,
+      "themes": [
+        "Educación y formación",
+        "Fortalecimiento institucional y comunicación"
+      ],
+      "url": "https://community.secop.gov.co/Public/Tendering/OpportunityDetail/Index?noticeUID=CO1.NTC.11320304",
+      "publicationNumber": "CO1.NTC.11320304"
+    },
+    {
+      "id": "h693014bb",
+      "sourceId": "secop-ii",
+      "title": "Prestación del servicio de transporte para los estudiantes beneficiarios de rutas escolares de las instituciones educativas…",
       "source": "SECOP II",
       "sourceTier": "nacional",
       "region": "COLOMBIA",
       "deadline": "2026-12-15T14:00:00.000Z",
-      "amount": 722091126,
+      "amount": 3500000000,
       "currency": "COP",
-      "amountUsd": 180522.7815,
-      "scoreTotal": 19,
-      "recommendation": "Aplicar con alianza",
+      "amountUsd": 875000,
+      "scoreTotal": 20,
+      "recommendation": "Aplicar inmediatamente",
       "isViable": true,
       "themes": [
-        "Medio ambiente y gestión del riesgo",
+        "Educación y formación",
         "Intervención social y comunitaria"
       ],
-      "url": "https://community.secop.gov.co/Public/Tendering/OpportunityDetail/Index?noticeUID=CO1.NTC.11295432",
-      "publicationNumber": "CO1.NTC.11295432"
+      "url": "https://community.secop.gov.co/Public/Tendering/OpportunityDetail/Index?noticeUID=CO1.NTC.11322847",
+      "publicationNumber": "CO1.NTC.11322847"
     },
     {
-      "id": "hcc6b1213",
+      "id": "hb82efa69",
       "sourceId": "secop-ii",
-      "title": "Interventoría técnica, administrativa, financiera, contable, ambiental, social y jurídica a la consultoría especializada para la…",
+      "title": "Prestar servicios especializados para implementar la fase i del proyecto de preservación digital (presentación de oferta)",
       "source": "SECOP II",
       "sourceTier": "nacional",
       "region": "COLOMBIA",
-      "deadline": "2026-12-15T19:00:00.000Z",
-      "amount": 600000000,
+      "deadline": "2026-12-15T15:00:00.000Z",
+      "amount": 822086906,
       "currency": "COP",
-      "amountUsd": 150000,
-      "scoreTotal": 19,
-      "recommendation": "Aplicar con alianza",
+      "amountUsd": 205521.7265,
+      "scoreTotal": 20,
+      "recommendation": "Aplicar inmediatamente",
       "isViable": true,
       "themes": [
-        "Medio ambiente y gestión del riesgo",
-        "Intervención social y comunitaria"
+        "TIC, innovación y tecnologías emergentes",
+        "Medio ambiente y gestión del riesgo"
       ],
-      "url": "https://community.secop.gov.co/Public/Tendering/OpportunityDetail/Index?noticeUID=CO1.NTC.11312206",
-      "publicationNumber": "CO1.NTC.11312206"
+      "url": "https://community.secop.gov.co/Public/Tendering/OpportunityDetail/Index?noticeUID=CO1.NTC.11321336",
+      "publicationNumber": "CO1.NTC.11321336"
     },
     {
-      "id": "ha5fef138",
-      "sourceId": "secop-ii",
-      "title": "Ejecutar la Interventoria Contractual, Tecnica, Administrativa, Financiera, Contable, Ambiental, Social y Jurídica para la…",
-      "source": "SECOP II",
-      "sourceTier": "nacional",
-      "region": "COLOMBIA",
-      "deadline": "2026-12-15T20:00:00.000Z",
-      "amount": 657391700,
-      "currency": "COP",
-      "amountUsd": 164347.925,
-      "scoreTotal": 19,
-      "recommendation": "Aplicar con alianza",
-      "isViable": true,
-      "themes": [
-        "Medio ambiente y gestión del riesgo",
-        "Intervención social y comunitaria"
-      ],
-      "url": "https://community.secop.gov.co/Public/Tendering/OpportunityDetail/Index?noticeUID=CO1.NTC.11258905",
-      "publicationNumber": "CO1.NTC.11258905"
-    },
-    {
-      "id": "h54f3467a",
-      "sourceId": "secop-ii",
-      "title": "Realizar la interventoría técnica, administrativa, legal, financiera, social, ambiental, siso y contable para el contrato de…",
-      "source": "SECOP II",
-      "sourceTier": "nacional",
-      "region": "COLOMBIA",
-      "deadline": "2026-12-17T16:00:00.000Z",
-      "amount": 220072632,
-      "currency": "COP",
-      "amountUsd": 55018.158,
-      "scoreTotal": 19,
-      "recommendation": "Aplicar con alianza",
-      "isViable": true,
-      "themes": [
-        "Medio ambiente y gestión del riesgo",
-        "Intervención social y comunitaria"
-      ],
-      "url": "https://community.secop.gov.co/Public/Tendering/OpportunityDetail/Index?noticeUID=CO1.NTC.11270080",
-      "publicationNumber": "CO1.NTC.11270080"
-    },
-    {
-      "id": "h8416cd2b",
+      "id": "h4e608036",
       "sourceId": "secop-ii",
       "title": "Contratar la prestación de servicios para la ejecución de las metas de los proyectos de inversión no. 2635 reverdeciendo rafael…",
       "source": "SECOP II",
@@ -108,69 +129,48 @@
         "Medio ambiente y gestión del riesgo",
         "Fortalecimiento institucional y comunicación"
       ],
-      "url": "https://community.secop.gov.co/Public/Tendering/OpportunityDetail/Index?noticeUID=CO1.NTC.11230036",
-      "publicationNumber": "CO1.NTC.11230036"
+      "url": "https://community.secop.gov.co/Public/Tendering/OpportunityDetail/Index?noticeUID=CO1.NTC.11320154",
+      "publicationNumber": "CO1.NTC.11320154"
     },
     {
-      "id": "h42077fb4",
+      "id": "hdddf4fc2",
       "sourceId": "secop-ii",
-      "title": "Contratar el licenciamiento de microsoft 365 a5 educatión para docentes y personal administrativo de la institución…",
-      "source": "SECOP II",
-      "sourceTier": "nacional",
-      "region": "COLOMBIA",
-      "deadline": "2026-12-14T15:00:00.000Z",
-      "amount": 256273000,
-      "currency": "COP",
-      "amountUsd": 64068.25,
-      "scoreTotal": 19,
-      "recommendation": "Aplicar con alianza",
-      "isViable": true,
-      "themes": [
-        "Educación y formación",
-        "Planeación y desarrollo territorial"
-      ],
-      "url": "https://community.secop.gov.co/Public/Tendering/OpportunityDetail/Index?noticeUID=CO1.NTC.11295555",
-      "publicationNumber": "CO1.NTC.11295555"
-    },
-    {
-      "id": "h90bd7f54",
-      "sourceId": "secop-ii",
-      "title": "Mejoramiento de la infraestructura fisica en las sedes principales de las instituciones educativas urbanas jorge abel molina y…",
-      "source": "SECOP II",
-      "sourceTier": "nacional",
-      "region": "COLOMBIA",
-      "deadline": "2026-12-15T12:00:00.000Z",
-      "amount": 125000000,
-      "currency": "COP",
-      "amountUsd": 31250,
-      "scoreTotal": 19,
-      "recommendation": "Aplicar con alianza",
-      "isViable": true,
-      "themes": [
-        "Educación y formación"
-      ],
-      "url": "https://community.secop.gov.co/Public/Tendering/OpportunityDetail/Index?noticeUID=CO1.NTC.11299249",
-      "publicationNumber": "CO1.NTC.11299249"
-    },
-    {
-      "id": "he6369537",
-      "sourceId": "secop-ii",
-      "title": "Contratar la prestación de servicios para la ejecución de estrategias de promoción de la paz, la memoria y la reparación…",
+      "title": "Interventora técnica, sst, administrativa, financiera, ambiental y legal para la rehabilitación y/o mejoramiento y/o…",
       "source": "SECOP II",
       "sourceTier": "nacional",
       "region": "COLOMBIA",
       "deadline": "2026-12-15T13:00:00.000Z",
-      "amount": 810453000,
+      "amount": 351636492,
       "currency": "COP",
-      "amountUsd": 202613.25,
+      "amountUsd": 87909.123,
       "scoreTotal": 19,
       "recommendation": "Aplicar con alianza",
       "isViable": true,
       "themes": [
-        "Intervención social y comunitaria"
+        "Medio ambiente y gestión del riesgo"
       ],
-      "url": "https://community.secop.gov.co/Public/Tendering/OpportunityDetail/Index?noticeUID=CO1.NTC.11259297",
-      "publicationNumber": "CO1.NTC.11259297"
+      "url": "https://community.secop.gov.co/Public/Tendering/OpportunityDetail/Index?noticeUID=CO1.NTC.11316599",
+      "publicationNumber": "CO1.NTC.11316599"
+    },
+    {
+      "id": "h7733ed7c",
+      "sourceId": "secop-ii",
+      "title": "Contratar el alquiler de equipos multifuncionales para fotocopiado, impresión y escaneo de documentos y carteleria digital para…",
+      "source": "SECOP II",
+      "sourceTier": "nacional",
+      "region": "COLOMBIA",
+      "deadline": "2026-12-15T22:00:00.000Z",
+      "amount": 200000000,
+      "currency": "COP",
+      "amountUsd": 50000,
+      "scoreTotal": 19,
+      "recommendation": "Aplicar con alianza",
+      "isViable": true,
+      "themes": [
+        "TIC, innovación y tecnologías emergentes"
+      ],
+      "url": "https://community.secop.gov.co/Public/Tendering/OpportunityDetail/Index?noticeUID=CO1.NTC.11304598",
+      "publicationNumber": "CO1.NTC.11304598"
     },
     {
       "id": "h25f69253",
