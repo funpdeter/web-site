@@ -6270,17 +6270,17 @@
       "viable": true,
       "packageDir": "/home/runner/work/web-site/web-site/automation/uci-agent/output/2026/2026-12-10T11-58-23-344Z_secop-ii_interventoria-integral-tecnica-administrativa-fina",
       "emailMode": "console"
+    },
+    "h79f160bf": {
+      "at": "2026-12-12T12:53:29.951Z",
+      "sourceId": "secop-ii",
+      "url": "https://community.secop.gov.co/Public/Tendering/OpportunityDetail/Index?noticeUID=CO1.NTC.11343272",
+      "viable": true,
+      "packageDir": "/home/runner/work/web-site/web-site/automation/uci-agent/output/2026/2026-12-12T12-53-29-946Z_secop-ii_realizar-el-mejoramiento-de-los-salones-y-area-inf",
+      "emailMode": "console"
     }
   },
   "scans": [
-    {
-      "startedAt": "2026-11-28T14:42:14.250Z",
-      "endedAt": "2026-11-28T14:43:21.558Z",
-      "scannedCandidates": 21,
-      "viableCandidates": 5,
-      "sentNotifications": 0,
-      "transport": "console"
-    },
     {
       "startedAt": "2026-11-28T23:04:04.139Z",
       "endedAt": "2026-11-28T23:05:22.866Z",
@@ -9062,32 +9062,167 @@
           "ms": 1976
         }
       ]
+    },
+    {
+      "startedAt": "2026-12-12T12:51:54.450Z",
+      "endedAt": "2026-12-12T12:53:29.955Z",
+      "agentVersion": "2.0.0",
+      "scannedCandidates": 291,
+      "catalogCandidates": 6,
+      "evaluatedCandidates": 297,
+      "viableCandidates": 46,
+      "publishedOpportunities": 10,
+      "sentNotifications": 0,
+      "transport": "console",
+      "sources": [
+        {
+          "id": "secop-ii",
+          "ok": true,
+          "candidates": 218,
+          "ms": 931
+        },
+        {
+          "id": "minciencias",
+          "ok": true,
+          "candidates": 0,
+          "ms": 13276
+        },
+        {
+          "id": "ted-europa",
+          "ok": true,
+          "candidates": 0,
+          "ms": 1690
+        },
+        {
+          "id": "eu-funding-tenders",
+          "ok": true,
+          "candidates": 33,
+          "ms": 5487
+        },
+        {
+          "id": "world-bank",
+          "ok": true,
+          "candidates": 0,
+          "ms": 231
+        },
+        {
+          "id": "usaid",
+          "ok": true,
+          "candidates": 40,
+          "ms": 15409
+        },
+        {
+          "id": "apc-colombia",
+          "ok": true,
+          "candidates": 0,
+          "ms": 1781
+        },
+        {
+          "id": "mintic",
+          "ok": true,
+          "candidates": 0,
+          "ms": 1292
+        },
+        {
+          "id": "minambiente",
+          "ok": true,
+          "candidates": 0,
+          "ms": 1685
+        },
+        {
+          "id": "dps",
+          "ok": true,
+          "candidates": 0,
+          "ms": 1201
+        },
+        {
+          "id": "sgr",
+          "ok": true,
+          "candidates": 0,
+          "ms": 2299
+        },
+        {
+          "id": "gobernaciones",
+          "ok": true,
+          "candidates": 0,
+          "ms": 21066
+        },
+        {
+          "id": "findeter",
+          "ok": true,
+          "candidates": 0,
+          "ms": 5601
+        },
+        {
+          "id": "pnud",
+          "ok": true,
+          "candidates": 0,
+          "ms": 1927
+        },
+        {
+          "id": "europeaid",
+          "ok": true,
+          "candidates": 0,
+          "ms": 1976
+        },
+        {
+          "id": "bid-lab",
+          "ok": true,
+          "candidates": 0,
+          "ms": 1457
+        },
+        {
+          "id": "caf",
+          "ok": true,
+          "candidates": 0,
+          "ms": 1090
+        },
+        {
+          "id": "gef-small-grants",
+          "ok": true,
+          "candidates": 0,
+          "ms": 1424
+        },
+        {
+          "id": "giz",
+          "ok": true,
+          "candidates": 0,
+          "ms": 3508
+        },
+        {
+          "id": "embajadas",
+          "ok": true,
+          "candidates": 0,
+          "ms": 1090
+        },
+        {
+          "id": "google-org",
+          "ok": true,
+          "candidates": 0,
+          "ms": 1987
+        },
+        {
+          "id": "un-org",
+          "ok": true,
+          "candidates": 0,
+          "ms": 2696
+        },
+        {
+          "id": "wfp",
+          "ok": true,
+          "candidates": 0,
+          "ms": 3777
+        },
+        {
+          "id": "climate-funds",
+          "ok": true,
+          "candidates": 0,
+          "ms": 2351
+        }
+      ]
     }
   ],
   "catalog": {
-    "h90bd7f54": {
-      "id": "h90bd7f54",
-      "sourceId": "secop-ii",
-      "sourceName": "SECOP II",
-      "sourceTier": "nacional",
-      "region": "COLOMBIA",
-      "geography": "COLOMBIA",
-      "kind": "procurement",
-      "url": "https://community.secop.gov.co/Public/Tendering/OpportunityDetail/Index?noticeUID=CO1.NTC.11299249",
-      "title": "Mejoramiento de la infraestructura fisica en las sedes principales de las instituciones educativas urbanas jorge abel molina y…",
-      "summary": "Mejoramiento de la infraestructura fisica en las sedes principales de las instituciones educativas urbanas jorge abel molina y rufino quichoya en el municipio de el doncello caquetá. Entidad: MUNICIPIO EL DONCELLO. No Definido, Caquetá. Modalidad: Selección Abreviada de Menor Cuantía.",
-      "deadlineIso": "2026-12-15T12:00:00.000Z",
-      "amountUsd": 31250,
-      "detectedAmount": 125000000,
-      "detectedCurrency": "COP",
-      "publicationNumber": "CO1.NTC.11299249",
-      "categoryCode": "V1.72103300",
-      "refreshable": true,
-      "discoveredAt": "2026-12-11T22:36:45.413Z",
-      "detailsText": "MEJORAMIENTO DE LA INFRAESTRUCTURA FISICA EN LAS SEDES PRINCIPALES DE LAS INSTITUCIONES EDUCATIVAS URBANAS JORGE ABEL MOLINA Y RUFINO QUICHOYA EN EL MUNICIPIO DE EL DONCELLO CAQUETÁ MEJORAMIENTO DE LA INFRAESTRUCTURA FISICA EN LAS SEDES PRINCIPALES DE LAS INSTITUCIONES EDUCATIVAS URBANAS JORGE ABEL MOLINA Y RUFINO QUICHOYA EN EL MUNICIPIO DE EL DONCELLO CAQUETÁ MUNICIPIO EL DONCELLO Caquetá No Definido Selección Abreviada de Menor Cuantía Obra",
-      "firstSeenAt": "2026-12-04T21:27:27.268Z",
-      "lastSeenAt": "2026-12-11T22:37:55.387Z"
-    },
     "hef144d90": {
       "id": "hef144d90",
       "sourceId": "secop-ii",
@@ -9106,10 +9241,10 @@
       "publicationNumber": "CO1.NTC.11313561",
       "categoryCode": "V1.93141500",
       "refreshable": true,
-      "discoveredAt": "2026-12-11T22:36:45.414Z",
+      "discoveredAt": "2026-12-12T12:51:55.374Z",
       "detailsText": "PRESTAR SERVICIOS PARA DESARROLLAR ACTIVIDADES DE FORMACIÓN, SENSIBILIZACIÓN Y BIENESTAR DIRIGIDAS A LA COMUNIDAD DE LA LOCALIDAD DE BARRIOS UNIDOS, EN ESPECIAL A MUJERES, MUJERES CUIDADORAS Y FAMILIAS, EN CUMPLIMIENTO DE LAS METAS DE PREVENCIÓN DE VIOLENCIAS, CUIDADO Y AUTONOMÍA ECONÓMICA DE LOS PROYECTOS DE INVERSIÓN 2371 Y 2738 PRESTAR SERVICIOS PARA DESARROLLAR ACTIVIDADES DE FORMACIÓN, SENSIBILIZACIÓN Y BIENESTAR DIRIGIDAS A LA COMUNIDAD DE LA LOCALIDAD DE BARRIOS UNIDOS, EN ESPECIAL A MUJERES, MUJERES CUIDADORAS Y FAMILIA ALCALDÍA LOCAL DE BARRIOS UNIDOS Distrito Capital de Bogotá Bogotá Licitación pública Prestación de servicios",
       "firstSeenAt": "2026-12-04T21:27:27.268Z",
-      "lastSeenAt": "2026-12-11T22:37:55.387Z"
+      "lastSeenAt": "2026-12-12T12:53:29.687Z"
     },
     "he6369537": {
       "id": "he6369537",
@@ -9129,10 +9264,10 @@
       "publicationNumber": "CO1.NTC.11259297",
       "categoryCode": "V1.80101604",
       "refreshable": true,
-      "discoveredAt": "2026-12-11T22:36:45.414Z",
+      "discoveredAt": "2026-12-12T12:51:55.374Z",
       "detailsText": "CONTRATAR LA PRESTACIÓN DE SERVICIOS PARA LA EJECUCIÓN DE ESTRATEGIAS DE PROMOCIÓN DE LA PAZ, LA MEMORIA Y LA REPARACIÓN, COMBINADAS CON PROGRAMAS DE DESARROLLO PRODUCTIVO, PARA LA POBLACIÓN VÍCTIMA DEL CONFLICTO ARMADO EN LA LOCALIDAD DE USME A MONTO AGOTABLE CONTRATAR LA PRESTACIÓN DE SERVICIOS PARA LA EJECUCIÓN DE ESTRATEGIAS DE PROMOCIÓN DE LA PAZ, LA MEMORIA Y LA REPARACIÓN, COMBINADAS CON PROGRAMAS DE DESARROLLO PRODUCTIVO, PARA LA POBLACIÓN VÍCTIMA D ALCALDIA LOCAL DE USME Distrito Capital de Bogotá Bogotá Licitación pública Prestación de servicios",
       "firstSeenAt": "2026-12-04T21:27:27.268Z",
-      "lastSeenAt": "2026-12-11T22:37:55.387Z"
+      "lastSeenAt": "2026-12-12T12:53:29.687Z"
     },
     "h2feaa710": {
       "id": "h2feaa710",
@@ -9152,10 +9287,10 @@
       "publicationNumber": "CO1.NTC.11253768",
       "categoryCode": "V1.80101600",
       "refreshable": true,
-      "discoveredAt": "2026-12-11T22:36:45.414Z",
+      "discoveredAt": "2026-12-12T12:51:55.374Z",
       "detailsText": "IMPLEMENTAR ACCIONES INTEGRALES DE FORMACIÓN, SENSIBILIZACIÓN, FORTALECIMIENTO DE CAPACIDADES Y ARTICULACIÓN COMUNITARIA E INSTITUCIONAL PARA PREVENIR LAS VIOLENCIAS BASADAS EN GÉNERO, CONTRIBUIR A SU DISMINUCIÓN Y PROMOVER LA PROTECCIÓN, EL EMPODERAMIENTO, LA AUTONOMÍA Y EL EJERCICIO DE LOS DERECHOS DE LAS MUJERES DE LA LOCALIDAD MUJERES ALCALDIA LOCAL DE USME Distrito Capital de Bogotá Bogotá Licitación pública Prestación de servicios",
       "firstSeenAt": "2026-12-04T21:27:27.268Z",
-      "lastSeenAt": "2026-12-11T22:37:55.387Z"
+      "lastSeenAt": "2026-12-12T12:53:29.687Z"
     },
     "h6990a969": {
       "id": "h6990a969",
@@ -9198,10 +9333,10 @@
       "publicationNumber": "CO1.NTC.11295432",
       "categoryCode": "V1.81141501",
       "refreshable": true,
-      "discoveredAt": "2026-12-11T22:36:45.414Z",
+      "discoveredAt": "2026-12-12T12:51:55.375Z",
       "detailsText": "NTERVENTORÍA TÉCNICA, ADMINISTRATIVA, FINANCIERA, LEGAL, AMBIENTAL, SOCIAL Y SST DEL CONTRATO DE ESTUDIOS, DISEÑOS, LICENCIAMIENTO Y CONSTRUCCIÓN DE PARQUES Y ESPACIO PÚBLICO DEL MUNICIPIO DE FUNZA, CUNDINAMARCA. INTERVENTORÍA TÉCNICA, ADMINISTRATIVA, FINANCIERA, LEGAL, AMBIENTAL, SOCIAL Y SST DEL CONTRATO DE ESTUDIOS, DISEÑOS, LICENCIAMIENTO Y CONSTRUCCIÓN DE PARQUES Y ESPACIO PÚBLICO DEL MUNICIPIO DE FUNZA MUNICIPIO DE FUNZA - ALCALDÍA DE FUNZA Cundinamarca Funza Concurso de méritos abierto Interventoría",
       "firstSeenAt": "2026-12-04T21:27:27.268Z",
-      "lastSeenAt": "2026-12-11T22:37:55.387Z"
+      "lastSeenAt": "2026-12-12T12:53:29.687Z"
     },
     "h60323bff": {
       "id": "h60323bff",
@@ -9221,10 +9356,10 @@
       "publicationNumber": "CO1.NTC.11274977",
       "categoryCode": "V1.81101500",
       "refreshable": true,
-      "discoveredAt": "2026-12-11T22:36:45.414Z",
+      "discoveredAt": "2026-12-12T12:51:55.375Z",
       "detailsText": "INTERVENTORÍA TÉCNICA, ADMINISTRATIVA, FINANCIERA, JURÍDICA, AMBIENTAL Y SST AL CONTRATO QUE TIENEN POR OBJETO:  CONTRATAR LAS OBRAS PARA LA CONSTRUCCIÓN Y PUESTA EN MARCHA DE VIVEROS FORESTALES, CON UN SISTEMA DE BOMBEO SOSTENIBLE ABASTECIDO DE ENERGIA SOLAR FOTOVOLTAICA Y SISTEMA DE IOT PARA AUTOMATIZACION DEL SISTEMA DE RIEGO MEDIANTE DE DISPOSITIVOS MOVILES, EN LOS MUNICIPIOS PRIORIZADOS INTERVENTORÍA TÉCNICA, ADMINISTRATIVA, FINANCIERA, JURÍDICA, AMBIENTAL Y SST AL CONTRATO QUE TIENEN POR OBJETO:  CONTRATAR LAS OBRAS PARA LA CONSTRUCCIÓN Y PUESTA EN MARCHA DE VIVEROS FORESTALES, CON CORPORACIÓN AUTÓNOMA REGIONAL DEL CANAL DEL DIQUE Bolívar Cartagena Concurso de méritos abierto Interventoría",
       "firstSeenAt": "2026-12-04T21:27:27.268Z",
-      "lastSeenAt": "2026-12-11T22:37:55.387Z"
+      "lastSeenAt": "2026-12-12T12:53:29.687Z"
     },
     "h5fc6363b": {
       "id": "h5fc6363b",
@@ -9267,10 +9402,10 @@
       "publicationNumber": "CO1.NTC.11309596",
       "categoryCode": "V1.77101800",
       "refreshable": true,
-      "discoveredAt": "2026-12-11T22:36:45.415Z",
+      "discoveredAt": "2026-12-12T12:51:55.376Z",
       "detailsText": "INTERVENTORÍA TÉCNICA, ADMINISTRATIVA, FINANCIERA, JURIDICA Y AMBIENTAL PARA EL CONTRATO CUYO OBJETO ES  GESTIÓN SOCIOAMBIENTAL EN ÁREAS DE ESPECIAL IMPORTANCIA ECOLÓGICA PARA LA CONSERVACIÓN, RESTAURACIÓN Y USO SOSTENIBLE DE LA BIODIVERSIDAD Y SUS SERVICIOS ECOSISTEMICOS, EN EL DEPARTAMENTO DEL CESAR INTERVENTORIA EL COPEY CORPOCESAR Cesar No Definido Concurso de méritos abierto Interventoría",
       "firstSeenAt": "2026-12-04T21:27:27.268Z",
-      "lastSeenAt": "2026-12-11T22:37:55.387Z"
+      "lastSeenAt": "2026-12-12T12:53:29.687Z"
     },
     "hcc6b1213": {
       "id": "hcc6b1213",
@@ -9290,10 +9425,10 @@
       "publicationNumber": "CO1.NTC.11312206",
       "categoryCode": "V1.81101500",
       "refreshable": true,
-      "discoveredAt": "2026-12-11T22:36:45.415Z",
+      "discoveredAt": "2026-12-12T12:51:55.376Z",
       "detailsText": "INTERVENTORÍA TÉCNICA, ADMINISTRATIVA, FINANCIERA, CONTABLE, AMBIENTAL, SOCIAL Y JURÍDICA A LA CONSULTORÍA ESPECIALIZADA PARA LA ESTRUCTURACIÓN INTEGRAL, ESTUDIOS Y DISEÑOS DE INGENIERÍA A NIVEL DE FACTIBILIDAD Y DETALLE DEL CENTRO ESPECIAL DE RECLUSIÓN DEPARTAMENTAL PARA PERSONAS PRIVADAS DE LA LIBERTAD EN CALIDAD DE SINDICADOS. INTERVENTORÍA TÉCNICA, ADMINISTRATIVA, FINANCIERA, CONTABLE, AMBIENTAL, SOCIAL Y JURÍDICA A LA CONSULTORÍA ESPECIALIZADA PARA LA ESTRUCTURACIÓN INTEGRAL, ESTUDIOS Y DISEÑOS DE INGENIERÍA A NIVEL DE FA DEPARTAMENTO DE CUNDINAMARCA -SECRETARIA DE GOBIERNO Distrito Capital de Bogotá No Definido Concurso de méritos abierto Interventoría",
       "firstSeenAt": "2026-12-04T21:27:27.268Z",
-      "lastSeenAt": "2026-12-11T22:37:55.387Z"
+      "lastSeenAt": "2026-12-12T12:53:29.687Z"
     },
     "hc2bdd49f": {
       "id": "hc2bdd49f",
@@ -9313,10 +9448,10 @@
       "publicationNumber": "ERASMUS-EDU-2027-CB-VET-LA",
       "partnerRequired": true,
       "refreshable": true,
-      "discoveredAt": "2026-12-11T22:37:00.019Z",
+      "discoveredAt": "2026-12-12T12:52:10.932Z",
       "detailsText": "Capacity building in VET in Latin America Capacity building in the field of Vocational Education and Training (VET) ERASMUS-EDU-2027-CB-VET-LA",
       "firstSeenAt": "2026-12-04T21:27:27.268Z",
-      "lastSeenAt": "2026-12-11T22:37:55.387Z"
+      "lastSeenAt": "2026-12-12T12:53:29.687Z"
     },
     "h25f69253": {
       "id": "h25f69253",
@@ -9336,10 +9471,10 @@
       "publicationNumber": "ERASMUS-EDU-2027-CBHE-REGION-10",
       "partnerRequired": true,
       "refreshable": true,
-      "discoveredAt": "2026-12-11T22:37:00.020Z",
+      "discoveredAt": "2026-12-12T12:52:10.933Z",
       "detailsText": "Capacity Building in Higher Education: Latin America Capacity Building in Higher Education ERASMUS-EDU-2027-CBHE-REGION-10",
       "firstSeenAt": "2026-12-04T21:27:27.268Z",
-      "lastSeenAt": "2026-12-11T22:37:55.387Z"
+      "lastSeenAt": "2026-12-12T12:53:29.687Z"
     },
     "ha5fef138": {
       "id": "ha5fef138",
@@ -9359,10 +9494,10 @@
       "publicationNumber": "CO1.NTC.11258905",
       "categoryCode": "V1.81101500",
       "refreshable": true,
-      "discoveredAt": "2026-12-11T22:36:45.416Z",
+      "discoveredAt": "2026-12-12T12:51:55.376Z",
       "detailsText": "Ejecutar la Interventoria Contractual, Tecnica, Administrativa, Financiera, Contable, Ambiental, Social y Jurídica para la ejecución de los proyectos de obra denominados: CONSTRUCCIÓN PLAN MAESTRO DE ACUEDUCTO MUNICIPIO DE ÍQUIRA, HUILA Y CONSTRUCCIÓN DEL ALCANTARILLADO CACHIMBAL DEL MUNICIPIO DE GUADALUPE, DEPARTAMENTO DEL HUILA AHCMAIN09-026 SOCIEDAD DE ACUEDUCTOS ALCANTARILLADOS Y ASEO AGUAS DEL HUILA SA ESP Huila Neiva Concurso de méritos abierto Interventoría",
       "firstSeenAt": "2026-12-05T05:04:54.591Z",
-      "lastSeenAt": "2026-12-11T22:37:55.387Z"
+      "lastSeenAt": "2026-12-12T12:53:29.687Z"
     },
     "h4e9e4bb2": {
       "id": "h4e9e4bb2",
@@ -9405,10 +9540,10 @@
       "publicationNumber": "CO1.NTC.11304598",
       "categoryCode": "V1.80161801",
       "refreshable": true,
-      "discoveredAt": "2026-12-11T22:36:45.416Z",
+      "discoveredAt": "2026-12-12T12:51:55.377Z",
       "detailsText": "CONTRATAR EL ALQUILER DE EQUIPOS MULTIFUNCIONALES PARA FOTOCOPIADO, IMPRESIÓN Y ESCANEO DE DOCUMENTOS Y CARTELERIA DIGITAL PARA LA CDMB. (SAF-RG27- EQUIPOS MULTIPANTALLA-01NV) CONTRATAR EL ALQUILER DE EQUIPOS MULTIFUNCIONALES PARA FOTOCOPIADO, IMPRESIÓN Y ESCANEO DE DOCUMENTOS Y CARTELERIA DIGITAL PARA LA CDMB. (SAF-RG27- EQUIPOS MULTIPANTALLA-01NV) CORPORACIÓN AUTÓNOMA REGIONAL PARA LA DEFENSA DE LA MESETA DE BUCARAMANGA Santander No Definido Selección abreviada subasta inversa Suministros",
       "firstSeenAt": "2026-12-05T05:04:54.591Z",
-      "lastSeenAt": "2026-12-11T22:37:55.387Z"
+      "lastSeenAt": "2026-12-12T12:53:29.687Z"
     },
     "hd7b6dc39": {
       "id": "hd7b6dc39",
@@ -9428,10 +9563,10 @@
       "publicationNumber": "CO1.NTC.11315704",
       "categoryCode": "V1.77101700",
       "refreshable": true,
-      "discoveredAt": "2026-12-11T22:36:45.416Z",
+      "discoveredAt": "2026-12-12T12:51:55.378Z",
       "detailsText": "RESTAURACIÓN AMBIENTAL, DESARROLLO AGROFORESTAL Y FORTALECIMIENTO COMUNITARIO EN EL CONSEJO COMUNITARIO VILLA DEL RÍO DEL MUNICIPIO DE PUERTO CAICEDO, DEPARTAMENTO DE PUTUMAYO RESTAURACIÓN AMBIENTAL, DESARROLLO AGROFORESTAL Y FORTALECIMIENTO (Presentación de oferta) INSTITUCIÓN UNIVERSITARIA DEL PUTUMAYO Putumayo Mocoa Licitación pública Otro",
       "firstSeenAt": "2026-12-05T05:04:54.591Z",
-      "lastSeenAt": "2026-12-11T22:37:55.387Z"
+      "lastSeenAt": "2026-12-12T12:53:29.687Z"
     },
     "ha5fa6704": {
       "id": "ha5fa6704",
@@ -9451,10 +9586,10 @@
       "publicationNumber": "CO1.NTC.11280841",
       "categoryCode": "V1.81101500",
       "refreshable": true,
-      "discoveredAt": "2026-12-11T22:36:45.417Z",
+      "discoveredAt": "2026-12-12T12:51:55.378Z",
       "detailsText": "INTERVENTORIA TECNICA, ADMINISTRATIVA, FINANCIERA LEGAL Y AMBIENTAL AL PROYECTO DE MEJORAMIENTO DE VIA TERCIARIA MEDIANTE LA CONSTRUCCION DE PLACA HUELLA EN LA VIA CRUCE RUTA 45 CRUCE VIA ALTO PIRAVANTE, DEL MUNICIPIO DE CAMPOALEGRE DEPARTAMENTO DEL HUILA. INTERVENTORIA TECNICA, ADMINISTRATIVA, FINANCIERA LEGAL Y AMBIENTAL AL PROYECTO DE MEJORAMIENTO DE VIA TERCIARIA MEDIANTE LA CONSTRUCCION DE PLACA HUELLA EN LA VIA CRUCE RUTA 45 CRUCE GOBERNACION DEL HUILA* Huila No Definido Concurso de méritos abierto Interventoría",
       "firstSeenAt": "2026-12-05T05:04:54.591Z",
-      "lastSeenAt": "2026-12-11T22:37:55.387Z"
+      "lastSeenAt": "2026-12-12T12:53:29.687Z"
     },
     "hccf40bc2": {
       "id": "hccf40bc2",
@@ -9497,10 +9632,10 @@
       "publicationNumber": "CO1.NTC.11253867",
       "categoryCode": "V1.70171800",
       "refreshable": true,
-      "discoveredAt": "2026-12-11T22:36:45.417Z",
+      "discoveredAt": "2026-12-12T12:51:55.378Z",
       "detailsText": "RECUPERACIÓN DE LA CONECTIVIDAD HIDROLÓGICA Y ECOSISTÉMICA DEL CAÑO VIEJO ENTRE EL CORREGIMIENTO DE VALPARAISO Y EL CORREGIMIENTO DE LA MADERA, MUNICIPIO DE SAN PELAYO, DEPARTAMENTO DE CÓRDOBA RECUPERACIÓN DE LA CONECTIVIDAD HIDROLÓGICA Y ECOSISTÉMICA DEL CAÑO VIEJO ENTRE EL CORREGIMIENTO DE VALPARAISO Y EL CORREGIMIENTO DE LA MADERA, MUNICIPIO DE SAN PELAYO, DEPARTAMENTO DE CÓRDOBA CORPORACIÓN AUTÓNOMA REGIONAL DE LOS VALLES DEL SINÚ Y DEL SAN JORGE - CVS Córdoba No Definido Licitación pública Obra Publica Obra",
       "firstSeenAt": "2026-12-06T14:52:09.668Z",
-      "lastSeenAt": "2026-12-11T22:37:55.387Z"
+      "lastSeenAt": "2026-12-12T12:53:29.687Z"
     },
     "h263fd649": {
       "id": "h263fd649",
@@ -9520,10 +9655,10 @@
       "publicationNumber": "CO1.NTC.11304650",
       "categoryCode": "V1.60105200",
       "refreshable": true,
-      "discoveredAt": "2026-12-11T22:36:45.417Z",
+      "discoveredAt": "2026-12-12T12:51:55.378Z",
       "detailsText": "PRESTAR LOS SERVICIOS PARA IMPLEMENTAR UN PROYECTO COMUNITARIO DE FORMACIÓN, SENSIBILIZACIÓN Y APROPIACIÓN DEL CÓDIGO NACIONAL DE SE-GURIDAD Y CONVIVENCIA CIUDADANA EN BARRIOS UNIDOS, EN EL MARCO DEL PROYECTO DE INVERSIÓN 2378 PRESTAR LOS SERVICIOS PARA IMPLEMENTAR UN PROYECTO COMUNITARIO DE FORMACIÓN, SENSIBILIZACIÓN Y APROPIACIÓN DEL CÓDIGO NACIONAL DE SE-GURIDAD Y CONVIVENCIA CIUDADANA EN BARRIOS UNIDOS, EN EL MARCO DEL ALCALDÍA LOCAL DE BARRIOS UNIDOS Distrito Capital de Bogotá Bogotá Selección Abreviada de Menor Cuantía Prestación de servicios",
       "firstSeenAt": "2026-12-06T14:52:09.668Z",
-      "lastSeenAt": "2026-12-11T22:37:55.387Z"
+      "lastSeenAt": "2026-12-12T12:53:29.687Z"
     },
     "hb2b49624": {
       "id": "hb2b49624",
@@ -9566,10 +9701,10 @@
       "publicationNumber": "CO1.NTC.11313564",
       "categoryCode": "V1.86111600",
       "refreshable": true,
-      "discoveredAt": "2026-12-11T22:36:45.417Z",
+      "discoveredAt": "2026-12-12T12:51:55.378Z",
       "detailsText": "PRESTACIÓN DE SERVICIOS PARA IMPLEMENTAR UNA ESTRATEGIA INTEGRAL PARA LA PREVENCIÓN DE LAS VIOLENCIAS CONTRA LAS MUJERES Y EL FEMINICIDIO, LA PROMOCIÓN DEL EJERCICIO DE DERECHOS, LA\nAUTONOMÍA ECONÓMICA DE LAS MUJERES DE TUNJUELITO, POR MEDIO DE LA EJECUCIÓN DE ACCIONES DE SENSIBILIZACIÓN, FORMACIÓN, RESPIRO, AFIANZAMIENTO DE REDES Y CUIDADO, ARTICULADAS A LOS PROYECTOS DE INVERSIÓN 2816 TUNJUELITO LIBRE DE VIOLENCIA Y FEMINICIDIO Y 2819 CUIDANDO CUIDADORAS PROMOCIÓN DEL EJERCICIO DE DERECHOS, LA AUTONOMÍA ECONÓMICA DE LAS MUJERES DE TUNJUELITO (Presentación de oferta) ALCALDIA LOCAL DE TUNJUELITO Distrito Capital de Bogotá Bogotá Licitación pública Prestación de servicios",
       "firstSeenAt": "2026-12-06T14:52:09.668Z",
-      "lastSeenAt": "2026-12-11T22:37:55.387Z"
+      "lastSeenAt": "2026-12-12T12:53:29.687Z"
     },
     "h9e2c543b": {
       "id": "h9e2c543b",
@@ -9589,10 +9724,10 @@
       "publicationNumber": "CO1.NTC.11295396",
       "categoryCode": "V1.93151500",
       "refreshable": true,
-      "discoveredAt": "2026-12-11T22:36:45.417Z",
+      "discoveredAt": "2026-12-12T12:51:55.379Z",
       "detailsText": "PRESTAR LOS SERVICIOS PARA EL DESARROLLO E IMPLEMENTACIÓN DE ACCIONES TERRITORIALES, COMUNITARIAS Y PEDAGÓGICAS EN EL MARCO DE LA ESTRATEGIA TERRITORIAL DE SALUD MENTAL DE LA LOCALIDAD DE CHAPINERO, INCLUYENDO LOS APOYOS PEDAGÓGICOS Y MATERIALES NECESARIOS PARA SU EJECUCIÓN SALUD MENTAL ALCALDÍA LOCAL DE CHAPINERO - FONDO DE DESARROLLO LOCAL Distrito Capital de Bogotá Bogotá Selección Abreviada de Menor Cuantía Prestación de servicios",
       "firstSeenAt": "2026-12-06T14:52:09.668Z",
-      "lastSeenAt": "2026-12-11T22:37:55.387Z"
+      "lastSeenAt": "2026-12-12T12:53:29.687Z"
     },
     "hf4e79a08": {
       "id": "hf4e79a08",
@@ -9612,10 +9747,10 @@
       "publicationNumber": "CO1.NTC.11304288",
       "categoryCode": "V1.43211500",
       "refreshable": true,
-      "discoveredAt": "2026-12-11T22:36:45.417Z",
+      "discoveredAt": "2026-12-12T12:51:55.379Z",
       "detailsText": "REALIZAR LA PRESTACIÓN DEL SERVICIO PARA PROMOVER ESTRATEGIAS PEDAGÓGICAS QUE CONTRIBUYAN AL FORTALECIMIENTO DE CAPACIDADES PARA LA CONSTRUCCIÓN DE PAZ, LA PROMOCIÓN DE LA MEMORIA Y LA REPARACIÓN INTEGRAL, ASÍ COMO EL FOMENTO DE LA RECONCILIACIÓN, LA PARTICIPACIÓN Y LA RECONSTRUCCIÓN DEL TEJIDO SOCIAL, DIRIGIDA A LA POBLACIÓN VÍCTIMA DEL CONFLICTO ARMADO RESIDENTE EN LA LOCALIDAD DE BARRIOS UNIDOS. REALIZAR LA PRESTACIÓN DEL SERVICIO PARA PROMOVER ESTRATEGIAS PEDAGÓGICAS QUE CONTRIBUYAN AL FORTALECIMIENTO DE CAPACIDADES PARA LA CONSTRUCCIÓN DE PAZ, LA PROMOCIÓN DE LA MEMORIA Y LA REPARACIÓN INTE ALCALDÍA LOCAL DE BARRIOS UNIDOS Distrito Capital de Bogotá Bogotá Selección Abreviada de Menor Cuantía Prestación de servicios",
       "firstSeenAt": "2026-12-06T14:52:09.668Z",
-      "lastSeenAt": "2026-12-11T22:37:55.387Z"
+      "lastSeenAt": "2026-12-12T12:53:29.687Z"
     },
     "ha232ae02": {
       "id": "ha232ae02",
@@ -9635,10 +9770,10 @@
       "publicationNumber": "CO1.NTC.11251867",
       "categoryCode": "V1.70131500",
       "refreshable": true,
-      "discoveredAt": "2026-12-11T22:36:45.418Z",
+      "discoveredAt": "2026-12-12T12:51:55.379Z",
       "detailsText": "DESARROLLO DE ACCIONES DE CONSERVACIÓN EN LA ZONA DE RECARGA DEL ACUÍFERO DEL VALLE DEL PATÍA EN TERRITORIOS COLECTIVOS DE LAS COMUNIDADES AFROCOLOMBIANAS, EN LOS MUNICIPIOS DE PATÍA Y MERCADERES DEPARTAMENTO DEL CAUCA CRC-LP-0001-2026 CORPORACION AUTONOMA REGIONAL DEL CAUCA  12 Cauca Popayán Licitación pública Obra Publica Obra",
       "firstSeenAt": "2026-12-06T14:52:09.668Z",
-      "lastSeenAt": "2026-12-11T22:37:55.387Z"
+      "lastSeenAt": "2026-12-12T12:53:29.687Z"
     },
     "hf5495197": {
       "id": "hf5495197",
@@ -9658,10 +9793,10 @@
       "publicationNumber": "CO1.NTC.11290126",
       "categoryCode": "V1.78141600",
       "refreshable": true,
-      "discoveredAt": "2026-12-11T22:36:45.418Z",
+      "discoveredAt": "2026-12-12T12:51:55.379Z",
       "detailsText": "REALIZAR LA INTERVENTORIA TÉCNICA, ADMINISTRATIVA, FINANCIERA, CONTABLE, JURÍDICA, AMBIENTAL Y SOCIAL EN EL MARCO DEL CONTRATO DENOMINADO: SUMINISTRAR COMPLEMENTO ALIMENTARIO PARA EL PROGRAMA DE ALIMENTACIÓN ESCOLAR - PAE DURANTE EL CALENDARIO ESCOLAR Y EN LA JORNADA ACADÉMICA DE LOS NIÑOS, NIÑAS, ADOLESCENTES Y JÓVENES REGISTRADOS EN LA MATRÍCULA OFICIAL PARA EL CALENDARIO ESCOLAR DEL AÑO 2027 DEL MUNICIPIO DE QUIBDÓ INTERVENTORÍA PAE 2027 ALCALDIA MUNICIPIO DE QUIBDO Chocó Quibdó Concurso de méritos abierto Interventoría",
       "firstSeenAt": "2026-12-06T14:52:09.668Z",
-      "lastSeenAt": "2026-12-11T22:37:55.387Z"
+      "lastSeenAt": "2026-12-12T12:53:29.687Z"
     },
     "hc2182044": {
       "id": "hc2182044",
@@ -9681,10 +9816,10 @@
       "publicationNumber": "CO1.NTC.11313613",
       "categoryCode": "V1.80101600",
       "refreshable": true,
-      "discoveredAt": "2026-12-11T22:36:45.418Z",
+      "discoveredAt": "2026-12-12T12:51:55.379Z",
       "detailsText": "CONTRATAR LA PRESTACIÓN DE SERVICIOS PARA LA EJECUCION DE LAS  METAS DE LOS PROYECTOS DE INVERSIÓN No. 2635 REVERDECIENDO RAFAEL URIBE URIBE y 2700 RESTAURACIÓN ECOLOGICA INTEGRAL EN RAFAEL URIBE URIBE, A TRAVES DEL DESARROLLO DE ACCIONES DE RESTAURACIÓN ECOLOGICA, \nEDUCACIÓN AMBIENTAL, AGRICULTURA URBANA, JARDINERÍA, ARBOLADO URBANO Y GESTION INTEGRAL DE RESIDUOS SÓLIDOS EN LA LOCALIDAD DE RAFAEL URIBE URIBE FDLRUU-SAMC-006-2026 _2 ALCALDIA LOCAL RAFAEL URIBE URIBE Distrito Capital de Bogotá No Definido Selección Abreviada de Menor Cuantía Prestación de servicios",
       "firstSeenAt": "2026-12-06T14:52:09.668Z",
-      "lastSeenAt": "2026-12-11T22:37:55.387Z"
+      "lastSeenAt": "2026-12-12T12:53:29.687Z"
     },
     "h54f3467a": {
       "id": "h54f3467a",
@@ -9704,10 +9839,10 @@
       "publicationNumber": "CO1.NTC.11270080",
       "categoryCode": "V1.81101500",
       "refreshable": true,
-      "discoveredAt": "2026-12-11T22:36:45.420Z",
+      "discoveredAt": "2026-12-12T12:51:55.381Z",
       "detailsText": "REALIZAR LA INTERVENTORÍA TÉCNICA, ADMINISTRATIVA, LEGAL, FINANCIERA, SOCIAL, AMBIENTAL, SISO Y CONTABLE PARA EL CONTRATO DE ESTUDIOS, DISEÑOS Y OBRA PÚBLICA QUE RESULTE DE LA LICITACIÓN FDLSUBA-LP-024-2026 (167241) CUYO OBJETO CORRESPONDE A  EJECUTAR ACCIONES INTEGRALES DE REVITALIZACIÓN URBANA, ESTUDIOS Y DISEÑOS PARA LA RECUPERACIÓN, ADECUACIÓN, MEJORAMIENTO Y APROVECHAMIENTO DE ESPACIOS PÚBLICOS PRIORIZADOS EN LA LOCALIDAD DE SUBA BAJO LA MODALIDAD DE LLAVE EN MANO REALIZAR LA INTERVENTORÍA TÉCNICA, ADMINISTRATIVA, LEGAL, FINANCIERA, SOCIAL, AMBIENTAL, SISO Y CONTABLE PARA EL CONTRATO DE ESTUDIOS, DISEÑOS Y OBRA PÚBLICA QUE RESULTE DE LA LICITACIÓN FDLSUBA-LP-02 ALCALDÍA LOCAL DE SUBA Distrito Capital de Bogotá Bogotá Concurso de méritos abierto Interventoría",
       "firstSeenAt": "2026-12-06T23:44:51.340Z",
-      "lastSeenAt": "2026-12-11T22:37:55.387Z"
+      "lastSeenAt": "2026-12-12T12:53:29.687Z"
     },
     "h6f8e4268": {
       "id": "h6f8e4268",
@@ -9727,10 +9862,10 @@
       "publicationNumber": "CO1.NTC.11311596",
       "categoryCode": "V1.93131700",
       "refreshable": true,
-      "discoveredAt": "2026-12-11T22:36:45.420Z",
+      "discoveredAt": "2026-12-12T12:51:55.382Z",
       "detailsText": "Contratar los servicios para ejecutar las acciones complementarias de promoción y prevención en salud mental dirigidas a la comunidad de la Localidad de Usaquén, en el contexto del proyecto de inversión 2660  Usaquén Territorio Saludable y sin Barreras Promoción y prevención en salud mental dirigidas a la comunidad de la Localidad de Usaquén (Manifestación de interés (Menor Cuantía)) ALCALDIA LOCAL DE USAQUEN Distrito Capital de Bogotá Bogotá Selección Abreviada de Menor Cuantía Prestación de servicios",
       "firstSeenAt": "2026-12-06T23:44:51.340Z",
-      "lastSeenAt": "2026-12-11T22:37:55.387Z"
+      "lastSeenAt": "2026-12-12T12:53:29.687Z"
     },
     "h2922d0b8": {
       "id": "h2922d0b8",
@@ -9750,10 +9885,10 @@
       "publicationNumber": "CO1.NTC.11274301",
       "categoryCode": "V1.70151800",
       "refreshable": true,
-      "discoveredAt": "2026-12-11T22:36:45.420Z",
+      "discoveredAt": "2026-12-12T12:51:55.382Z",
       "detailsText": "IMPLEMENTACIÓN DE ACCIONES DE RESTAURACIÓN, CONSERVACIÓN Y USO SOSTENIBLE DE LA BIODIVERSIDAD EN ÁREAS DE ALTO VALOR AMBIENTAL Y ESTRATÉGICO PARA LA GESTIÓN INTEGRAL DEL RECURSO HÍDRICO EN EL MUNICIPIO DE LA PAZ, DEPARTAMENTO DEL CESAR IMPLEMENTACIÓN DE ACCIONES DE RESTAURACIÓN, CONSERVACIÓN Y USO SOSTENIBLE DE LA BIODIVERSIDAD EN ÁREAS DE ALTO VALOR AMBIENTAL Y ESTRATÉGICO PARA LA GESTIÓN INTEGRAL DEL RECURSO HÍDRICO CORPOCESAR Cesar No Definido Licitación pública Obra Publica Obra",
       "firstSeenAt": "2026-12-06T23:44:51.340Z",
-      "lastSeenAt": "2026-12-11T22:37:55.387Z"
+      "lastSeenAt": "2026-12-12T12:53:29.687Z"
     },
     "h8dbef703": {
       "id": "h8dbef703",
@@ -9773,10 +9908,10 @@
       "publicationNumber": "CO1.NTC.11303972",
       "categoryCode": "V1.72102900",
       "refreshable": true,
-      "discoveredAt": "2026-12-11T22:36:45.421Z",
+      "discoveredAt": "2026-12-12T12:51:55.383Z",
       "detailsText": "MEJORAMIENTO Y OPTIMIZACIÓN DE LAS INSTITUCIONES EDUCATIVAS ISCALA, LOBATICA, LA COLORADA, CHITACOMAR, URENGUE RUJAS Y LA PRESENTACIÓN. SAMC-SPM-011-2026 ALCALDÍA DE CHINACOTA Norte de Santander Chinácota Selección Abreviada de Menor Cuantía Obra",
       "firstSeenAt": "2026-12-06T23:44:51.340Z",
-      "lastSeenAt": "2026-12-11T22:37:55.387Z"
+      "lastSeenAt": "2026-12-12T12:53:29.687Z"
     },
     "h19fee61": {
       "id": "h19fee61",
@@ -9796,10 +9931,10 @@
       "publicationNumber": "CO1.NTC.11311968",
       "categoryCode": "V1.70111500",
       "refreshable": true,
-      "discoveredAt": "2026-12-11T22:36:45.422Z",
+      "discoveredAt": "2026-12-12T12:51:55.384Z",
       "detailsText": "RESTAURACIÓN ECOLÓGICA PARA LA REHABILITACIÓN Y CONSERVACIÓN DEL PREDIO DENOMINADO EL PRADO EN EL MUNICIPIO DE OTANCHE, BOYACÁ RESTAURACIÓN ECOLÓGICA PARA LA REHABILITACIÓN Y CONSERVACIÓN DEL PREDIO DENOMINADO EL PRADO EN EL MUNICIPIO DE OTANCHE, BOYACÁ MUNICIPIO DE OTANCHE No Definido No Definido Selección Abreviada de Menor Cuantía Obra",
       "firstSeenAt": "2026-12-07T05:02:53.264Z",
-      "lastSeenAt": "2026-12-11T22:37:55.387Z"
+      "lastSeenAt": "2026-12-12T12:53:29.687Z"
     },
     "h634fad2b": {
       "id": "h634fad2b",
@@ -9819,10 +9954,10 @@
       "publicationNumber": "CO1.NTC.11309303",
       "categoryCode": "V1.78111800",
       "refreshable": true,
-      "discoveredAt": "2026-12-11T22:36:45.422Z",
+      "discoveredAt": "2026-12-12T12:51:55.384Z",
       "detailsText": "SERVICIO DE TRANSPORTE ESPECIAL ESCOLAR A LOS ESTUDIANTES DE LOS SECTORES URBANO Y RURAL DE LAS INSTITUCIONES EDUCATIVAS OFICIALES DEL MUNICIPIO DE SAN MARTÍN DE LOS LLANOS META, VIGENCIA 2027 SERVICIO DE TRANSPORTE ESPECIAL ESCOLAR A LOS ESTUDIANTES DE LOS SECTORES URBANO Y RURAL DE LAS INSTITUCIONES EDUCATIVAS OFICIALES DEL MUNICIPIO DE SAN MARTÍN DE LOS LLANOS  META, VIGENCIA 2027 ALCALDIA DE SAN MARTIN  META Meta San Martín Selección Abreviada de Menor Cuantía Prestación de servicios",
       "firstSeenAt": "2026-12-07T17:50:31.574Z",
-      "lastSeenAt": "2026-12-11T22:37:55.387Z"
+      "lastSeenAt": "2026-12-12T12:53:29.687Z"
     },
     "hfd792fd": {
       "id": "hfd792fd",
@@ -9842,10 +9977,10 @@
       "publicationNumber": "CO1.NTC.11310325",
       "categoryCode": "V1.81141500",
       "refreshable": true,
-      "discoveredAt": "2026-12-11T22:36:45.422Z",
+      "discoveredAt": "2026-12-12T12:51:55.384Z",
       "detailsText": "INTERVENTORÍA TÉCNICA, ADMINISTRATIVA, FINANCIERA, CONTABLE, JURÍDICA, AMBIENTAL Y DE SEGURIDAD Y SALUD EN EL TRABAJO AL CONTRATO  CUYO OBJETO ES  CONTRATAR LAS OBRAS DE ADECUACIÓN, TERMINACIÓN Y HABILITACIÓN CORRESPONDIENTE A LA FASE I DE LA NUEVA SEDE ADMINISTRATIVA DE LA ALCALDIA DEL MUNICIPIO DE LA CALERA - CUNDINAMARCA. CMA-004-2026 MUNICIPIO DE LA CALERA CUNDINAMARCA Cundinamarca La Calera Concurso de méritos abierto Interventoría",
       "firstSeenAt": "2026-12-07T17:50:31.574Z",
-      "lastSeenAt": "2026-12-11T22:37:55.387Z"
+      "lastSeenAt": "2026-12-12T12:53:29.687Z"
     },
     "h13f9a7d2": {
       "id": "h13f9a7d2",
@@ -9865,10 +10000,10 @@
       "publicationNumber": "CO1.NTC.11276868",
       "categoryCode": "V1.77101600",
       "refreshable": true,
-      "discoveredAt": "2026-12-11T22:36:45.422Z",
+      "discoveredAt": "2026-12-12T12:51:55.384Z",
       "detailsText": "ESTUDIOS Y DISEÑOS PARA PROYECTOS DE INFRAESTRUCTURA VIAL Y SOCIAL EN EL MUNICIPIO DE FLORENCIA, DEPARTAMENTO DEL CAQUETÁ ESTUDIOS Y DISEÑOS PARA PROYECTOS DE INFRAESTRUCTURA VIAL Y SOCIAL EN EL MUNICIPIO DE FLORENCIA, DEPARTAMENTO DEL CAQUETÁ MUNICIPIO DE FLORENCIA Caquetá Florencia Concurso de méritos abierto Consultoría",
       "firstSeenAt": "2026-12-07T17:50:31.574Z",
-      "lastSeenAt": "2026-12-11T22:37:55.387Z"
+      "lastSeenAt": "2026-12-12T12:53:29.687Z"
     },
     "h890522cf": {
       "id": "h890522cf",
@@ -9888,10 +10023,10 @@
       "publicationNumber": "CO1.NTC.11275394",
       "categoryCode": "V1.72101500",
       "refreshable": true,
-      "discoveredAt": "2026-12-11T22:36:45.423Z",
+      "discoveredAt": "2026-12-12T12:51:55.384Z",
       "detailsText": "MEJORAMIENTO DE LA INFRAESTRUCTURA EDUCATIVA URBANA Y RURAL DEL MUNICIPIO DE LA JAGUA DE IBIRICO, DEPARTAMENTO DEL CESAR MEJORAMIENTO DE LA INFRAESTRUCTURA EDUCATIVA URBANA Y RURAL DEL MUNICIPIO DE LA JAGUA DE IBIRICO, DEPARTAMENTO DEL CESAR ALCALDIA MUNICIPAL DE LA JAGUA DE IBIRICO Cesar La Jagua De Ibirico Licitación pública Obra Publica Obra",
       "firstSeenAt": "2026-12-07T17:50:31.574Z",
-      "lastSeenAt": "2026-12-11T22:37:55.387Z"
+      "lastSeenAt": "2026-12-12T12:53:29.687Z"
     },
     "h7cb5a5df": {
       "id": "h7cb5a5df",
@@ -9911,10 +10046,10 @@
       "publicationNumber": "CO1.NTC.11306881",
       "categoryCode": "V1.70141601",
       "refreshable": true,
-      "discoveredAt": "2026-12-11T22:36:45.423Z",
+      "discoveredAt": "2026-12-12T12:51:55.386Z",
       "detailsText": "IMPLEMENTACIÓN Y FORTALECIMIENTO DE LA PRODUCCIÓN DE MAIZ FORRAJERO PARA PEQUEÑOS PRODUCTORES VICTIMAS DEL CONFLICTO ARMADO DE LA VEREDA EL TOCO, MUNICIPIO DE SAN DIEGO, DEPARTAMENTO DEL CESAR IMPLEMENTACIÓN Y FORTALECIMIENTO DE LA PRODUCCIÓN DE MAIZ FORRAJERO PARA PEQUEÑOS PRODUCTORES VICTIMAS DEL CONFLICTO ARMADO DE LA VEREDA EL TOCO, MUNICIPIO DE SAN DIEGO, DEPARTAMENTO DEL CESAR GOBERNACION DEL DEPARTAMENTO DEL CESAR Cesar Valledupar Licitación pública Prestación de servicios",
       "firstSeenAt": "2026-12-07T17:50:31.574Z",
-      "lastSeenAt": "2026-12-11T22:37:55.387Z"
+      "lastSeenAt": "2026-12-12T12:53:29.687Z"
     },
     "hdddf4fc2": {
       "id": "hdddf4fc2",
@@ -9934,10 +10069,10 @@
       "publicationNumber": "CO1.NTC.11316599",
       "categoryCode": "V1.80101600",
       "refreshable": true,
-      "discoveredAt": "2026-12-11T22:36:45.414Z",
+      "discoveredAt": "2026-12-12T12:51:55.374Z",
       "detailsText": "INTERVENTORA TECNICA, SST, ADMINISTRATIVA, FINANCIERA, AMBIENTAL Y LEGAL PARA LA REHABILITACIÓN MEJORAMIENTO RECONSTRUCCIÓN DE VIAS URBANAS, ESPACIO PÚBLICO Y OBRAS COMPLEMENTARIAS EN EL MUNICIPIO DE MOSQUERA, CUNDINAMARCA INTERVENTORA TÉCNICA, SST, ADMINISTRATIVA, FINANCIERA, AMBIENTAL Y LEGAL PARA LA REHABILITACIÓN Y/O MEJORAMIENTO Y/O RECONSTRUCCIÓN DE VÍAS URBANAS, ESPACIO PÚBLICO Y OBRAS COMPLEMENTARIAS EN EL MUNIC CUNDINAMARCA-ALCALDIA MUNICIPIO MOSQUERA Cundinamarca Mosquera Concurso de méritos abierto Interventoría",
       "firstSeenAt": "2026-12-10T11:58:23.089Z",
-      "lastSeenAt": "2026-12-11T22:37:55.387Z"
+      "lastSeenAt": "2026-12-12T12:53:29.687Z"
     },
     "h693014bb": {
       "id": "h693014bb",
@@ -9957,10 +10092,10 @@
       "publicationNumber": "CO1.NTC.11322847",
       "categoryCode": "V1.78141500",
       "refreshable": true,
-      "discoveredAt": "2026-12-11T22:36:45.415Z",
+      "discoveredAt": "2026-12-12T12:51:55.375Z",
       "detailsText": "PRESTACIÓN DEL SERVICIO DE TRANSPORTE PARA LOS ESTUDIANTES BENEFICIARIOS DE RUTAS ESCOLARES DE LAS INSTITUCIONES EDUCATIVAS DEPARTAMENTALES DEL MUNICIPIO DE TENJO Y LOS DIFERENTES PROGRAMAS A CARGO DE LAS SECRETARÍAS DE DESARROLLO EDUCATIVO Y DE PROTECCIÓN SOCIAL, DEL MUNICIPIO DE TENJO, V.F. PRESTACIÓN DEL SERVICIO DE TRANSPORTE PARA LOS ESTUDIANTES BENEFICIARIOS DE RUTAS ESCOLARES DE LAS INSTITUCIONES EDUCATIVAS DEPARTAMENTALES DEL MUNICIPIO DE TENJO Y LOS DIFERENTES PROGRAMAS (Presenta MUNICIPIO DE TENJO Cundinamarca Tenjo Licitación pública Prestación de servicios",
       "firstSeenAt": "2026-12-10T11:58:23.089Z",
-      "lastSeenAt": "2026-12-11T22:37:55.387Z"
+      "lastSeenAt": "2026-12-12T12:53:29.687Z"
     },
     "hb82efa69": {
       "id": "hb82efa69",
@@ -9980,10 +10115,10 @@
       "publicationNumber": "CO1.NTC.11321336",
       "categoryCode": "V1.81111508",
       "refreshable": true,
-      "discoveredAt": "2026-12-11T22:36:45.415Z",
+      "discoveredAt": "2026-12-12T12:51:55.376Z",
       "detailsText": "PRESTAR SERVICIOS ESPECIALIZADOS PARA IMPLEMENTAR LA FASE I DEL PROYECTO DE PRESERVACIÓN DIGITAL, QUE INCLUYE EL DISEÑO, CONFIGURACIÓN Y PUESTA EN MARCHA DE UNA PLATAFORMA TECNOLÓGICA PARA LA PRESERVACIÓN DIGITAL A LARGO PLAZO, ASEGURANDO EL CUMPLIMIENTO DE LA NORMATIVIDAD NACIONAL Y ESTÁNDARES INTERNACIONALES APLICABLES (OAIS, METS, PREMIS), EN EL MARCO DEL FORTALECIMIENTO DEL SISTEMA INTEGRADO DE CONSERVACIÓN DEL PATRIMONIO PARA AUMENTAR LA CAPACIDAD TECNOLÓGICA Y FÍSICA EN CONSERVACIÓN Y PRES PRESTAR SERVICIOS ESPECIALIZADOS PARA IMPLEMENTAR LA FASE I DEL PROYECTO DE PRESERVACIÓN DIGITAL (Presentación de oferta) SECRETARÍA GENERAL DE LA ALCALDÍA MAYOR DE BOGOTÁ Distrito Capital de Bogotá Bogotá Licitación pública Prestación de servicios",
       "firstSeenAt": "2026-12-10T11:58:23.089Z",
-      "lastSeenAt": "2026-12-11T22:37:55.387Z"
+      "lastSeenAt": "2026-12-12T12:53:29.687Z"
     },
     "h73cb8120": {
       "id": "h73cb8120",
@@ -10003,10 +10138,10 @@
       "publicationNumber": "CO1.NTC.11317796",
       "categoryCode": "V1.81111500",
       "refreshable": true,
-      "discoveredAt": "2026-12-11T22:36:45.416Z",
+      "discoveredAt": "2026-12-12T12:51:55.377Z",
       "detailsText": "DISEÑO E IMPLEMENTACIÓN DE UNA PLATAFORMA INTEGRAL ASISTIDA POR INTELIGENCIA ARTIFICIAL PARA LA GESTIÓN DE INFORMACIÓN Y EL SEGUIMIENTO DE PROCESOS AMBIENTALES E INSTITUCIONALES DE CORPOCESAR PLATAFORMA INTEGRAL ASISTIDA POR INTELIGENCIA ARTIFICIAL CORPOCESAR Cesar No Definido Concurso de méritos abierto Consultoría",
       "firstSeenAt": "2026-12-10T11:58:23.089Z",
-      "lastSeenAt": "2026-12-11T22:37:55.387Z"
+      "lastSeenAt": "2026-12-12T12:53:29.687Z"
     },
     "hc0ae4af8": {
       "id": "hc0ae4af8",
@@ -10026,10 +10161,10 @@
       "publicationNumber": "CO1.NTC.11319602",
       "categoryCode": "V1.77101800",
       "refreshable": true,
-      "discoveredAt": "2026-12-11T22:36:45.418Z",
+      "discoveredAt": "2026-12-12T12:51:55.379Z",
       "detailsText": "INTERVENTORÍA TÉCNICA, ADMINISTRATIVA, FINANCIERA Y AMBIENTAL PARA EL CONTRATO CUYO OBJETO ES  IMPLEMENTACIÓN DE ACCIONES DE RESTAURACIÓN, CONSERVACIÓN Y USO SOSTENIBLE DE LA BIODIVERSIDAD EN ÁREAS DE ALTO VALOR AMBIENTAL Y ESTRATÉGICO PARA LA GESTIÓN INTEGRAL DEL RECURSO HÍDRICO EN EL MUNICIPIO DE LA PAZ, DEPARTAMENTO DEL CESAR INTERVENTORIA MINGUILLO CORPOCESAR Cesar No Definido Concurso de méritos abierto Interventoría",
       "firstSeenAt": "2026-12-10T11:58:23.089Z",
-      "lastSeenAt": "2026-12-11T22:37:55.387Z"
+      "lastSeenAt": "2026-12-12T12:53:29.687Z"
     },
     "h52b260ff": {
       "id": "h52b260ff",
@@ -10049,10 +10184,10 @@
       "publicationNumber": "CO1.NTC.11318217",
       "categoryCode": "V1.77101800",
       "refreshable": true,
-      "discoveredAt": "2026-12-11T22:36:45.418Z",
+      "discoveredAt": "2026-12-12T12:51:55.379Z",
       "detailsText": "INTERVENTORÍA TÉCNICA, ADMINISTRATIVA, FINANCIERA, JURÍDICA Y AMBIENTAL PARA EL CONTRATO CUYO OBJETO ES  FORMULACIÓN DEL PLAN DE MANEJO AMBIENTAL, ZONIFICACIÓN Y RÉGIMEN DE USOS DEL ÁREA DE PÁRAMO DE PERIJÁ, EN JURISDICCIÓN DE LOS DEPARTAMENTOS DE LA GUAJIRA Y EL CESAR INTERVENTORIA LA PACHITA CORPOCESAR Cesar No Definido Concurso de méritos abierto Consultoría",
       "firstSeenAt": "2026-12-10T11:58:23.089Z",
-      "lastSeenAt": "2026-12-11T22:37:55.387Z"
+      "lastSeenAt": "2026-12-12T12:53:29.687Z"
     },
     "h15591e2e": {
       "id": "h15591e2e",
@@ -10072,10 +10207,10 @@
       "publicationNumber": "CO1.NTC.11317660",
       "categoryCode": "V1.70121502",
       "refreshable": true,
-      "discoveredAt": "2026-12-11T22:36:45.419Z",
+      "discoveredAt": "2026-12-12T12:51:55.380Z",
       "detailsText": "GARANTIZAR LA PRESTACIÓN DEL SERVICIO DE EXTENSIÓN AGROPECUARIA Y BRINDAR EL SERVICIO DE MEJORAMIENTO GENÉTICO DIRIGIDO A PEQUEÑOS Y MEDIANOS PRODUCTORES DEL ÁREA RURAL DEL MUNICIPIO DE PAZ DE ARIPORO, CASANARE. GARANTIZAR LA PRESTACIÓN DEL SERVICIO DE EXTENSIÓN AGROPECUARIA Y BRINDAR EL SERVICIO DE MEJORAMIENTO GENÉTICO DIRIGIDO A PEQUEÑOS Y MEDIANOS PRODUCTORES DEL ÁREA RURAL DEL MUNICIPIO DE PAZ DE ARIPORO MUNICIPIO DE PAZ DE ARIPORO Casanare Paz De Ariporo Selección Abreviada de Menor Cuantía Prestación de servicios",
       "firstSeenAt": "2026-12-10T11:58:23.089Z",
-      "lastSeenAt": "2026-12-11T22:37:55.387Z"
+      "lastSeenAt": "2026-12-12T12:53:29.687Z"
     },
     "h217f51cb": {
       "id": "h217f51cb",
@@ -10095,10 +10230,10 @@
       "publicationNumber": "CO1.NTC.11319962",
       "categoryCode": "V1.31211500",
       "refreshable": true,
-      "discoveredAt": "2026-12-11T22:36:45.422Z",
+      "discoveredAt": "2026-12-12T12:51:55.384Z",
       "detailsText": "Contratar la ejecución integral de acciones asociadas a programas comunitarios con enfoque restaurativo en la Localidad de San Cristóbal, mediante la implementación de acciones de mejoramiento y apropiación de espacios públicos, el desarrollo de acuerdos ciudadanos, la ejecución de iniciativas de presupuestos participativos y el desarrollo de estrategias orientadas a la promoción de la Bogotaneidad, con el fin de fortalecer la participación ciudadana, la corresponsabilidad, la convivencia y..... ACUERDOS CIUDADANOS ALCALDIA LOCAL DE SAN CRISTOBAL Distrito Capital de Bogotá Bogotá Selección Abreviada de Menor Cuantía Prestación de servicios",
       "firstSeenAt": "2026-12-10T11:58:23.089Z",
-      "lastSeenAt": "2026-12-11T22:37:55.387Z"
+      "lastSeenAt": "2026-12-12T12:53:29.687Z"
     },
     "ha7f93ca0": {
       "id": "ha7f93ca0",
@@ -10118,10 +10253,33 @@
       "publicationNumber": "CO1.NTC.11319817",
       "categoryCode": "V1.81101500",
       "refreshable": true,
-      "discoveredAt": "2026-12-11T22:36:45.423Z",
+      "discoveredAt": "2026-12-12T12:51:55.385Z",
       "detailsText": "Realizar la interventoría integral técnica, administrativa, financiera, contable, jurídica, ambiental y de seguridad y salud en el trabajo (SST) al contrato cuyo objeto es REALIZAR LA CONSTRUCCIÓN DE LA ESTACIÓN DE POLICÍA METROPOLITANA DEL NORTE DEL VALLE DE ABURRÁ, UBICADA EN EL MUNICIPIO DE COPACABANA  ANTIOQUIA, EN CUMPLIMIENTO DE LAS METAS ESTABLECIDAS EN EL PLAN DE DESARROLLO MUNICIPAL 2024-2027 SOMOS UN NUEVO AIRE interventoría integral técnica, administrativa, financiera, contable, jurídica, ambiental y de seguridad y salud en el trabajo (SST) al contrato cuyo objeto es REALIZAR LA CONSTRUCCIÓN DE LA ESTACION ALCADIA MUNICIPAL DE COPACABANA Antioquia Copacabana Concurso de méritos abierto Interventoría",
       "firstSeenAt": "2026-12-10T11:58:23.089Z",
-      "lastSeenAt": "2026-12-11T22:37:55.387Z"
+      "lastSeenAt": "2026-12-12T12:53:29.687Z"
+    },
+    "hc805fd9e": {
+      "id": "hc805fd9e",
+      "sourceId": "secop-ii",
+      "sourceName": "SECOP II",
+      "sourceTier": "nacional",
+      "region": "COLOMBIA",
+      "geography": "COLOMBIA",
+      "kind": "procurement",
+      "url": "https://community.secop.gov.co/Public/Tendering/OpportunityDetail/Index?noticeUID=CO1.NTC.11343272",
+      "title": "Realizar el mejoramiento de los salones y área infantil de la institución educativa valentín garcía, sede primaria centro, del…",
+      "summary": "Realizar el mejoramiento de los salones y área infantil de la institución educativa valentín garcía, sede primaria centro, del municipio de labranzagrande. Entidad: MUNICIPIO DE LABRANZAGRANDE. No Definido, Boyacá. Modalidad: Selección Abreviada de Menor Cuantía.",
+      "deadlineIso": "2026-12-23T13:00:00.000Z",
+      "amountUsd": 43428.88975,
+      "detectedAmount": 173715559,
+      "detectedCurrency": "COP",
+      "publicationNumber": "CO1.NTC.11343272",
+      "categoryCode": "V1.95121900",
+      "refreshable": true,
+      "discoveredAt": "2026-12-12T12:51:55.385Z",
+      "detailsText": "REALIZAR EL MEJORAMIENTO DE LOS SALONES Y ÁREA INFANTIL DE LA INSTITUCIÓN EDUCATIVA VALENTÍN GARCÍA, SEDE PRIMARIA CENTRO, DEL MUNICIPIO DE LABRANZAGRANDE REALIZAR EL MEJORAMIENTO DE LOS SALONES Y ÁREA INFANTIL DE LA INSTITUCIÓN EDUCATIVA VALENTÍN GARCÍA, SEDE PRIMARIA CENTRO, DEL MUNICIPIO DE LABRANZAGRANDE MUNICIPIO DE LABRANZAGRANDE Boyacá No Definido Selección Abreviada de Menor Cuantía Obra",
+      "firstSeenAt": "2026-12-12T12:53:29.687Z",
+      "lastSeenAt": "2026-12-12T12:53:29.687Z"
     }
   }
 }
