@@ -1,8 +1,8 @@
 {
   "version": 2,
   "hasOpportunities": true,
-  "updatedAt": "2026-12-14T23:50:04.453Z",
-  "publicationDate": "2026-12-14",
+  "updatedAt": "2026-12-15T17:30:31.397Z",
+  "publicationDate": "2026-12-15",
   "reusedForPublicationDay": false,
   "opportunities": [
     {
@@ -106,26 +106,6 @@
       "publicationNumber": "CO1.NTC.11306881"
     },
     {
-      "id": "h8dbef703",
-      "sourceId": "secop-ii",
-      "title": "Mejoramiento y optimización de las instituciones educativas iscala, lobatica, la colorada, chitacomar, urengue rujas y la…",
-      "source": "SECOP II",
-      "sourceTier": "nacional",
-      "region": "COLOMBIA",
-      "deadline": "2026-12-18T15:00:00.000Z",
-      "amount": 423176000,
-      "currency": "COP",
-      "amountUsd": 105794,
-      "scoreTotal": 18,
-      "recommendation": "Aplicar con alianza",
-      "isViable": true,
-      "themes": [
-        "Educación y formación"
-      ],
-      "url": "https://community.secop.gov.co/Public/Tendering/OpportunityDetail/Index?noticeUID=CO1.NTC.11303972",
-      "publicationNumber": "CO1.NTC.11303972"
-    },
-    {
       "id": "h217f51cb",
       "sourceId": "secop-ii",
       "title": "Contratar la ejecución integral de acciones asociadas a programas comunitarios con enfoque restaurativo en la Localidad de San…",
@@ -164,6 +144,27 @@
       ],
       "url": "https://community.secop.gov.co/Public/Tendering/OpportunityDetail/Index?noticeUID=CO1.NTC.11310325",
       "publicationNumber": "CO1.NTC.11310325"
+    },
+    {
+      "id": "ha7f93ca0",
+      "sourceId": "secop-ii",
+      "title": "interventoría integral técnica, administrativa, financiera, contable, jurídica, ambiental y de seguridad y salud en el trabajo…",
+      "source": "SECOP II",
+      "sourceTier": "nacional",
+      "region": "COLOMBIA",
+      "deadline": "2027-01-04T14:00:00.000Z",
+      "amount": 1368184426,
+      "currency": "COP",
+      "amountUsd": 342046.1065,
+      "scoreTotal": 17,
+      "recommendation": "Aplicar con alianza",
+      "isViable": true,
+      "themes": [
+        "Medio ambiente y gestión del riesgo",
+        "Planeación y desarrollo territorial"
+      ],
+      "url": "https://community.secop.gov.co/Public/Tendering/OpportunityDetail/Index?noticeUID=CO1.NTC.11319817",
+      "publicationNumber": "CO1.NTC.11319817"
     },
     {
       "id": "h25f69253",
