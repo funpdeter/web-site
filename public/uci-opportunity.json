@@ -1,9 +1,9 @@
 {
   "version": 2,
   "hasOpportunities": true,
-  "updatedAt": "2026-12-18T11:45:43.031Z",
+  "updatedAt": "2026-12-18T17:05:10.521Z",
   "publicationDate": "2026-12-18",
-  "reusedForPublicationDay": false,
+  "reusedForPublicationDay": true,
   "opportunities": [
     {
       "id": "hf919767",
