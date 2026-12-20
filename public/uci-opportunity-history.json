@@ -1,6 +1,6 @@
 {
   "version": 2,
-  "updatedAt": "2026-12-20T02:45:42.289Z",
+  "updatedAt": "2026-12-20T11:22:05.276Z",
   "startedOn": "2026-12-04",
   "opportunities": [
     {
@@ -25,10 +25,10 @@
       "publicationNumber": "ERASMUS-EDU-2027-CBHE-REGION-10",
       "firstPublishedAt": "2026-12-04T21:22:55.028Z",
       "firstSeenAt": "2026-12-04T21:22:55.028Z",
-      "lastSeenAt": "2026-12-20T02:45:42.289Z",
-      "lastPublishedAt": "2026-12-20T02:45:42.289Z",
-      "lastPublishedOn": "2026-12-19",
-      "publishCount": 16,
+      "lastSeenAt": "2026-12-20T11:22:05.276Z",
+      "lastPublishedAt": "2026-12-20T11:22:05.276Z",
+      "lastPublishedOn": "2026-12-20",
+      "publishCount": 17,
       "isArchived": false
     },
     {
@@ -53,10 +53,228 @@
       "publicationNumber": "ERASMUS-EDU-2027-CB-VET-LA",
       "firstPublishedAt": "2026-12-04T21:22:55.028Z",
       "firstSeenAt": "2026-12-04T21:22:55.028Z",
-      "lastSeenAt": "2026-12-20T02:45:42.289Z",
-      "lastPublishedAt": "2026-12-20T02:45:42.289Z",
-      "lastPublishedOn": "2026-12-19",
-      "publishCount": 16,
+      "lastSeenAt": "2026-12-20T11:22:05.276Z",
+      "lastPublishedAt": "2026-12-20T11:22:05.276Z",
+      "lastPublishedOn": "2026-12-20",
+      "publishCount": 17,
+      "isArchived": false
+    },
+    {
+      "id": "h55a897da",
+      "sourceId": "secop-ii",
+      "title": "Prestación de servicios para la implementación del programa escuelas sostenibles, articulado a los proyectos ambientales…",
+      "source": "SECOP II",
+      "sourceTier": "nacional",
+      "region": "COLOMBIA",
+      "deadline": "2026-12-28T13:00:00.000Z",
+      "amount": 83205795,
+      "currency": "COP",
+      "amountUsd": 20801.44875,
+      "scoreTotal": 23,
+      "recommendation": "Aplicar inmediatamente",
+      "isViable": true,
+      "themes": [
+        "Educación y formación",
+        "Medio ambiente y gestión del riesgo"
+      ],
+      "url": "https://community.secop.gov.co/Public/Tendering/OpportunityDetail/Index?noticeUID=CO1.NTC.11353563",
+      "publicationNumber": "CO1.NTC.11353563",
+      "firstPublishedAt": "2026-12-18T11:45:43.031Z",
+      "firstSeenAt": "2026-12-18T11:45:43.031Z",
+      "lastSeenAt": "2026-12-20T11:22:05.276Z",
+      "lastPublishedAt": "2026-12-20T11:22:05.276Z",
+      "lastPublishedOn": "2026-12-20",
+      "publishCount": 2,
+      "isArchived": false
+    },
+    {
+      "id": "h489e53df",
+      "sourceId": "secop-ii",
+      "title": "Interventoría técnica, administrativa, financiera, legal y ambiental del proyecto recuperación de la conectividad hidrológica y…",
+      "source": "SECOP II",
+      "sourceTier": "nacional",
+      "region": "COLOMBIA",
+      "deadline": "2026-12-30T21:00:00.000Z",
+      "amount": 871048358,
+      "currency": "COP",
+      "amountUsd": 217762.0895,
+      "scoreTotal": 18,
+      "recommendation": "Aplicar con alianza",
+      "isViable": true,
+      "themes": [
+        "TIC, innovación y tecnologías emergentes",
+        "Medio ambiente y gestión del riesgo"
+      ],
+      "url": "https://community.secop.gov.co/Public/Tendering/OpportunityDetail/Index?noticeUID=CO1.NTC.11359377",
+      "publicationNumber": "CO1.NTC.11359377",
+      "firstPublishedAt": "2026-12-20T11:22:05.276Z",
+      "firstSeenAt": "2026-12-20T11:22:05.276Z",
+      "lastSeenAt": "2026-12-20T11:22:05.276Z",
+      "lastPublishedAt": "2026-12-20T11:22:05.276Z",
+      "lastPublishedOn": "2026-12-20",
+      "publishCount": 1,
+      "isArchived": false
+    },
+    {
+      "id": "h7fdbefe3",
+      "sourceId": "secop-ii",
+      "title": "Optimización de la planta de tratamiento de agua potable ptap en la inspección de mateguadua del municipio de la montañita caqueta",
+      "source": "SECOP II",
+      "sourceTier": "nacional",
+      "region": "COLOMBIA",
+      "deadline": "2026-12-23T14:00:00.000Z",
+      "amount": 901577725,
+      "currency": "COP",
+      "amountUsd": 225394.43125,
+      "scoreTotal": 18,
+      "recommendation": "Aplicar con alianza",
+      "isViable": true,
+      "themes": [
+        "Medio ambiente y gestión del riesgo"
+      ],
+      "url": "https://community.secop.gov.co/Public/Tendering/OpportunityDetail/Index?noticeUID=CO1.NTC.11354907",
+      "publicationNumber": "CO1.NTC.11354907",
+      "firstPublishedAt": "2026-12-20T11:22:05.276Z",
+      "firstSeenAt": "2026-12-20T11:22:05.276Z",
+      "lastSeenAt": "2026-12-20T11:22:05.276Z",
+      "lastPublishedAt": "2026-12-20T11:22:05.276Z",
+      "lastPublishedOn": "2026-12-20",
+      "publishCount": 1,
+      "isArchived": false
+    },
+    {
+      "id": "ha168d42b",
+      "sourceId": "secop-ii",
+      "title": "Contratar la interventoría integral técnica, administrativa, financiera, contable, jurídica y ambiental de los contratos de…",
+      "source": "SECOP II",
+      "sourceTier": "nacional",
+      "region": "COLOMBIA",
+      "deadline": "2026-12-24T14:00:00.000Z",
+      "amount": 155282500,
+      "currency": "COP",
+      "amountUsd": 38820.625,
+      "scoreTotal": 18,
+      "recommendation": "Aplicar con alianza",
+      "isViable": true,
+      "themes": [
+        "Medio ambiente y gestión del riesgo"
+      ],
+      "url": "https://community.secop.gov.co/Public/Tendering/OpportunityDetail/Index?noticeUID=CO1.NTC.11347554",
+      "publicationNumber": "CO1.NTC.11347554",
+      "firstPublishedAt": "2026-12-20T11:22:05.276Z",
+      "firstSeenAt": "2026-12-20T11:22:05.276Z",
+      "lastSeenAt": "2026-12-20T11:22:05.276Z",
+      "lastPublishedAt": "2026-12-20T11:22:05.276Z",
+      "lastPublishedOn": "2026-12-20",
+      "publishCount": 1,
+      "isArchived": false
+    },
+    {
+      "id": "h3bf3735f",
+      "sourceId": "secop-ii",
+      "title": "Interventoria tecnica, administrativa, financiera y ambiental para la restauración de la iglesia san miguel arcangel, en el…",
+      "source": "SECOP II",
+      "sourceTier": "nacional",
+      "region": "COLOMBIA",
+      "deadline": "2026-12-24T23:00:00.000Z",
+      "amount": 129413328,
+      "currency": "COP",
+      "amountUsd": 32353.332,
+      "scoreTotal": 18,
+      "recommendation": "Aplicar con alianza",
+      "isViable": true,
+      "themes": [
+        "Medio ambiente y gestión del riesgo"
+      ],
+      "url": "https://community.secop.gov.co/Public/Tendering/OpportunityDetail/Index?noticeUID=CO1.NTC.11363620",
+      "publicationNumber": "CO1.NTC.11363620",
+      "firstPublishedAt": "2026-12-20T11:22:05.276Z",
+      "firstSeenAt": "2026-12-20T11:22:05.276Z",
+      "lastSeenAt": "2026-12-20T11:22:05.276Z",
+      "lastPublishedAt": "2026-12-20T11:22:05.276Z",
+      "lastPublishedOn": "2026-12-20",
+      "publishCount": 1,
+      "isArchived": false
+    },
+    {
+      "id": "hfc425cdc",
+      "sourceId": "secop-ii",
+      "title": "Servicio de trasporte escolar desde y hacia las diferentes veredas del municipio a los diferentes centros educativos rurales e…",
+      "source": "SECOP II",
+      "sourceTier": "nacional",
+      "region": "COLOMBIA",
+      "deadline": "2026-12-29T22:00:00.000Z",
+      "amount": 549378561,
+      "currency": "COP",
+      "amountUsd": 137344.64025,
+      "scoreTotal": 18,
+      "recommendation": "Aplicar con alianza",
+      "isViable": true,
+      "themes": [
+        "Educación y formación"
+      ],
+      "url": "https://community.secop.gov.co/Public/Tendering/OpportunityDetail/Index?noticeUID=CO1.NTC.11363539",
+      "publicationNumber": "CO1.NTC.11363539",
+      "firstPublishedAt": "2026-12-20T11:22:05.276Z",
+      "firstSeenAt": "2026-12-20T11:22:05.276Z",
+      "lastSeenAt": "2026-12-20T11:22:05.276Z",
+      "lastPublishedAt": "2026-12-20T11:22:05.276Z",
+      "lastPublishedOn": "2026-12-20",
+      "publishCount": 1,
+      "isArchived": false
+    },
+    {
+      "id": "h1164d07",
+      "sourceId": "secop-ii",
+      "title": "Interventoría a la ampliación conducción planta de tratamiento de agua potable las flores - tanque de rebombeo salgar. tramo los…",
+      "source": "SECOP II",
+      "sourceTier": "nacional",
+      "region": "COLOMBIA",
+      "deadline": "2026-12-24T13:00:00.000Z",
+      "amount": 856621443,
+      "currency": "COP",
+      "amountUsd": 214155.36075,
+      "scoreTotal": 16,
+      "recommendation": "Aplicar con alianza",
+      "isViable": true,
+      "themes": [
+        "Medio ambiente y gestión del riesgo"
+      ],
+      "url": "https://community.secop.gov.co/Public/Tendering/OpportunityDetail/Index?noticeUID=CO1.NTC.11338866",
+      "publicationNumber": "CO1.NTC.11338866",
+      "firstPublishedAt": "2026-12-20T11:22:05.276Z",
+      "firstSeenAt": "2026-12-20T11:22:05.276Z",
+      "lastSeenAt": "2026-12-20T11:22:05.276Z",
+      "lastPublishedAt": "2026-12-20T11:22:05.276Z",
+      "lastPublishedOn": "2026-12-20",
+      "publishCount": 1,
+      "isArchived": false
+    },
+    {
+      "id": "h5ea1f08e",
+      "sourceId": "secop-ii",
+      "title": "Interventoría técnica, administrativa y financiera a la implementación de un sistema de energía solar fotovoltaica para la…",
+      "source": "SECOP II",
+      "sourceTier": "nacional",
+      "region": "COLOMBIA",
+      "deadline": "2026-12-23T13:30:00.000Z",
+      "amount": 216703562,
+      "currency": "COP",
+      "amountUsd": 54175.8905,
+      "scoreTotal": 15,
+      "recommendation": "Aplicar con alianza",
+      "isViable": true,
+      "themes": [
+        "Energías alternativas e infraestructura"
+      ],
+      "url": "https://community.secop.gov.co/Public/Tendering/OpportunityDetail/Index?noticeUID=CO1.NTC.11341090",
+      "publicationNumber": "CO1.NTC.11341090",
+      "firstPublishedAt": "2026-12-20T11:22:05.276Z",
+      "firstSeenAt": "2026-12-20T11:22:05.276Z",
+      "lastSeenAt": "2026-12-20T11:22:05.276Z",
+      "lastPublishedAt": "2026-12-20T11:22:05.276Z",
+      "lastPublishedOn": "2026-12-20",
+      "publishCount": 1,
       "isArchived": false
     },
     {
@@ -84,7 +302,7 @@
       "lastPublishedAt": "2026-12-20T02:45:42.289Z",
       "lastPublishedOn": "2026-12-19",
       "publishCount": 1,
-      "isArchived": false
+      "isArchived": true
     },
     {
       "id": "h78d4f1be",
@@ -113,7 +331,7 @@
       "lastPublishedAt": "2026-12-20T02:45:42.289Z",
       "lastPublishedOn": "2026-12-19",
       "publishCount": 1,
-      "isArchived": false
+      "isArchived": true
     },
     {
       "id": "hd2264092",
@@ -140,7 +358,7 @@
       "lastPublishedAt": "2026-12-20T02:45:42.289Z",
       "lastPublishedOn": "2026-12-19",
       "publishCount": 1,
-      "isArchived": false
+      "isArchived": true
     },
     {
       "id": "h72861d57",
@@ -167,7 +385,7 @@
       "lastPublishedAt": "2026-12-20T02:45:42.289Z",
       "lastPublishedOn": "2026-12-19",
       "publishCount": 1,
-      "isArchived": false
+      "isArchived": true
     },
     {
       "id": "h3434130e",
@@ -194,7 +412,7 @@
       "lastPublishedAt": "2026-12-20T02:45:42.289Z",
       "lastPublishedOn": "2026-12-19",
       "publishCount": 1,
-      "isArchived": false
+      "isArchived": true
     },
     {
       "id": "h64eeb4d3",
@@ -221,7 +439,7 @@
       "lastPublishedAt": "2026-12-20T02:45:42.289Z",
       "lastPublishedOn": "2026-12-19",
       "publishCount": 1,
-      "isArchived": false
+      "isArchived": true
     },
     {
       "id": "h93a08bf7",
@@ -248,7 +466,7 @@
       "lastPublishedAt": "2026-12-20T02:45:42.289Z",
       "lastPublishedOn": "2026-12-19",
       "publishCount": 1,
-      "isArchived": false
+      "isArchived": true
     },
     {
       "id": "h51c5976d",
@@ -276,7 +494,7 @@
       "lastPublishedAt": "2026-12-20T02:45:42.289Z",
       "lastPublishedOn": "2026-12-19",
       "publishCount": 1,
-      "isArchived": false
+      "isArchived": true
     },
     {
       "id": "hf919767",
@@ -299,34 +517,6 @@
       ],
       "url": "https://community.secop.gov.co/Public/Tendering/OpportunityDetail/Index?noticeUID=CO1.NTC.11377759",
       "publicationNumber": "CO1.NTC.11377759",
-      "firstPublishedAt": "2026-12-18T11:45:43.031Z",
-      "firstSeenAt": "2026-12-18T11:45:43.031Z",
-      "lastSeenAt": "2026-12-19T03:00:14.085Z",
-      "lastPublishedAt": "2026-12-19T03:00:14.085Z",
-      "lastPublishedOn": "2026-12-18",
-      "publishCount": 1,
-      "isArchived": true
-    },
-    {
-      "id": "h55a897da",
-      "sourceId": "secop-ii",
-      "title": "Prestación de servicios para la implementación del programa escuelas sostenibles, articulado a los proyectos ambientales…",
-      "source": "SECOP II",
-      "sourceTier": "nacional",
-      "region": "COLOMBIA",
-      "deadline": "2026-12-28T13:00:00.000Z",
-      "amount": 83205795,
-      "currency": "COP",
-      "amountUsd": 20801.44875,
-      "scoreTotal": 23,
-      "recommendation": "Aplicar inmediatamente",
-      "isViable": true,
-      "themes": [
-        "Educación y formación",
-        "Medio ambiente y gestión del riesgo"
-      ],
-      "url": "https://community.secop.gov.co/Public/Tendering/OpportunityDetail/Index?noticeUID=CO1.NTC.11353563",
-      "publicationNumber": "CO1.NTC.11353563",
       "firstPublishedAt": "2026-12-18T11:45:43.031Z",
       "firstSeenAt": "2026-12-18T11:45:43.031Z",
       "lastSeenAt": "2026-12-19T03:00:14.085Z",
