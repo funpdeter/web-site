@@ -6546,167 +6546,21 @@
       "sourceId": "wfp",
       "url": "https://www.wfp.org/news/famine-projected-three-areas-south-sudan-un-agencies-call-urgent-action",
       "viable": false
+    },
+    "hf69424cb": {
+      "at": "2026-12-21T23:54:28.143Z",
+      "sourceId": "minambiente",
+      "url": "https://www.minambiente.gov.co/patria-milagro-ajusta-convocatorias-de-regalias-para-garantizar-transparencia-en-los-recursos-destinados-a-la-conservacion-ambiental",
+      "viable": false
+    },
+    "h4661cd26": {
+      "at": "2026-12-21T23:54:54.418Z",
+      "sourceId": "gef-small-grants",
+      "url": "https://sgp.undp.org/innovation-library/item/2742-gef-small-grants-program-annual-monitoring-report-2025---2026-(summary-infographic).html",
+      "viable": false
     }
   },
   "scans": [
-    {
-      "startedAt": "2026-12-08T17:24:35.109Z",
-      "endedAt": "2026-12-08T17:25:44.739Z",
-      "agentVersion": "2.0.0",
-      "scannedCandidates": 361,
-      "catalogCandidates": 7,
-      "evaluatedCandidates": 368,
-      "viableCandidates": 51,
-      "publishedOpportunities": 10,
-      "sentNotifications": 0,
-      "transport": "console",
-      "sources": [
-        {
-          "id": "secop-ii",
-          "ok": true,
-          "candidates": 287,
-          "ms": 619
-        },
-        {
-          "id": "minciencias",
-          "ok": true,
-          "candidates": 0,
-          "ms": 13157
-        },
-        {
-          "id": "ted-europa",
-          "ok": true,
-          "candidates": 0,
-          "ms": 1227
-        },
-        {
-          "id": "eu-funding-tenders",
-          "ok": true,
-          "candidates": 34,
-          "ms": 5080
-        },
-        {
-          "id": "world-bank",
-          "ok": true,
-          "candidates": 0,
-          "ms": 148
-        },
-        {
-          "id": "usaid",
-          "ok": true,
-          "candidates": 40,
-          "ms": 13674
-        },
-        {
-          "id": "apc-colombia",
-          "ok": true,
-          "candidates": 0,
-          "ms": 1546
-        },
-        {
-          "id": "mintic",
-          "ok": true,
-          "candidates": 0,
-          "ms": 1273
-        },
-        {
-          "id": "minambiente",
-          "ok": true,
-          "candidates": 0,
-          "ms": 1599
-        },
-        {
-          "id": "dps",
-          "ok": true,
-          "candidates": 0,
-          "ms": 958
-        },
-        {
-          "id": "sgr",
-          "ok": true,
-          "candidates": 0,
-          "ms": 2051
-        },
-        {
-          "id": "gobernaciones",
-          "ok": true,
-          "candidates": 0,
-          "ms": 1006
-        },
-        {
-          "id": "findeter",
-          "ok": true,
-          "candidates": 0,
-          "ms": 5693
-        },
-        {
-          "id": "pnud",
-          "ok": true,
-          "candidates": 0,
-          "ms": 2054
-        },
-        {
-          "id": "europeaid",
-          "ok": true,
-          "candidates": 0,
-          "ms": 2000
-        },
-        {
-          "id": "bid-lab",
-          "ok": true,
-          "candidates": 0,
-          "ms": 1250
-        },
-        {
-          "id": "caf",
-          "ok": true,
-          "candidates": 0,
-          "ms": 968
-        },
-        {
-          "id": "gef-small-grants",
-          "ok": true,
-          "candidates": 0,
-          "ms": 1251
-        },
-        {
-          "id": "giz",
-          "ok": true,
-          "candidates": 0,
-          "ms": 2595
-        },
-        {
-          "id": "embajadas",
-          "ok": true,
-          "candidates": 0,
-          "ms": 985
-        },
-        {
-          "id": "google-org",
-          "ok": true,
-          "candidates": 0,
-          "ms": 1882
-        },
-        {
-          "id": "un-org",
-          "ok": true,
-          "candidates": 0,
-          "ms": 2977
-        },
-        {
-          "id": "wfp",
-          "ok": true,
-          "candidates": 0,
-          "ms": 3204
-        },
-        {
-          "id": "climate-funds",
-          "ok": true,
-          "candidates": 0,
-          "ms": 2121
-        }
-      ]
-    },
     {
       "startedAt": "2026-12-09T03:00:24.126Z",
       "endedAt": "2026-12-09T03:02:03.223Z",
@@ -11288,6 +11142,164 @@
           "ms": 1842
         }
       ]
+    },
+    {
+      "startedAt": "2026-12-21T23:53:30.060Z",
+      "endedAt": "2026-12-21T23:55:12.939Z",
+      "agentVersion": "2.0.0",
+      "scannedCandidates": 157,
+      "catalogCandidates": 3,
+      "evaluatedCandidates": 160,
+      "viableCandidates": 12,
+      "publishedOpportunities": 10,
+      "sentNotifications": 0,
+      "transport": "console",
+      "sources": [
+        {
+          "id": "secop-ii",
+          "ok": true,
+          "candidates": 83,
+          "ms": 634
+        },
+        {
+          "id": "minciencias",
+          "ok": true,
+          "candidates": 0,
+          "ms": 17955
+        },
+        {
+          "id": "ted-europa",
+          "ok": true,
+          "candidates": 0,
+          "ms": 1073
+        },
+        {
+          "id": "eu-funding-tenders",
+          "ok": true,
+          "candidates": 34,
+          "ms": 6340
+        },
+        {
+          "id": "world-bank",
+          "ok": true,
+          "candidates": 0,
+          "ms": 512
+        },
+        {
+          "id": "usaid",
+          "ok": true,
+          "candidates": 40,
+          "ms": 23893
+        },
+        {
+          "id": "apc-colombia",
+          "ok": true,
+          "candidates": 0,
+          "ms": 2372
+        },
+        {
+          "id": "mintic",
+          "ok": true,
+          "candidates": 0,
+          "ms": 1875
+        },
+        {
+          "id": "minambiente",
+          "ok": true,
+          "candidates": 0,
+          "ms": 3424
+        },
+        {
+          "id": "dps",
+          "ok": true,
+          "candidates": 0,
+          "ms": 1872
+        },
+        {
+          "id": "sgr",
+          "ok": true,
+          "candidates": 0,
+          "ms": 3043
+        },
+        {
+          "id": "gobernaciones",
+          "ok": true,
+          "candidates": 0,
+          "ms": 2916
+        },
+        {
+          "id": "findeter",
+          "ok": true,
+          "candidates": 0,
+          "ms": 6890
+        },
+        {
+          "id": "pnud",
+          "ok": true,
+          "candidates": 0,
+          "ms": 3009
+        },
+        {
+          "id": "europeaid",
+          "ok": true,
+          "candidates": 0,
+          "ms": 2589
+        },
+        {
+          "id": "bid-lab",
+          "ok": true,
+          "candidates": 0,
+          "ms": 1885
+        },
+        {
+          "id": "caf",
+          "ok": true,
+          "candidates": 0,
+          "ms": 1542
+        },
+        {
+          "id": "gef-small-grants",
+          "ok": true,
+          "candidates": 0,
+          "ms": 2528
+        },
+        {
+          "id": "giz",
+          "ok": true,
+          "candidates": 0,
+          "ms": 4025
+        },
+        {
+          "id": "embajadas",
+          "ok": true,
+          "candidates": 0,
+          "ms": 1531
+        },
+        {
+          "id": "google-org",
+          "ok": true,
+          "candidates": 0,
+          "ms": 2638
+        },
+        {
+          "id": "un-org",
+          "ok": true,
+          "candidates": 0,
+          "ms": 3540
+        },
+        {
+          "id": "wfp",
+          "ok": true,
+          "candidates": 0,
+          "ms": 3952
+        },
+        {
+          "id": "climate-funds",
+          "ok": true,
+          "candidates": 0,
+          "ms": 2713
+        }
+      ]
     }
   ],
   "catalog": {
@@ -11309,10 +11321,10 @@
       "publicationNumber": "ERASMUS-EDU-2027-CB-VET-LA",
       "partnerRequired": true,
       "refreshable": true,
-      "discoveredAt": "2026-12-21T13:45:48.524Z",
+      "discoveredAt": "2026-12-21T23:53:50.451Z",
       "detailsText": "Capacity building in VET in Latin America Capacity building in the field of Vocational Education and Training (VET) ERASMUS-EDU-2027-CB-VET-LA",
       "firstSeenAt": "2026-12-04T21:27:27.268Z",
-      "lastSeenAt": "2026-12-21T13:46:42.904Z"
+      "lastSeenAt": "2026-12-21T23:55:12.817Z"
     },
     "h25f69253": {
       "id": "h25f69253",
@@ -11332,10 +11344,10 @@
       "publicationNumber": "ERASMUS-EDU-2027-CBHE-REGION-10",
       "partnerRequired": true,
       "refreshable": true,
-      "discoveredAt": "2026-12-21T13:45:48.524Z",
+      "discoveredAt": "2026-12-21T23:53:50.451Z",
       "detailsText": "Capacity Building in Higher Education: Latin America Capacity Building in Higher Education ERASMUS-EDU-2027-CBHE-REGION-10",
       "firstSeenAt": "2026-12-04T21:27:27.268Z",
-      "lastSeenAt": "2026-12-21T13:46:42.904Z"
+      "lastSeenAt": "2026-12-21T23:55:12.817Z"
     },
     "h7cb5a5df": {
       "id": "h7cb5a5df",
@@ -11355,10 +11367,10 @@
       "publicationNumber": "CO1.NTC.11306881",
       "categoryCode": "V1.70141601",
       "refreshable": true,
-      "discoveredAt": "2026-12-21T13:45:33.404Z",
+      "discoveredAt": "2026-12-21T23:53:30.698Z",
       "detailsText": "IMPLEMENTACIÓN Y FORTALECIMIENTO DE LA PRODUCCIÓN DE MAIZ FORRAJERO PARA PEQUEÑOS PRODUCTORES VICTIMAS DEL CONFLICTO ARMADO DE LA VEREDA EL TOCO, MUNICIPIO DE SAN DIEGO, DEPARTAMENTO DEL CESAR IMPLEMENTACIÓN Y FORTALECIMIENTO DE LA PRODUCCIÓN DE MAIZ FORRAJERO PARA PEQUEÑOS PRODUCTORES VICTIMAS DEL CONFLICTO ARMADO DE LA VEREDA EL TOCO, MUNICIPIO DE SAN DIEGO, DEPARTAMENTO DEL CESAR GOBERNACION DEL DEPARTAMENTO DEL CESAR Cesar Valledupar Licitación pública Prestación de servicios",
       "firstSeenAt": "2026-12-07T17:50:31.574Z",
-      "lastSeenAt": "2026-12-21T13:46:42.904Z"
+      "lastSeenAt": "2026-12-21T23:55:12.817Z"
     },
     "ha7f93ca0": {
       "id": "ha7f93ca0",
@@ -11378,79 +11390,10 @@
       "publicationNumber": "CO1.NTC.11319817",
       "categoryCode": "V1.81101500",
       "refreshable": true,
-      "discoveredAt": "2026-12-21T13:45:33.403Z",
+      "discoveredAt": "2026-12-21T23:53:30.697Z",
       "detailsText": "Realizar la interventoría integral técnica, administrativa, financiera, contable, jurídica, ambiental y de seguridad y salud en el trabajo (SST) al contrato cuyo objeto es REALIZAR LA CONSTRUCCIÓN DE LA ESTACIÓN DE POLICÍA METROPOLITANA DEL NORTE DEL VALLE DE ABURRÁ, UBICADA EN EL MUNICIPIO DE COPACABANA  ANTIOQUIA, EN CUMPLIMIENTO DE LAS METAS ESTABLECIDAS EN EL PLAN DE DESARROLLO MUNICIPAL 2024-2027 SOMOS UN NUEVO AIRE interventoría integral técnica, administrativa, financiera, contable, jurídica, ambiental y de seguridad y salud en el trabajo (SST) al contrato cuyo objeto es REALIZAR LA CONSTRUCCIÓN DE LA ESTACION ALCADIA MUNICIPAL DE COPACABANA Antioquia Copacabana Concurso de méritos abierto Interventoría",
       "firstSeenAt": "2026-12-10T11:58:23.089Z",
-      "lastSeenAt": "2026-12-21T13:46:42.904Z"
-    },
-    "ha168d42b": {
-      "id": "ha168d42b",
-      "sourceId": "secop-ii",
-      "sourceName": "SECOP II",
-      "sourceTier": "nacional",
-      "region": "COLOMBIA",
-      "geography": "COLOMBIA",
-      "kind": "procurement",
-      "url": "https://community.secop.gov.co/Public/Tendering/OpportunityDetail/Index?noticeUID=CO1.NTC.11347554",
-      "title": "Contratar la interventoría integral técnica, administrativa, financiera, contable, jurídica y ambiental de los contratos de…",
-      "summary": "Contratar la interventoría integral técnica, administrativa, financiera, contable, jurídica y ambiental de los contratos de consultoría que tengan por objeto: i) la elaboración, revisión, ajuste y complementación de los estudios y diseños para el manejo de aguas residuales del barrio modelo, etapa 1, fase 2, ii) la formulación y estructuración de los estudios y diseños para la expansión de las redes de acueducto y alcantarillado en los sectores de simpson well, barkers bight y laureles, y iii). Entidad: GOBERNACIÓN DEL DEPARTAMENTO ARCHIPIELAGO DE SAN ANDRES PROVIDENCIA Y SANTA CATALINA. San Andrés, San Andrés, Providencia y Sant...",
-      "deadlineIso": "2026-12-24T14:00:00.000Z",
-      "amountUsd": 38820.625,
-      "detectedAmount": 155282500,
-      "detectedCurrency": "COP",
-      "publicationNumber": "CO1.NTC.11347554",
-      "categoryCode": "V1.70171500",
-      "refreshable": true,
-      "discoveredAt": "2026-12-21T13:45:33.400Z",
-      "detailsText": "CONTRATAR LA INTERVENTORÍA INTEGRAL TÉCNICA, ADMINISTRATIVA, FINANCIERA, CONTABLE, JURÍDICA Y AMBIENTAL DE LOS CONTRATOS DE CONSULTORÍA QUE TENGAN POR OBJETO: I) LA ELABORACIÓN, REVISIÓN, AJUSTE Y COMPLEMENTACIÓN DE LOS ESTUDIOS Y DISEÑOS PARA EL MANEJO DE AGUAS RESIDUALES DEL BARRIO MODELO, ETAPA 1, FASE 2, II) LA FORMULACIÓN Y ESTRUCTURACIÓN DE LOS ESTUDIOS Y DISEÑOS PARA LA EXPANSIÓN DE LAS REDES DE ACUEDUCTO Y ALCANTARILLADO EN LOS SECTORES DE SIMPSON WELL, BARKERS BIGHT Y LAURELES, Y III) CONTRATAR LA INTERVENTORÍA INTEGRAL TÉCNICA, ADMINISTRATIVA, FINANCIERA, CONTABLE, JURÍDICA Y AMBIENTAL DE LOS CONTRATOS DE CONSULTORÍA QUE TENGAN POR OBJETO: I) LA ELABORACIÓN, REVISIÓN, AJUSTE Y COM GOBERNACIÓN DEL DEPARTAMENTO ARCHIPIELAGO DE SAN ANDRES PROVIDENCIA Y SANTA CATALINA San Andrés, Providencia y Santa Catalina San Andrés Concurso de méritos abierto Interventoría",
-      "firstSeenAt": "2026-12-18T11:45:43.031Z",
-      "lastSeenAt": "2026-12-21T13:46:42.904Z"
-    },
-    "h7d904e43": {
-      "id": "h7d904e43",
-      "sourceId": "secop-ii",
-      "sourceName": "SECOP II",
-      "sourceTier": "nacional",
-      "region": "COLOMBIA",
-      "geography": "COLOMBIA",
-      "kind": "procurement",
-      "url": "https://community.secop.gov.co/Public/Tendering/OpportunityDetail/Index?noticeUID=CO1.NTC.11348072",
-      "title": "Estudios y diseños para la selección de tecnologías alternativas para los sistemas de tratamiento de agua potable y tratamiento…",
-      "summary": "Estudios y diseños para la selección de tecnologías alternativas para los sistemas de tratamiento de agua potable y tratamiento de aguas residuales en el sector rural de la isla de san andrés. Entidad: GOBERNACIÓN DEL DEPARTAMENTO ARCHIPIELAGO DE SAN ANDRES PROVIDENCIA Y SANTA CATALINA. San Andrés, San Andrés, Providencia y Santa Catalina. Modalidad: Concurso de méritos abierto.",
-      "deadlineIso": "2026-12-24T14:00:00.000Z",
-      "amountUsd": 162500,
-      "detectedAmount": 650000000,
-      "detectedCurrency": "COP",
-      "publicationNumber": "CO1.NTC.11348072",
-      "categoryCode": "V1.70171500",
-      "refreshable": true,
-      "discoveredAt": "2026-12-21T13:45:33.401Z",
-      "detailsText": "ESTUDIOS Y DISEÑOS PARA LA SELECCIÓN DE TECNOLOGÍAS ALTERNATIVAS PARA LOS SISTEMAS DE TRATAMIENTO DE AGUA POTABLE Y TRATAMIENTO DE AGUAS RESIDUALES EN EL SECTOR RURAL DE LA ISLA DE SAN ANDRÉS ESTUDIOS Y DISEÑOS PARA LA SELECCIÓN DE TECNOLOGÍAS ALTERNATIVAS PARA LOS SISTEMAS DE TRATAMIENTO DE AGUA POTABLE Y TRATAMIENTO DE AGUAS RESIDUALES EN EL SECTOR RURAL DE LA ISLA DE SAN ANDRÉS GOBERNACIÓN DEL DEPARTAMENTO ARCHIPIELAGO DE SAN ANDRES PROVIDENCIA Y SANTA CATALINA San Andrés, Providencia y Santa Catalina San Andrés Concurso de méritos abierto Consultoría",
-      "firstSeenAt": "2026-12-18T11:45:43.031Z",
-      "lastSeenAt": "2026-12-21T13:46:42.904Z"
-    },
-    "h3bf3735f": {
-      "id": "h3bf3735f",
-      "sourceId": "secop-ii",
-      "sourceName": "SECOP II",
-      "sourceTier": "nacional",
-      "region": "COLOMBIA",
-      "geography": "COLOMBIA",
-      "kind": "procurement",
-      "url": "https://community.secop.gov.co/Public/Tendering/OpportunityDetail/Index?noticeUID=CO1.NTC.11363620",
-      "title": "Interventoria tecnica, administrativa, financiera y ambiental para la restauración de la iglesia san miguel arcangel, en el…",
-      "summary": "Interventoria tecnica, administrativa, financiera y ambiental para la restauración de la iglesia san miguel arcangel, en el municipio de tamalameque departamento del cesar. Entidad: GOBERNACION DEL DEPARTAMENTO DEL CESAR. Valledupar, Cesar. Modalidad: Concurso de méritos abierto.",
-      "deadlineIso": "2026-12-24T23:00:00.000Z",
-      "amountUsd": 32353.332,
-      "detectedAmount": 129413328,
-      "detectedCurrency": "COP",
-      "publicationNumber": "CO1.NTC.11363620",
-      "categoryCode": "V1.81101500",
-      "refreshable": true,
-      "discoveredAt": "2026-12-21T13:45:33.402Z",
-      "detailsText": "INTERVENTORIA TECNICA, ADMINISTRATIVA, FINANCIERA Y AMBIENTAL PARA LA RESTAURACIÓN DE LA IGLESIA SAN MIGUEL ARCANGEL, EN EL MUNICIPIO DE TAMALAMEQUE DEPARTAMENTO DEL CESAR INTERVENTORIA TECNICA, ADMINISTRATIVA, FINANCIERA Y AMBIENTAL PARA LA RESTAURACIÓN DE LA IGLESIA SAN MIGUEL ARCANGEL, EN EL MUNICIPIO DE TAMALAMEQUE DEPARTAMENTO DEL CESAR GOBERNACION DEL DEPARTAMENTO DEL CESAR Cesar Valledupar Concurso de méritos abierto Interventoría",
-      "firstSeenAt": "2026-12-18T11:45:43.031Z",
-      "lastSeenAt": "2026-12-21T13:46:42.904Z"
+      "lastSeenAt": "2026-12-21T23:55:12.817Z"
     },
     "h12aa9cf1": {
       "id": "h12aa9cf1",
@@ -11470,10 +11413,10 @@
       "publicationNumber": "CO1.NTC.11369228",
       "categoryCode": "V1.72121406",
       "refreshable": true,
-      "discoveredAt": "2026-12-21T13:45:33.402Z",
+      "discoveredAt": "2026-12-21T23:53:30.696Z",
       "detailsText": "MEJORAMIENTO DE INFRAESTRUCTURA EDUCATIVA EN EL MUNICIPIO DE MOCOA DEPARTAMENTO DEL PUTUMAYO SAMC-012 DE 2026 ALCALDIA DE MOCOA No Definido No Definido Selección Abreviada de Menor Cuantía Obra",
       "firstSeenAt": "2026-12-18T11:45:43.031Z",
-      "lastSeenAt": "2026-12-21T13:46:42.904Z"
+      "lastSeenAt": "2026-12-21T23:55:12.817Z"
     },
     "h55a897da": {
       "id": "h55a897da",
@@ -11493,10 +11436,10 @@
       "publicationNumber": "CO1.NTC.11353563",
       "categoryCode": "V1.80101600",
       "refreshable": true,
-      "discoveredAt": "2026-12-21T13:45:33.402Z",
+      "discoveredAt": "2026-12-21T23:53:30.696Z",
       "detailsText": "PRESTACIÓN DE SERVICIOS PARA LA IMPLEMENTACIÓN DEL PROGRAMA ESCUELAS SOSTENIBLES, ARTICULADO A LOS PROYECTOS AMBIENTALES ESCOLARES (PRAE), INCLUYENDO JORNADAS DE EDUCACIÓN AMBIENTAL, ELABORACIÓN DE MURALES Y SUMINISTRO E INSTALACIÓN DE ELEMENTOS PARA AMBIENTES DE APRENDIZAJE EN TRES CENTROS EDUCATIVOS RURALES DEL MUNICIPIO DE LA CEJA DEL TAMBO, EN DESARROLLO DEL CONVENIO INTERADMINISTRATIVO No. S-CI-440-2026. PRESTACIÓN DE SERVICIOS PARA LA IMPLEMENTACIÓN DEL PROGRAMA ESCUELAS SOSTENIBLES, ARTICULADO A LOS PROYECTOS AMBIENTALES ESCOLARES (PRAE), INCLUYENDO JORNADAS DE EDUCACIÓN AMBIENTAL, ELABORACIÓN DE MU MUNICIPIO DE LA CEJA Antioquia La Ceja Selección Abreviada de Menor Cuantía Prestación de servicios",
       "firstSeenAt": "2026-12-18T11:45:43.031Z",
-      "lastSeenAt": "2026-12-21T13:46:42.904Z"
+      "lastSeenAt": "2026-12-21T23:55:12.817Z"
     },
     "h51c5976d": {
       "id": "h51c5976d",
@@ -11516,10 +11459,10 @@
       "publicationNumber": "CO1.NTC.11371157",
       "categoryCode": "V1.72121400",
       "refreshable": true,
-      "discoveredAt": "2026-12-21T13:45:33.402Z",
+      "discoveredAt": "2026-12-21T23:53:30.696Z",
       "detailsText": "CONTRATO DE OBRA A TODO COSTO PARA LA CONSTRUCCION, MANTENIMIENTO Y MEJORAMIENTO DE DIFERENTES SEDES EDUCATIVAS DEL MUNICIPIO DE EL PITAL HUILA, CONFORME A LA FICHA TECNICA, EN CUMPLIMIENTO DEL PLAN DE DESARROLLO UNIDOS SI PODEMOS 2024 2027 INSTITUCIONES EDUCATIVAS (Manifestación de interés (Menor Cuantía)) ALCALDÍA EL PITAL Huila Pital Selección Abreviada de Menor Cuantía Obra",
       "firstSeenAt": "2026-12-18T11:45:43.031Z",
-      "lastSeenAt": "2026-12-21T13:46:42.904Z"
+      "lastSeenAt": "2026-12-21T23:55:12.817Z"
     },
     "h6ec98cb7": {
       "id": "h6ec98cb7",
@@ -11539,10 +11482,10 @@
       "publicationNumber": "CO1.NTC.11347859",
       "categoryCode": "V1.80101500",
       "refreshable": true,
-      "discoveredAt": "2026-12-21T13:45:33.402Z",
+      "discoveredAt": "2026-12-21T23:53:30.696Z",
       "detailsText": "INTERVENTORÍA TÉCNICA, ADMINISTRATIVA, AMBIENTAL, SOCIAL Y SST AL MEJORAMIENTO DE LA INFRAESTRUCTURA EDUCATIVA URBANA Y RURAL DEL MUNICIPIO DE LA JAGUA DE IBIRICO, DEPARTAMENTO DEL CESAR. INTERVENTORÍA TÉCNICA, ADMINISTRATIVA, AMBIENTAL, SOCIAL Y SST AL MEJORAMIENTO DE LA INFRAESTRUCTURA EDUCATIVA URBANA Y RURAL DEL MUNICIPIO DE LA JAGUA DE IBIRICO, DEPARTAMENTO DEL CESAR. ALCALDIA MUNICIPAL DE LA JAGUA DE IBIRICO Cesar La Jagua De Ibirico Concurso de méritos abierto Interventoría",
       "firstSeenAt": "2026-12-18T11:45:43.031Z",
-      "lastSeenAt": "2026-12-21T13:46:42.904Z"
+      "lastSeenAt": "2026-12-21T23:55:12.817Z"
     },
     "hfc425cdc": {
       "id": "hfc425cdc",
@@ -11562,10 +11505,10 @@
       "publicationNumber": "CO1.NTC.11363539",
       "categoryCode": "V1.78111800",
       "refreshable": true,
-      "discoveredAt": "2026-12-21T13:45:33.402Z",
+      "discoveredAt": "2026-12-21T23:53:30.697Z",
       "detailsText": "SERVICIO DE TRASPORTE ESCOLAR DESDE Y HACIA LAS DIFERENTES VEREDAS DEL MUNICIPIO A LOS DIFERENTES CENTROS EDUCATIVOS RURALES E INSTITUCIONES EDUCATIVAS URBANAS Y RURALES DEL MUNICIPIO DE BELMIRA-ANTIOQUIA - VIGENCIA 2027. SERVICIO DE TRASPORTE ESCOLAR DESDE Y HACIA LAS DIFERENTES VEREDAS DEL MUNICIPIO A LOS DIFERENTES CENTROS EDUCATIVOS RURALES E INSTITUCIONES EDUCATIVAS URBANAS Y RURALES DEL MUNICIPIO DE BELMIRA-ANTIO ALCALDÍA MUNICIPAL DE BELMIRA ANTIOQUIA Antioquia Belmira Selección abreviada subasta inversa Otro",
       "firstSeenAt": "2026-12-18T11:45:43.031Z",
-      "lastSeenAt": "2026-12-21T13:46:42.904Z"
+      "lastSeenAt": "2026-12-21T23:55:12.817Z"
     },
     "hcb47ee4c": {
       "id": "hcb47ee4c",
@@ -11585,10 +11528,10 @@
       "publicationNumber": "CO1.NTC.11377246",
       "categoryCode": "V1.93141500",
       "refreshable": true,
-      "discoveredAt": "2026-12-21T13:45:33.402Z",
+      "discoveredAt": "2026-12-21T23:53:30.697Z",
       "detailsText": "63600C1181 IMPLEMENTAR PROGRAMA DE GESTIÓN SOCIAL INSTITUCIONAL EN LOS AEROPUERTOS DE LA\nREGIONAL ORIENTE 63600C1181 IMPLEMENTAR PROGRAMA DE GESTIÓN SOCIAL INSTITUCIONAL EN LOS AEROPUERTOS DE LA REGIONAL ORIENTE  (Manifestación de interés (Menor Cuantía)) AEROCIVIL Distrito Capital de Bogotá No Definido Selección Abreviada de Menor Cuantía Prestación de servicios",
       "firstSeenAt": "2026-12-18T11:45:43.031Z",
-      "lastSeenAt": "2026-12-21T13:46:42.904Z"
+      "lastSeenAt": "2026-12-21T23:55:12.817Z"
     },
     "h489e53df": {
       "id": "h489e53df",
@@ -11608,10 +11551,10 @@
       "publicationNumber": "CO1.NTC.11359377",
       "categoryCode": "V1.80101600",
       "refreshable": true,
-      "discoveredAt": "2026-12-21T13:45:33.403Z",
+      "discoveredAt": "2026-12-21T23:53:30.697Z",
       "detailsText": "INTERVENTORÍA TÉCNICA, ADMINISTRATIVA, FINANCIERA, LEGAL Y AMBIENTAL DEL PROYECTO  RECUPERACIÓN DE LA CONECTIVIDAD HIDROLÓGICA Y ECOSISTÉMICA DEL CAÑO VIEJO ENTRE EL CORREGIMIENTO DE VALPARAISO Y EL CORREGIMIENTO DE LA MADERA, MUNICIPIO DE SAN PELAYO, DEPARTAMENTO DE CÓRDOBA . INTERVENTORÍA TÉCNICA, ADMINISTRATIVA, FINANCIERA, LEGAL Y AMBIENTAL DEL PROYECTO  RECUPERACIÓN DE LA CONECTIVIDAD HIDROLÓGICA Y ECOSISTÉMICA DEL CAÑO VIEJO ENTRE EL CORREGIMIENTO DE VALPARAISO Y EL C CORPORACIÓN AUTÓNOMA REGIONAL DE LOS VALLES DEL SINÚ Y DEL SAN JORGE - CVS Córdoba No Definido Concurso de méritos abierto Interventoría",
       "firstSeenAt": "2026-12-18T11:45:43.031Z",
-      "lastSeenAt": "2026-12-21T13:46:42.904Z"
+      "lastSeenAt": "2026-12-21T23:55:12.817Z"
     },
     "hd693c482": {
       "id": "hd693c482",
@@ -11631,10 +11574,10 @@
       "publicationNumber": "CO1.NTC.11378887",
       "categoryCode": "V1.80101600",
       "refreshable": true,
-      "discoveredAt": "2026-12-21T13:45:33.404Z",
+      "discoveredAt": "2026-12-21T23:53:30.698Z",
       "detailsText": "CONSULTORIA ESPECIALIZADA PARA LA REVISION DE PROYECTOS DEL SECTOR DE AGUA POTABLE Y SANEAMIENTO BASICO EN EL MARCO DEL MECANISMO DEPARTAMENTAL DE VIABILIZACION CONSULTORIA ESPECIALIZADA PARA LA REVISION DE PROYECTOS DEL SECTOR DE AGUA POTABLE Y SANEAMIENTO BASICO EN EL MARCO DEL MECANISMO DEPARTAMENTAL DE VIABILIZACION GOBERNACION DEL HUILA* Huila No Definido Concurso de méritos abierto Consultoría",
       "firstSeenAt": "2026-12-18T11:45:43.031Z",
-      "lastSeenAt": "2026-12-21T13:46:42.904Z"
+      "lastSeenAt": "2026-12-21T23:55:12.817Z"
     }
   }
 }
