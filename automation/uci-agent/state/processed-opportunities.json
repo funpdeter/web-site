@@ -6558,167 +6558,119 @@
       "sourceId": "gef-small-grants",
       "url": "https://sgp.undp.org/innovation-library/item/2742-gef-small-grants-program-annual-monitoring-report-2025---2026-(summary-infographic).html",
       "viable": false
+    },
+    "he955b14": {
+      "at": "2026-12-22T22:37:02.744Z",
+      "sourceId": "minambiente",
+      "url": "https://www.minambiente.gov.co/gobierno-de-la-espriella-anuncia-nuevas-acciones-para-atender-los-incendios-forestales-de-cara-al-fenomeno-de-el-nino",
+      "viable": false
+    },
+    "h4e96a42c": {
+      "at": "2026-12-22T22:37:34.079Z",
+      "sourceId": "secop-ii",
+      "url": "https://community.secop.gov.co/Public/Tendering/OpportunityDetail/Index?noticeUID=CO1.NTC.11381136",
+      "viable": true,
+      "packageDir": "/home/runner/work/web-site/web-site/automation/uci-agent/output/2026/2026-12-22T22-37-34-075Z_secop-ii_fortalecimiento-del-acceso-y-permanencia-de-los-ni",
+      "emailMode": "console"
+    },
+    "h1f89303a": {
+      "at": "2026-12-22T22:37:34.080Z",
+      "sourceId": "secop-ii",
+      "url": "https://community.secop.gov.co/Public/Tendering/OpportunityDetail/Index?noticeUID=CO1.NTC.11383284",
+      "viable": true,
+      "packageDir": "/home/runner/work/web-site/web-site/automation/uci-agent/output/2026/2026-12-22T22-37-34-079Z_secop-ii_formular-la-politica-publica-de-equidad-de-genero-",
+      "emailMode": "console"
+    },
+    "h700fa626": {
+      "at": "2026-12-22T22:37:34.080Z",
+      "sourceId": "secop-ii",
+      "url": "https://community.secop.gov.co/Public/Tendering/OpportunityDetail/Index?noticeUID=CO1.NTC.11387419",
+      "viable": true,
+      "packageDir": "/home/runner/work/web-site/web-site/automation/uci-agent/output/2026/2026-12-22T22-37-34-080Z_secop-ii_prestacion-de-servicios-para-el-desarrollo-de-acti",
+      "emailMode": "console"
+    },
+    "he2a1daf3": {
+      "at": "2026-12-22T22:37:34.081Z",
+      "sourceId": "secop-ii",
+      "url": "https://community.secop.gov.co/Public/Tendering/OpportunityDetail/Index?noticeUID=CO1.NTC.11383470",
+      "viable": true,
+      "packageDir": "/home/runner/work/web-site/web-site/automation/uci-agent/output/2026/2026-12-22T22-37-34-080Z_secop-ii_interventoria-tecnica-administrativa-financiera-ju",
+      "emailMode": "console"
+    },
+    "hc0a4818": {
+      "at": "2026-12-22T22:37:34.081Z",
+      "sourceId": "secop-ii",
+      "url": "https://community.secop.gov.co/Public/Tendering/OpportunityDetail/Index?noticeUID=CO1.NTC.11385921",
+      "viable": true,
+      "packageDir": "/home/runner/work/web-site/web-site/automation/uci-agent/output/2026/2026-12-22T22-37-34-081Z_secop-ii_63600c1181-implementar-programa-de-gestion-social-",
+      "emailMode": "console"
+    },
+    "h4b7fa31a": {
+      "at": "2026-12-22T22:37:34.081Z",
+      "sourceId": "secop-ii",
+      "url": "https://community.secop.gov.co/Public/Tendering/OpportunityDetail/Index?noticeUID=CO1.NTC.11378219",
+      "viable": true,
+      "packageDir": "/home/runner/work/web-site/web-site/automation/uci-agent/output/2026/2026-12-22T22-37-34-081Z_secop-ii_restauracion-ecologica-en-el-area-de-recarga-hidri",
+      "emailMode": "console"
+    },
+    "h14ac0f03": {
+      "at": "2026-12-22T22:37:34.082Z",
+      "sourceId": "secop-ii",
+      "url": "https://community.secop.gov.co/Public/Tendering/OpportunityDetail/Index?noticeUID=CO1.NTC.11385894",
+      "viable": true,
+      "packageDir": "/home/runner/work/web-site/web-site/automation/uci-agent/output/2026/2026-12-22T22-37-34-081Z_secop-ii_interventoria-tecnica-administrativa-financiera-am",
+      "emailMode": "console"
+    },
+    "h8e2d5f01": {
+      "at": "2026-12-22T22:37:34.082Z",
+      "sourceId": "secop-ii",
+      "url": "https://community.secop.gov.co/Public/Tendering/OpportunityDetail/Index?noticeUID=CO1.NTC.11379222",
+      "viable": true,
+      "packageDir": "/home/runner/work/web-site/web-site/automation/uci-agent/output/2026/2026-12-22T22-37-34-082Z_secop-ii_pae-indigena-businchama-2027",
+      "emailMode": "console"
+    },
+    "h3a35b49e": {
+      "at": "2026-12-22T22:37:34.082Z",
+      "sourceId": "secop-ii",
+      "url": "https://community.secop.gov.co/Public/Tendering/OpportunityDetail/Index?noticeUID=CO1.NTC.11373023",
+      "viable": true,
+      "packageDir": "/home/runner/work/web-site/web-site/automation/uci-agent/output/2026/2026-12-22T22-37-34-082Z_secop-ii_contratar-la-interventoria-integral-tecnica-admini",
+      "emailMode": "console"
+    },
+    "hbde016e": {
+      "at": "2026-12-22T22:37:34.083Z",
+      "sourceId": "secop-ii",
+      "url": "https://community.secop.gov.co/Public/Tendering/OpportunityDetail/Index?noticeUID=CO1.NTC.11382449",
+      "viable": true,
+      "packageDir": "/home/runner/work/web-site/web-site/automation/uci-agent/output/2026/2026-12-22T22-37-34-082Z_secop-ii_interventoria-a-la-ampliacion-conduccion-planta-de",
+      "emailMode": "console"
+    },
+    "h5a8177ee": {
+      "at": "2026-12-22T22:37:34.083Z",
+      "sourceId": "secop-ii",
+      "url": "https://community.secop.gov.co/Public/Tendering/OpportunityDetail/Index?noticeUID=CO1.NTC.11366960",
+      "viable": true,
+      "packageDir": "/home/runner/work/web-site/web-site/automation/uci-agent/output/2026/2026-12-22T22-37-34-083Z_secop-ii_recuperacion-de-la-conectividad-hidrologica-y-ecos",
+      "emailMode": "console"
+    },
+    "h4c285b90": {
+      "at": "2026-12-22T22:37:34.083Z",
+      "sourceId": "secop-ii",
+      "url": "https://community.secop.gov.co/Public/Tendering/OpportunityDetail/Index?noticeUID=CO1.NTC.11384027",
+      "viable": true,
+      "packageDir": "/home/runner/work/web-site/web-site/automation/uci-agent/output/2026/2026-12-22T22-37-34-083Z_secop-ii_realizar-la-interventoria-financiera-juridica-y-te",
+      "emailMode": "console"
+    },
+    "hd0c89e15": {
+      "at": "2026-12-22T22:37:34.083Z",
+      "sourceId": "secop-ii",
+      "url": "https://community.secop.gov.co/Public/Tendering/OpportunityDetail/Index?noticeUID=CO1.NTC.11383678",
+      "viable": true,
+      "packageDir": "/home/runner/work/web-site/web-site/automation/uci-agent/output/2026/2026-12-22T22-37-34-083Z_secop-ii_realizar-la-interventoria-integral-tecnica-operati",
+      "emailMode": "console"
     }
   },
   "scans": [
-    {
-      "startedAt": "2026-12-10T11:56:50.317Z",
-      "endedAt": "2026-12-10T11:58:23.347Z",
-      "agentVersion": "2.0.0",
-      "scannedCandidates": 368,
-      "catalogCandidates": 9,
-      "evaluatedCandidates": 377,
-      "viableCandidates": 58,
-      "publishedOpportunities": 10,
-      "sentNotifications": 0,
-      "transport": "console",
-      "sources": [
-        {
-          "id": "secop-ii",
-          "ok": true,
-          "candidates": 294,
-          "ms": 828
-        },
-        {
-          "id": "minciencias",
-          "ok": true,
-          "candidates": 0,
-          "ms": 19198
-        },
-        {
-          "id": "ted-europa",
-          "ok": true,
-          "candidates": 0,
-          "ms": 1262
-        },
-        {
-          "id": "eu-funding-tenders",
-          "ok": true,
-          "candidates": 34,
-          "ms": 6663
-        },
-        {
-          "id": "world-bank",
-          "ok": true,
-          "candidates": 0,
-          "ms": 266
-        },
-        {
-          "id": "usaid",
-          "ok": true,
-          "candidates": 40,
-          "ms": 25618
-        },
-        {
-          "id": "apc-colombia",
-          "ok": true,
-          "candidates": 0,
-          "ms": 1898
-        },
-        {
-          "id": "mintic",
-          "ok": true,
-          "candidates": 0,
-          "ms": 1389
-        },
-        {
-          "id": "minambiente",
-          "ok": true,
-          "candidates": 0,
-          "ms": 1877
-        },
-        {
-          "id": "dps",
-          "ok": true,
-          "candidates": 0,
-          "ms": 1334
-        },
-        {
-          "id": "sgr",
-          "ok": true,
-          "candidates": 0,
-          "ms": 2244
-        },
-        {
-          "id": "gobernaciones",
-          "ok": true,
-          "candidates": 0,
-          "ms": 908
-        },
-        {
-          "id": "findeter",
-          "ok": true,
-          "candidates": 0,
-          "ms": 6385
-        },
-        {
-          "id": "pnud",
-          "ok": true,
-          "candidates": 0,
-          "ms": 2094
-        },
-        {
-          "id": "europeaid",
-          "ok": true,
-          "candidates": 0,
-          "ms": 2237
-        },
-        {
-          "id": "bid-lab",
-          "ok": true,
-          "candidates": 0,
-          "ms": 1160
-        },
-        {
-          "id": "caf",
-          "ok": true,
-          "candidates": 0,
-          "ms": 886
-        },
-        {
-          "id": "gef-small-grants",
-          "ok": true,
-          "candidates": 0,
-          "ms": 1430
-        },
-        {
-          "id": "giz",
-          "ok": true,
-          "candidates": 0,
-          "ms": 3391
-        },
-        {
-          "id": "embajadas",
-          "ok": true,
-          "candidates": 0,
-          "ms": 902
-        },
-        {
-          "id": "google-org",
-          "ok": true,
-          "candidates": 0,
-          "ms": 1813
-        },
-        {
-          "id": "un-org",
-          "ok": true,
-          "candidates": 0,
-          "ms": 3349
-        },
-        {
-          "id": "wfp",
-          "ok": true,
-          "candidates": 0,
-          "ms": 3453
-        },
-        {
-          "id": "climate-funds",
-          "ok": true,
-          "candidates": 0,
-          "ms": 2183
-        }
-      ]
-    },
     {
       "startedAt": "2026-12-11T05:02:05.155Z",
       "endedAt": "2026-12-11T05:03:48.878Z",
@@ -11300,6 +11252,164 @@
           "ms": 42030
         }
       ]
+    },
+    {
+      "startedAt": "2026-12-22T22:36:19.845Z",
+      "endedAt": "2026-12-22T22:37:34.086Z",
+      "agentVersion": "2.0.0",
+      "scannedCandidates": 219,
+      "catalogCandidates": 3,
+      "evaluatedCandidates": 222,
+      "viableCandidates": 26,
+      "publishedOpportunities": 10,
+      "sentNotifications": 0,
+      "transport": "console",
+      "sources": [
+        {
+          "id": "secop-ii",
+          "ok": true,
+          "candidates": 146,
+          "ms": 434
+        },
+        {
+          "id": "minciencias",
+          "ok": true,
+          "candidates": 0,
+          "ms": 15674
+        },
+        {
+          "id": "ted-europa",
+          "ok": true,
+          "candidates": 0,
+          "ms": 1269
+        },
+        {
+          "id": "eu-funding-tenders",
+          "ok": true,
+          "candidates": 33,
+          "ms": 5080
+        },
+        {
+          "id": "world-bank",
+          "ok": true,
+          "candidates": 0,
+          "ms": 181
+        },
+        {
+          "id": "usaid",
+          "ok": true,
+          "candidates": 40,
+          "ms": 13926
+        },
+        {
+          "id": "apc-colombia",
+          "ok": true,
+          "candidates": 0,
+          "ms": 1331
+        },
+        {
+          "id": "mintic",
+          "ok": true,
+          "candidates": 0,
+          "ms": 2732
+        },
+        {
+          "id": "minambiente",
+          "ok": true,
+          "candidates": 0,
+          "ms": 2268
+        },
+        {
+          "id": "dps",
+          "ok": true,
+          "candidates": 0,
+          "ms": 1002
+        },
+        {
+          "id": "sgr",
+          "ok": true,
+          "candidates": 0,
+          "ms": 2134
+        },
+        {
+          "id": "gobernaciones",
+          "ok": true,
+          "candidates": 0,
+          "ms": 1538
+        },
+        {
+          "id": "findeter",
+          "ok": true,
+          "candidates": 0,
+          "ms": 5206
+        },
+        {
+          "id": "pnud",
+          "ok": true,
+          "candidates": 0,
+          "ms": 2078
+        },
+        {
+          "id": "europeaid",
+          "ok": true,
+          "candidates": 0,
+          "ms": 1734
+        },
+        {
+          "id": "bid-lab",
+          "ok": true,
+          "candidates": 0,
+          "ms": 1602
+        },
+        {
+          "id": "caf",
+          "ok": true,
+          "candidates": 0,
+          "ms": 945
+        },
+        {
+          "id": "gef-small-grants",
+          "ok": true,
+          "candidates": 0,
+          "ms": 1401
+        },
+        {
+          "id": "giz",
+          "ok": true,
+          "candidates": 0,
+          "ms": 2991
+        },
+        {
+          "id": "embajadas",
+          "ok": true,
+          "candidates": 0,
+          "ms": 955
+        },
+        {
+          "id": "google-org",
+          "ok": true,
+          "candidates": 0,
+          "ms": 1965
+        },
+        {
+          "id": "un-org",
+          "ok": true,
+          "candidates": 0,
+          "ms": 3029
+        },
+        {
+          "id": "wfp",
+          "ok": true,
+          "candidates": 0,
+          "ms": 2743
+        },
+        {
+          "id": "climate-funds",
+          "ok": true,
+          "candidates": 0,
+          "ms": 1840
+        }
+      ]
     }
   ],
   "catalog": {
@@ -11321,10 +11431,10 @@
       "publicationNumber": "ERASMUS-EDU-2027-CB-VET-LA",
       "partnerRequired": true,
       "refreshable": true,
-      "discoveredAt": "2026-12-22T13:08:24.748Z",
+      "discoveredAt": "2026-12-22T22:36:37.792Z",
       "detailsText": "Capacity building in VET in Latin America Capacity building in the field of Vocational Education and Training (VET) ERASMUS-EDU-2027-CB-VET-LA",
       "firstSeenAt": "2026-12-04T21:27:27.268Z",
-      "lastSeenAt": "2026-12-22T13:14:34.166Z"
+      "lastSeenAt": "2026-12-22T22:37:33.907Z"
     },
     "h25f69253": {
       "id": "h25f69253",
@@ -11344,10 +11454,10 @@
       "publicationNumber": "ERASMUS-EDU-2027-CBHE-REGION-10",
       "partnerRequired": true,
       "refreshable": true,
-      "discoveredAt": "2026-12-22T13:08:24.748Z",
+      "discoveredAt": "2026-12-22T22:36:37.792Z",
       "detailsText": "Capacity Building in Higher Education: Latin America Capacity Building in Higher Education ERASMUS-EDU-2027-CBHE-REGION-10",
       "firstSeenAt": "2026-12-04T21:27:27.268Z",
-      "lastSeenAt": "2026-12-22T13:14:34.166Z"
+      "lastSeenAt": "2026-12-22T22:37:33.907Z"
     },
     "h7cb5a5df": {
       "id": "h7cb5a5df",
@@ -11365,12 +11475,12 @@
       "detectedAmount": 2871021005,
       "detectedCurrency": "COP",
       "publicationNumber": "CO1.NTC.11306881",
-      "categoryCode": "V1.70141601",
+      "categoryCode": "V1.80101600",
       "refreshable": true,
-      "discoveredAt": "2026-12-22T13:08:02.432Z",
+      "discoveredAt": "2026-12-22T22:36:20.280Z",
       "detailsText": "IMPLEMENTACIÓN Y FORTALECIMIENTO DE LA PRODUCCIÓN DE MAIZ FORRAJERO PARA PEQUEÑOS PRODUCTORES VICTIMAS DEL CONFLICTO ARMADO DE LA VEREDA EL TOCO, MUNICIPIO DE SAN DIEGO, DEPARTAMENTO DEL CESAR IMPLEMENTACIÓN Y FORTALECIMIENTO DE LA PRODUCCIÓN DE MAIZ FORRAJERO PARA PEQUEÑOS PRODUCTORES VICTIMAS DEL CONFLICTO ARMADO DE LA VEREDA EL TOCO, MUNICIPIO DE SAN DIEGO, DEPARTAMENTO DEL CESAR GOBERNACION DEL DEPARTAMENTO DEL CESAR Cesar Valledupar Licitación pública Prestación de servicios",
       "firstSeenAt": "2026-12-07T17:50:31.574Z",
-      "lastSeenAt": "2026-12-22T13:14:34.166Z"
+      "lastSeenAt": "2026-12-22T22:37:33.907Z"
     },
     "ha7f93ca0": {
       "id": "ha7f93ca0",
@@ -11390,10 +11500,10 @@
       "publicationNumber": "CO1.NTC.11319817",
       "categoryCode": "V1.81101500",
       "refreshable": true,
-      "discoveredAt": "2026-12-22T13:08:02.431Z",
+      "discoveredAt": "2026-12-22T22:36:20.278Z",
       "detailsText": "Realizar la interventoría integral técnica, administrativa, financiera, contable, jurídica, ambiental y de seguridad y salud en el trabajo (SST) al contrato cuyo objeto es REALIZAR LA CONSTRUCCIÓN DE LA ESTACIÓN DE POLICÍA METROPOLITANA DEL NORTE DEL VALLE DE ABURRÁ, UBICADA EN EL MUNICIPIO DE COPACABANA  ANTIOQUIA, EN CUMPLIMIENTO DE LAS METAS ESTABLECIDAS EN EL PLAN DE DESARROLLO MUNICIPAL 2024-2027 SOMOS UN NUEVO AIRE interventoría integral técnica, administrativa, financiera, contable, jurídica, ambiental y de seguridad y salud en el trabajo (SST) al contrato cuyo objeto es REALIZAR LA CONSTRUCCIÓN DE LA ESTACION ALCADIA MUNICIPAL DE COPACABANA Antioquia Copacabana Concurso de méritos abierto Interventoría",
       "firstSeenAt": "2026-12-10T11:58:23.089Z",
-      "lastSeenAt": "2026-12-22T13:14:34.166Z"
+      "lastSeenAt": "2026-12-22T22:37:33.907Z"
     },
     "h12aa9cf1": {
       "id": "h12aa9cf1",
@@ -11413,10 +11523,10 @@
       "publicationNumber": "CO1.NTC.11369228",
       "categoryCode": "V1.72121406",
       "refreshable": true,
-      "discoveredAt": "2026-12-22T13:08:02.430Z",
+      "discoveredAt": "2026-12-22T22:36:20.276Z",
       "detailsText": "MEJORAMIENTO DE INFRAESTRUCTURA EDUCATIVA EN EL MUNICIPIO DE MOCOA DEPARTAMENTO DEL PUTUMAYO SAMC-012 DE 2026 ALCALDIA DE MOCOA No Definido No Definido Selección Abreviada de Menor Cuantía Obra",
       "firstSeenAt": "2026-12-18T11:45:43.031Z",
-      "lastSeenAt": "2026-12-22T13:14:34.166Z"
+      "lastSeenAt": "2026-12-22T22:37:33.907Z"
     },
     "h55a897da": {
       "id": "h55a897da",
@@ -11482,10 +11592,10 @@
       "publicationNumber": "CO1.NTC.11347859",
       "categoryCode": "V1.80101500",
       "refreshable": true,
-      "discoveredAt": "2026-12-22T13:08:02.430Z",
+      "discoveredAt": "2026-12-22T22:36:20.277Z",
       "detailsText": "INTERVENTORÍA TÉCNICA, ADMINISTRATIVA, AMBIENTAL, SOCIAL Y SST AL MEJORAMIENTO DE LA INFRAESTRUCTURA EDUCATIVA URBANA Y RURAL DEL MUNICIPIO DE LA JAGUA DE IBIRICO, DEPARTAMENTO DEL CESAR. INTERVENTORÍA TÉCNICA, ADMINISTRATIVA, AMBIENTAL, SOCIAL Y SST AL MEJORAMIENTO DE LA INFRAESTRUCTURA EDUCATIVA URBANA Y RURAL DEL MUNICIPIO DE LA JAGUA DE IBIRICO, DEPARTAMENTO DEL CESAR. ALCALDIA MUNICIPAL DE LA JAGUA DE IBIRICO Cesar La Jagua De Ibirico Concurso de méritos abierto Interventoría",
       "firstSeenAt": "2026-12-18T11:45:43.031Z",
-      "lastSeenAt": "2026-12-22T13:14:34.166Z"
+      "lastSeenAt": "2026-12-22T22:37:33.907Z"
     },
     "hfc425cdc": {
       "id": "hfc425cdc",
@@ -11505,10 +11615,10 @@
       "publicationNumber": "CO1.NTC.11363539",
       "categoryCode": "V1.78111800",
       "refreshable": true,
-      "discoveredAt": "2026-12-22T13:08:02.431Z",
+      "discoveredAt": "2026-12-22T22:36:20.277Z",
       "detailsText": "SERVICIO DE TRASPORTE ESCOLAR DESDE Y HACIA LAS DIFERENTES VEREDAS DEL MUNICIPIO A LOS DIFERENTES CENTROS EDUCATIVOS RURALES E INSTITUCIONES EDUCATIVAS URBANAS Y RURALES DEL MUNICIPIO DE BELMIRA-ANTIOQUIA - VIGENCIA 2027. SERVICIO DE TRASPORTE ESCOLAR DESDE Y HACIA LAS DIFERENTES VEREDAS DEL MUNICIPIO A LOS DIFERENTES CENTROS EDUCATIVOS RURALES E INSTITUCIONES EDUCATIVAS URBANAS Y RURALES DEL MUNICIPIO DE BELMIRA-ANTIO ALCALDÍA MUNICIPAL DE BELMIRA ANTIOQUIA Antioquia Belmira Selección abreviada subasta inversa Otro",
       "firstSeenAt": "2026-12-18T11:45:43.031Z",
-      "lastSeenAt": "2026-12-22T13:14:34.166Z"
+      "lastSeenAt": "2026-12-22T22:37:33.907Z"
     },
     "hcb47ee4c": {
       "id": "hcb47ee4c",
@@ -11551,10 +11661,10 @@
       "publicationNumber": "CO1.NTC.11359377",
       "categoryCode": "V1.80101600",
       "refreshable": true,
-      "discoveredAt": "2026-12-22T13:08:02.431Z",
+      "discoveredAt": "2026-12-22T22:36:20.278Z",
       "detailsText": "INTERVENTORÍA TÉCNICA, ADMINISTRATIVA, FINANCIERA, LEGAL Y AMBIENTAL DEL PROYECTO  RECUPERACIÓN DE LA CONECTIVIDAD HIDROLÓGICA Y ECOSISTÉMICA DEL CAÑO VIEJO ENTRE EL CORREGIMIENTO DE VALPARAISO Y EL CORREGIMIENTO DE LA MADERA, MUNICIPIO DE SAN PELAYO, DEPARTAMENTO DE CÓRDOBA . INTERVENTORÍA TÉCNICA, ADMINISTRATIVA, FINANCIERA, LEGAL Y AMBIENTAL DEL PROYECTO  RECUPERACIÓN DE LA CONECTIVIDAD HIDROLÓGICA Y ECOSISTÉMICA DEL CAÑO VIEJO ENTRE EL CORREGIMIENTO DE VALPARAISO Y EL C CORPORACIÓN AUTÓNOMA REGIONAL DE LOS VALLES DEL SINÚ Y DEL SAN JORGE - CVS Córdoba No Definido Concurso de méritos abierto Interventoría",
       "firstSeenAt": "2026-12-18T11:45:43.031Z",
-      "lastSeenAt": "2026-12-22T13:14:34.166Z"
+      "lastSeenAt": "2026-12-22T22:37:33.907Z"
     },
     "hd693c482": {
       "id": "hd693c482",
@@ -11574,10 +11684,332 @@
       "publicationNumber": "CO1.NTC.11378887",
       "categoryCode": "V1.80101600",
       "refreshable": true,
-      "discoveredAt": "2026-12-22T13:08:02.432Z",
+      "discoveredAt": "2026-12-22T22:36:20.280Z",
       "detailsText": "CONSULTORIA ESPECIALIZADA PARA LA REVISION DE PROYECTOS DEL SECTOR DE AGUA POTABLE Y SANEAMIENTO BASICO EN EL MARCO DEL MECANISMO DEPARTAMENTAL DE VIABILIZACION CONSULTORIA ESPECIALIZADA PARA LA REVISION DE PROYECTOS DEL SECTOR DE AGUA POTABLE Y SANEAMIENTO BASICO EN EL MARCO DEL MECANISMO DEPARTAMENTAL DE VIABILIZACION GOBERNACION DEL HUILA* Huila No Definido Concurso de méritos abierto Consultoría",
       "firstSeenAt": "2026-12-18T11:45:43.031Z",
-      "lastSeenAt": "2026-12-22T13:14:34.166Z"
+      "lastSeenAt": "2026-12-22T22:37:33.907Z"
+    },
+    "h62d5caf3": {
+      "id": "h62d5caf3",
+      "sourceId": "secop-ii",
+      "sourceName": "SECOP II",
+      "sourceTier": "nacional",
+      "region": "COLOMBIA",
+      "geography": "COLOMBIA",
+      "kind": "procurement",
+      "url": "https://community.secop.gov.co/Public/Tendering/OpportunityDetail/Index?noticeUID=CO1.NTC.11382449",
+      "title": "Interventoría a la ampliación conducción planta de tratamiento de agua potable las flores - tanque de rebombeo salgar. tramo los…",
+      "summary": "Interventoría a la ampliación conducción planta de tratamiento de agua potable las flores - tanque de rebombeo salgar. tramo los manatíes - salgar (issa abuchaibe) del sistema de acueducto del municipio de puerto colombia. Entidad: MUNICIPIO DE PUERTO COLOMBIA. No Definido, Atlántico. Modalidad: Concurso de méritos abierto.",
+      "deadlineIso": "2026-12-28T13:00:00.000Z",
+      "amountUsd": 214155.36075,
+      "detectedAmount": 856621443,
+      "detectedCurrency": "COP",
+      "publicationNumber": "CO1.NTC.11382449",
+      "categoryCode": "V1.80101600",
+      "refreshable": true,
+      "discoveredAt": "2026-12-22T22:36:20.276Z",
+      "detailsText": "INTERVENTORÍA A LA AMPLIACIÓN CONDUCCIÓN PLANTA DE TRATAMIENTO DE AGUA POTABLE LAS FLORES - TANQUE DE REBOMBEO SALGAR. TRAMO LOS MANATÍES - SALGAR (ISSA ABUCHAIBE) DEL SISTEMA DE ACUEDUCTO DEL MUNICIPIO DE PUERTO COLOMBIA INTERVENTORÍA A LA AMPLIACIÓN CONDUCCIÓN PLANTA DE TRATAMIENTO DE AGUA POTABLE LAS FLORES - TANQUE DE REBOMBEO SALGAR. TRAMO LOS MANATÍES - SALGAR (ISSA ABUCHAIBE) DEL SISTEMA DE ACUEDUCTO DEL MUNICIP MUNICIPIO DE PUERTO COLOMBIA Atlántico No Definido Concurso de méritos abierto Interventoría",
+      "firstSeenAt": "2026-12-22T22:37:33.907Z",
+      "lastSeenAt": "2026-12-22T22:37:33.907Z"
+    },
+    "ha5fef138": {
+      "id": "ha5fef138",
+      "sourceId": "secop-ii",
+      "sourceName": "SECOP II",
+      "sourceTier": "nacional",
+      "region": "COLOMBIA",
+      "geography": "COLOMBIA",
+      "kind": "procurement",
+      "url": "https://community.secop.gov.co/Public/Tendering/OpportunityDetail/Index?noticeUID=CO1.NTC.11258905",
+      "title": "Ejecutar la Interventoria Contractual, Tecnica, Administrativa, Financiera, Contable, Ambiental, Social y Jurídica para la…",
+      "summary": "Ejecutar la Interventoria Contractual, Tecnica, Administrativa, Financiera, Contable, Ambiental, Social y Jurídica para la ejecución de los proyectos de obra denominados: CONSTRUCCIÓN PLAN MAESTRO DE ACUEDUCTO MUNICIPIO DE ÍQUIRA, HUILA Y CONSTRUCCIÓN DEL ALCANTARILLADO CACHIMBAL DEL MUNICIPIO DE GUADALUPE, DEPARTAMENTO DEL HUILA. Entidad: SOCIEDAD DE ACUEDUCTOS ALCANTARILLADOS Y ASEO AGUAS DEL HUILA SA ESP. Neiva, Huila. Modalidad: Concurso de méritos abierto.",
+      "deadlineIso": "2026-12-29T20:00:00.000Z",
+      "amountUsd": 164347.925,
+      "detectedAmount": 657391700,
+      "detectedCurrency": "COP",
+      "publicationNumber": "CO1.NTC.11258905",
+      "categoryCode": "V1.80101600",
+      "refreshable": true,
+      "discoveredAt": "2026-12-22T22:36:20.277Z",
+      "detailsText": "Ejecutar la Interventoria Contractual, Tecnica, Administrativa, Financiera, Contable, Ambiental, Social y Jurídica para la ejecución de los proyectos de obra denominados: CONSTRUCCIÓN PLAN MAESTRO DE ACUEDUCTO MUNICIPIO DE ÍQUIRA, HUILA Y CONSTRUCCIÓN DEL ALCANTARILLADO CACHIMBAL DEL MUNICIPIO DE GUADALUPE, DEPARTAMENTO DEL HUILA AHCMAIN09-026 SOCIEDAD DE ACUEDUCTOS ALCANTARILLADOS Y ASEO AGUAS DEL HUILA SA ESP Huila Neiva Concurso de méritos abierto Interventoría",
+      "firstSeenAt": "2026-12-22T22:37:33.907Z",
+      "lastSeenAt": "2026-12-22T22:37:33.907Z"
+    },
+    "hbd6d2399": {
+      "id": "hbd6d2399",
+      "sourceId": "secop-ii",
+      "sourceName": "SECOP II",
+      "sourceTier": "nacional",
+      "region": "COLOMBIA",
+      "geography": "COLOMBIA",
+      "kind": "procurement",
+      "url": "https://community.secop.gov.co/Public/Tendering/OpportunityDetail/Index?noticeUID=CO1.NTC.11385921",
+      "title": "63600C1181 IMPLEMENTAR PROGRAMA DE GESTIÓN SOCIAL INSTITUCIONAL EN LOS AEROPUERTOS DE LA REGIONAL ORIENTE (Manifestación de…",
+      "summary": "63600c1181 implementar programa de gestión social institucional en los aeropuertos de la regional oriente. Entidad: AEROCIVIL. No Definido, Distrito Capital de Bogotá. Modalidad: Selección Abreviada de Menor Cuantía.",
+      "deadlineIso": "2026-12-29T22:00:00.000Z",
+      "amountUsd": 74891.1,
+      "detectedAmount": 299564400,
+      "detectedCurrency": "COP",
+      "publicationNumber": "CO1.NTC.11385921",
+      "categoryCode": "V1.93141500",
+      "refreshable": true,
+      "discoveredAt": "2026-12-22T22:36:20.277Z",
+      "detailsText": "63600C1181 IMPLEMENTAR PROGRAMA DE GESTIÓN SOCIAL INSTITUCIONAL EN LOS AEROPUERTOS DE LA\nREGIONAL ORIENTE 63600C1181 IMPLEMENTAR PROGRAMA DE GESTIÓN SOCIAL INSTITUCIONAL EN LOS AEROPUERTOS DE LA REGIONAL ORIENTE  (Manifestación de interés (Menor Cuantía)) (Presentación de oferta) AEROCIVIL Distrito Capital de Bogotá No Definido Selección Abreviada de Menor Cuantía Prestación de servicios",
+      "firstSeenAt": "2026-12-22T22:37:33.907Z",
+      "lastSeenAt": "2026-12-22T22:37:33.907Z"
+    },
+    "h3b8979c7": {
+      "id": "h3b8979c7",
+      "sourceId": "secop-ii",
+      "sourceName": "SECOP II",
+      "sourceTier": "nacional",
+      "region": "COLOMBIA",
+      "geography": "COLOMBIA",
+      "kind": "procurement",
+      "url": "https://community.secop.gov.co/Public/Tendering/OpportunityDetail/Index?noticeUID=CO1.NTC.11373023",
+      "title": "Contratar la interventoría integral técnica, administrativa, financiera, contable, jurídica y ambiental a los contratos de…",
+      "summary": "Contratar la interventoría integral técnica, administrativa, financiera, contable, jurídica y ambiental a los contratos de interventoría derivados de los concursos de méritos abiertos no. 2000.46.03.003-2026 y no. 2000.46.03.005-2026, cuyo alcance comprende la formulación, estructuración, diagnóstico y elaboración de estudios y diseños de proyectos de acueducto, alcantarillado y soluciones para el manejo y disposición de aguas residuales en los municipios de palmira, toro y la unión, departament. Entidad: VALLECAUCANA DE AGUAS S.A. E.S.P. Cali, Valle del Cauca. Modalidad: Concurso de méritos abierto.",
+      "deadlineIso": "2026-12-30T13:00:00.000Z",
+      "amountUsd": 63960.684,
+      "detectedAmount": 255842736,
+      "detectedCurrency": "COP",
+      "publicationNumber": "CO1.NTC.11373023",
+      "categoryCode": "V1.77101600",
+      "refreshable": true,
+      "discoveredAt": "2026-12-22T22:36:20.278Z",
+      "detailsText": "CONTRATAR LA INTERVENTORÍA INTEGRAL TÉCNICA, ADMINISTRATIVA, FINANCIERA, CONTABLE, JURÍDICA Y AMBIENTAL A LOS CONTRATOS DE INTERVENTORÍA DERIVADOS DE LOS CONCURSOS DE MÉRITOS ABIERTOS No. 2000.46.03.003-2026 Y No. 2000.46.03.005-2026, CUYO ALCANCE COMPRENDE LA FORMULACIÓN, ESTRUCTURACIÓN, DIAGNÓSTICO Y ELABORACIÓN DE ESTUDIOS Y DISEÑOS DE PROYECTOS DE ACUEDUCTO, ALCANTARILLADO Y SOLUCIONES PARA EL MANEJO Y DISPOSICIÓN DE AGUAS RESIDUALES EN LOS MUNICIPIOS DE PALMIRA, TORO Y LA UNIÓN, DEPARTAMENT INTRVENTORIA VALLECAUCANA DE AGUAS S.A. E.S.P Valle del Cauca Cali Concurso de méritos abierto Interventoría",
+      "firstSeenAt": "2026-12-22T22:37:33.907Z",
+      "lastSeenAt": "2026-12-22T22:37:33.907Z"
+    },
+    "h10403567": {
+      "id": "h10403567",
+      "sourceId": "secop-ii",
+      "sourceName": "SECOP II",
+      "sourceTier": "nacional",
+      "region": "COLOMBIA",
+      "geography": "COLOMBIA",
+      "kind": "procurement",
+      "url": "https://community.secop.gov.co/Public/Tendering/OpportunityDetail/Index?noticeUID=CO1.NTC.11366960",
+      "title": "Recuperación de la conectividad hidrológica y ecosistémica del caño viejo entre el corregimiento de valparaiso y el…",
+      "summary": "Recuperación de la conectividad hidrológica y ecosistémica del caño viejo entre el corregimiento de valparaiso y el corregimiento de la madera, municipio de san pelayo, departamento de córdoba. Entidad: CORPORACIÓN AUTÓNOMA REGIONAL DE LOS VALLES DEL SINÚ Y DEL SAN JORGE - CVS. No Definido, Córdoba. Modalidad: Licitación pública Obra Publica.",
+      "deadlineIso": "2026-12-30T13:30:00.000Z",
+      "amountUsd": 2932998.79975,
+      "detectedAmount": 11731995199,
+      "detectedCurrency": "COP",
+      "publicationNumber": "CO1.NTC.11366960",
+      "categoryCode": "V1.70171800",
+      "refreshable": true,
+      "discoveredAt": "2026-12-22T22:36:20.278Z",
+      "detailsText": "RECUPERACIÓN DE LA CONECTIVIDAD HIDROLÓGICA Y ECOSISTÉMICA DEL CAÑO VIEJO ENTRE EL CORREGIMIENTO DE VALPARAISO Y EL CORREGIMIENTO DE LA MADERA, MUNICIPIO DE SAN PELAYO, DEPARTAMENTO DE CÓRDOBA RECUPERACIÓN DE LA CONECTIVIDAD HIDROLÓGICA Y ECOSISTÉMICA DEL CAÑO VIEJO ENTRE EL CORREGIMIENTO DE VALPARAISO Y EL CORREGIMIENTO DE LA MADERA, MUNICIPIO DE SAN PELAYO, DEPARTAMENTO DE CÓRDOBA  (Fase CORPORACIÓN AUTÓNOMA REGIONAL DE LOS VALLES DEL SINÚ Y DEL SAN JORGE - CVS Córdoba No Definido Licitación pública Obra Publica Obra",
+      "firstSeenAt": "2026-12-22T22:37:33.907Z",
+      "lastSeenAt": "2026-12-22T22:37:33.907Z"
+    },
+    "h997fe6eb": {
+      "id": "h997fe6eb",
+      "sourceId": "secop-ii",
+      "sourceName": "SECOP II",
+      "sourceTier": "nacional",
+      "region": "COLOMBIA",
+      "geography": "COLOMBIA",
+      "kind": "procurement",
+      "url": "https://community.secop.gov.co/Public/Tendering/OpportunityDetail/Index?noticeUID=CO1.NTC.11378219",
+      "title": "Restauración ecológica en el área de recarga hídrica, nacimiento de agua los fríos , con especies nativas en el municipio de…",
+      "summary": "Restauración ecológica en el área de recarga hídrica, nacimiento de agua los fríos , con especies nativas en el municipio de landázuri, santander. Entidad: FONDO MIXTO PARA LA COMPETITIVIDAD Y EL DESARROLLO TERRITORIAL DE LA REGIÓN NORTE DE COLOMBIA. Cicuco, Bolívar. Modalidad: Contratación régimen especial (con ofertas).",
+      "deadlineIso": "2026-12-30T14:00:00.000Z",
+      "amountUsd": 75185,
+      "detectedAmount": 300740000,
+      "detectedCurrency": "COP",
+      "publicationNumber": "CO1.NTC.11378219",
+      "categoryCode": "V1.77101600",
+      "refreshable": true,
+      "discoveredAt": "2026-12-22T22:36:20.278Z",
+      "detailsText": "RESTAURACIÓN ECOLÓGICA EN EL ÁREA DE RECARGA HÍDRICA,  NACIMIENTO DE AGUA LOS FRÍOS , CON ESPECIES NATIVAS EN EL MUNICIPIO DE LANDÁZURI, SANTANDER RESTAURACION LANZDAZURI FONDO MIXTO PARA LA COMPETITIVIDAD Y EL DESARROLLO TERRITORIAL DE LA REGIÓN NORTE DE COLOMBIA Bolívar Cicuco Contratación régimen especial (con ofertas) Otro",
+      "firstSeenAt": "2026-12-22T22:37:33.907Z",
+      "lastSeenAt": "2026-12-22T22:37:33.907Z"
+    },
+    "h707f709f": {
+      "id": "h707f709f",
+      "sourceId": "secop-ii",
+      "sourceName": "SECOP II",
+      "sourceTier": "nacional",
+      "region": "COLOMBIA",
+      "geography": "COLOMBIA",
+      "kind": "procurement",
+      "url": "https://community.secop.gov.co/Public/Tendering/OpportunityDetail/Index?noticeUID=CO1.NTC.11383284",
+      "title": "Formular la política pública de equidad de género para las mujeres del municipio de guamal - meta",
+      "summary": "Formular la política pública de equidad de género para las mujeres del municipio de guamal - meta. Entidad: ALCALDIA DE GUAMAL - META. Guamal, Meta. Modalidad: Concurso de méritos abierto.",
+      "deadlineIso": "2026-12-31T16:00:00.000Z",
+      "amountUsd": 19991.7025,
+      "detectedAmount": 79966810,
+      "detectedCurrency": "COP",
+      "publicationNumber": "CO1.NTC.11383284",
+      "categoryCode": "V1.80101500",
+      "refreshable": true,
+      "discoveredAt": "2026-12-22T22:36:20.278Z",
+      "detailsText": "FORMULAR LA POLÍTICA PÚBLICA DE EQUIDAD DE GÉNERO PARA LAS MUJERES DEL MUNICIPIO DE GUAMAL - META FORMULAR LA POLÍTICA PÚBLICA DE EQUIDAD DE GÉNERO PARA LAS MUJERES DEL MUNICIPIO DE GUAMAL - META ALCALDIA DE GUAMAL - META Meta Guamal Concurso de méritos abierto Consultoría",
+      "firstSeenAt": "2026-12-22T22:37:33.907Z",
+      "lastSeenAt": "2026-12-22T22:37:33.907Z"
+    },
+    "hbd108dca": {
+      "id": "hbd108dca",
+      "sourceId": "secop-ii",
+      "sourceName": "SECOP II",
+      "sourceTier": "nacional",
+      "region": "COLOMBIA",
+      "geography": "COLOMBIA",
+      "kind": "procurement",
+      "url": "https://community.secop.gov.co/Public/Tendering/OpportunityDetail/Index?noticeUID=CO1.NTC.11385894",
+      "title": "Interventoría técnica, administrativa, financiera, ambiental, jurídica y contable para la ampliación de la red de distribución…",
+      "summary": "Interventoria tecnica, administrativa, financiera, ambiental, juridica y contable para la ampliacion de la red de distribucion del sistema de acueducto urbano y de la red de recoleccion del sistema de alcantarillado sanitario en el sector la granja merecure - urbanizacion villa paz, municipio de paz de ariporo, departamento de casanare. Entidad: PAZ DE ARIPORO S.A. E.S.P.. Paz De Ariporo, Casanare. Modalidad: Concurso de méritos abierto.",
+      "deadlineIso": "2027-01-04T17:00:00.000Z",
+      "amountUsd": 28086.3835,
+      "detectedAmount": 112345534,
+      "detectedCurrency": "COP",
+      "publicationNumber": "CO1.NTC.11385894",
+      "categoryCode": "V1.81101500",
+      "refreshable": true,
+      "discoveredAt": "2026-12-22T22:36:20.279Z",
+      "detailsText": "INTERVENTORIA TECNICA, ADMINISTRATIVA, FINANCIERA, AMBIENTAL, JURIDICA Y CONTABLE PARA LA AMPLIACION DE LA RED DE DISTRIBUCION DEL SISTEMA DE ACUEDUCTO URBANO Y DE LA RED DE RECOLECCION DEL SISTEMA DE ALCANTARILLADO SANITARIO EN EL SECTOR LA GRANJA MERECURE - URBANIZACION VILLA PAZ, MUNICIPIO DE PAZ DE ARIPORO, DEPARTAMENTO DE CASANARE INTERVENTORÍA TÉCNICA, ADMINISTRATIVA, FINANCIERA, AMBIENTAL, JURÍDICA Y CONTABLE PARA LA AMPLIACIÓN DE LA RED DE DISTRIBUCIÓN DEL SISTEMA DE ACUEDUCTO URBANO Y DE LA RED DE RECOLECCIÓN DEL SISTEMA DE PAZ DE ARIPORO S.A. E.S.P. Casanare Paz De Ariporo Concurso de méritos abierto Interventoría",
+      "firstSeenAt": "2026-12-22T22:37:33.907Z",
+      "lastSeenAt": "2026-12-22T22:37:33.907Z"
+    },
+    "h41ba8b2": {
+      "id": "h41ba8b2",
+      "sourceId": "secop-ii",
+      "sourceName": "SECOP II",
+      "sourceTier": "nacional",
+      "region": "COLOMBIA",
+      "geography": "COLOMBIA",
+      "kind": "procurement",
+      "url": "https://community.secop.gov.co/Public/Tendering/OpportunityDetail/Index?noticeUID=CO1.NTC.11383470",
+      "title": "Interventoría técnica, administrativa financiera, jurídica, ambiental, y social al contrato que resulte del proceso de…",
+      "summary": "Interventoría técnica, administrativa financiera, jurídica, ambiental, y social al contrato que resulte del proceso de licitación cuyo objeto es: construcción del centro cultural y comunitario en el municipio de caldas - boyacá. Entidad: ALCALDIA MUNICIPIO DE CALDAS BOYACÁ. Caldas, Boyacá. Modalidad: Concurso de méritos abierto.",
+      "deadlineIso": "2027-01-06T14:00:00.000Z",
+      "amountUsd": 32040.99775,
+      "detectedAmount": 128163991,
+      "detectedCurrency": "COP",
+      "publicationNumber": "CO1.NTC.11383470",
+      "categoryCode": "V1.80101600",
+      "refreshable": true,
+      "discoveredAt": "2026-12-22T22:36:20.280Z",
+      "detailsText": "INTERVENTORÍA TÉCNICA, ADMINISTRATIVA FINANCIERA, JURÍDICA, AMBIENTAL, Y SOCIAL AL CONTRATO QUE RESULTE DEL PROCESO DE LICITACIÓN CUYO OBJETO ES: CONSTRUCCIÓN DEL CENTRO CULTURAL Y COMUNITARIO EN EL MUNICIPIO DE CALDAS - BOYACÁ INTERVENTORÍA TÉCNICA, ADMINISTRATIVA FINANCIERA, JURÍDICA, AMBIENTAL, Y SOCIAL AL CONTRATO QUE RESULTE DEL PROCESO DE LICITACIÓN CUYO OBJETO ES: CONSTRUCCIÓN DEL CENTRO CULTURAL Y COMUNITARIO EN EL M ALCALDIA MUNICIPIO DE CALDAS BOYACÁ Boyacá Caldas Concurso de méritos abierto Interventoría",
+      "firstSeenAt": "2026-12-22T22:37:33.907Z",
+      "lastSeenAt": "2026-12-22T22:37:33.907Z"
+    },
+    "hb80dc731": {
+      "id": "hb80dc731",
+      "sourceId": "secop-ii",
+      "sourceName": "SECOP II",
+      "sourceTier": "nacional",
+      "region": "COLOMBIA",
+      "geography": "COLOMBIA",
+      "kind": "procurement",
+      "url": "https://community.secop.gov.co/Public/Tendering/OpportunityDetail/Index?noticeUID=CO1.NTC.11384027",
+      "title": "Realizar la interventoría financiera, jurídica y técnica, administrativa, ambiental del contrato de prestación de servicios del…",
+      "summary": "Realizar la interventoría financiera, jurídica y técnica, administrativa, ambiental del contrato de prestación de servicios del programa de alimentación escolar - pae en el municipio de yopal. Entidad: MUNICIPIO DE YOPAL.... Yopal, Casanare. Modalidad: Concurso de méritos abierto.",
+      "deadlineIso": "2027-01-12T14:00:00.000Z",
+      "amountUsd": 299054.7945,
+      "detectedAmount": 1196219178,
+      "detectedCurrency": "COP",
+      "publicationNumber": "CO1.NTC.11384027",
+      "categoryCode": "V1.80101500",
+      "refreshable": true,
+      "discoveredAt": "2026-12-22T22:36:20.280Z",
+      "detailsText": "REALIZAR LA INTERVENTORÍA FINANCIERA, JURÍDICA Y TÉCNICA, ADMINISTRATIVA, AMBIENTAL DEL CONTRATO DE PRESTACIÓN DE SERVICIOS DEL PROGRAMA DE ALIMENTACIÓN ESCOLAR - PAE EN EL MUNICIPIO DE YOPAL REALIZAR LA INTERVENTORÍA FINANCIERA, JURÍDICA Y TÉCNICA, ADMINISTRATIVA, AMBIENTAL DEL CONTRATO DE PRESTACIÓN DE SERVICIOS DEL PROGRAMA DE ALIMENTACIÓN ESCOLAR - PAE EN EL MUNICIPIO DE YOPAL MUNICIPIO DE YOPAL... Casanare Yopal Concurso de méritos abierto Interventoría",
+      "firstSeenAt": "2026-12-22T22:37:33.907Z",
+      "lastSeenAt": "2026-12-22T22:37:33.907Z"
+    },
+    "hdedbfb78": {
+      "id": "hdedbfb78",
+      "sourceId": "secop-ii",
+      "sourceName": "SECOP II",
+      "sourceTier": "nacional",
+      "region": "COLOMBIA",
+      "geography": "COLOMBIA",
+      "kind": "procurement",
+      "url": "https://community.secop.gov.co/Public/Tendering/OpportunityDetail/Index?noticeUID=CO1.NTC.11379222",
+      "title": "Pae indigena businchama 2027",
+      "summary": "Desarrollar el programa de alimentacion escolar - pae, a traves del cual se suministre un complemento alimentario en la modalidad de almuerzo a los niños, niñas y adolescentes, en las sedes educativas oficiales asentadas en el resguardo indigena businchama del municipio de pueblo bello - departamento del cesar, que se encuentran inscritos en la matricula oficial de la secretaria de educacion del departamento del cesar, acorde a los lineamientos técnicos, administrativos, estandares y condicione. Entidad: GOBERNACION DEL DEPARTAMENTO DEL CESAR. Valledupar, Cesar. Modalidad: Licitación pública.",
+      "deadlineIso": "2027-01-15T13:00:00.000Z",
+      "amountUsd": 1169487.375,
+      "detectedAmount": 4677949500,
+      "detectedCurrency": "COP",
+      "publicationNumber": "CO1.NTC.11379222",
+      "categoryCode": "V1.93131600",
+      "refreshable": true,
+      "discoveredAt": "2026-12-22T22:36:20.281Z",
+      "detailsText": "DESARROLLAR EL PROGRAMA DE ALIMENTACION ESCOLAR - PAE, A TRAVES DEL CUAL SE SUMINISTRE UN COMPLEMENTO ALIMENTARIO EN LA MODALIDAD DE ALMUERZO A LOS NIÑOS, NIÑAS Y ADOLESCENTES, EN LAS SEDES EDUCATIVAS OFICIALES ASENTADAS EN EL RESGUARDO INDIGENA BUSINCHAMA DEL MUNICIPIO DE PUEBLO BELLO - DEPARTAMENTO DEL CESAR, QUE SE ENCUENTRAN INSCRITOS EN LA MATRICULA OFICIAL DE LA SECRETARIA DE EDUCACION DEL DEPARTAMENTO DEL CESAR, ACORDE A LOS LINEAMIENTOS TÉCNICOS, ADMINISTRATIVOS, ESTANDARES Y CONDICIONE PAE INDIGENA BUSINCHAMA 2027 GOBERNACION DEL DEPARTAMENTO DEL CESAR Cesar Valledupar Licitación pública Suministros",
+      "firstSeenAt": "2026-12-22T22:37:33.907Z",
+      "lastSeenAt": "2026-12-22T22:37:33.907Z"
+    },
+    "hcc0de65": {
+      "id": "hcc0de65",
+      "sourceId": "secop-ii",
+      "sourceName": "SECOP II",
+      "sourceTier": "nacional",
+      "region": "COLOMBIA",
+      "geography": "COLOMBIA",
+      "kind": "procurement",
+      "url": "https://community.secop.gov.co/Public/Tendering/OpportunityDetail/Index?noticeUID=CO1.NTC.11381136",
+      "title": "Fortalecimiento del acceso y permanencia de los niños, niñas, adolescentes y jóvenes en los establecimientos educativos…",
+      "summary": "Fortalecimiento del acceso y permanencia de los niños, niñas, adolescentes y jóvenes en los establecimientos educativos oficiales, mediante la estrategia de alimentación escolar durante la vigencia 2027 en el departamento del putumayo. Entidad: GOBERNACIÓN DEPARTAMENTO DEL PUTUMAYO. Mocoa, Putumayo. Modalidad: Licitación pública.",
+      "deadlineIso": "2027-01-15T13:00:00.000Z",
+      "amountUsd": 686449.58025,
+      "detectedAmount": 2745798321,
+      "detectedCurrency": "COP",
+      "publicationNumber": "CO1.NTC.11381136",
+      "categoryCode": "V1.80111600",
+      "refreshable": true,
+      "discoveredAt": "2026-12-22T22:36:20.281Z",
+      "detailsText": "FORTALECIMIENTO DEL ACCESO Y PERMANENCIA DE LOS NIÑOS, NIÑAS, ADOLESCENTES Y JÓVENES EN LOS ESTABLECIMIENTOS EDUCATIVOS OFICIALES, MEDIANTE LA ESTRATEGIA DE ALIMENTACIÓN ESCOLAR DURANTE LA VIGENCIA 2027 EN EL DEPARTAMENTO DEL PUTUMAYO PAE DIFERENCIAL GOBERNACIÓN DEPARTAMENTO DEL PUTUMAYO Putumayo Mocoa Licitación pública Suministros",
+      "firstSeenAt": "2026-12-22T22:37:33.907Z",
+      "lastSeenAt": "2026-12-22T22:37:33.907Z"
+    },
+    "h24cf2db": {
+      "id": "h24cf2db",
+      "sourceId": "secop-ii",
+      "sourceName": "SECOP II",
+      "sourceTier": "nacional",
+      "region": "COLOMBIA",
+      "geography": "COLOMBIA",
+      "kind": "procurement",
+      "url": "https://community.secop.gov.co/Public/Tendering/OpportunityDetail/Index?noticeUID=CO1.NTC.11387419",
+      "title": "Prestación de servicios para el desarrollo de actividades de bienestar social, bienestar universitario, dirigidas al personal de…",
+      "summary": "Prestación de servicios para el desarrollo de actividades de bienestar social, bienestar universitario, dirigidas al personal de la plana mayor, auxilires de policia y comunidad académica docentes, estudiantes y egresados de la escuela de postgrados de policía miguel antonio lleras pizarro, orientadas al fortalecimiento del bienestar integral, la salud mental, la integración, recreación, convivencia, calidad de vida y desarrollo humano. Entidad: Escuela de Postgrados de Policía. Bogotá, Distrito Capital de Bogotá. Modalidad: Selección Abreviada de Menor Cuantía.",
+      "deadlineIso": "2027-01-21T19:00:00.000Z",
+      "amountUsd": 169000,
+      "detectedAmount": 676000000,
+      "detectedCurrency": "COP",
+      "publicationNumber": "CO1.NTC.11387419",
+      "categoryCode": "V1.93141506",
+      "refreshable": true,
+      "discoveredAt": "2026-12-22T22:36:20.281Z",
+      "detailsText": "PRESTACIÓN DE SERVICIOS PARA EL DESARROLLO DE ACTIVIDADES DE BIENESTAR SOCIAL, BIENESTAR UNIVERSITARIO, DIRIGIDAS AL PERSONAL DE LA PLANA MAYOR, AUXILIRES DE POLICIA Y COMUNIDAD ACADÉMICA DOCENTES, ESTUDIANTES Y EGRESADOS DE LA ESCUELA DE POSTGRADOS DE POLICÍA MIGUEL ANTONIO LLERAS PIZARRO, ORIENTADAS AL FORTALECIMIENTO DEL BIENESTAR INTEGRAL, LA SALUD MENTAL, LA INTEGRACIÓN, RECREACIÓN, CONVIVENCIA, CALIDAD DE VIDA Y DESARROLLO HUMANO BIENESTAR Escuela de Postgrados de Policía Distrito Capital de Bogotá Bogotá Selección Abreviada de Menor Cuantía Prestación de servicios",
+      "firstSeenAt": "2026-12-22T22:37:33.907Z",
+      "lastSeenAt": "2026-12-22T22:37:33.907Z"
+    },
+    "h25f4fec0": {
+      "id": "h25f4fec0",
+      "sourceId": "secop-ii",
+      "sourceName": "SECOP II",
+      "sourceTier": "nacional",
+      "region": "COLOMBIA",
+      "geography": "COLOMBIA",
+      "kind": "procurement",
+      "url": "https://community.secop.gov.co/Public/Tendering/OpportunityDetail/Index?noticeUID=CO1.NTC.11383678",
+      "title": "Realizar la Interventoría integral, técnica, operativa, financiera, contable, ambiental, jurídica y administrativa al Programa…",
+      "summary": "Realizar la Interventoría integral, técnica, operativa, financiera, contable, ambiental, jurídica y administrativa al Programa de Movilidad Escolar.. Entidad: SECRETARIA DE EDUCACION DEL DISTRITO. No Definido, Distrito Capital de Bogotá. Modalidad: Concurso de méritos abierto.",
+      "deadlineIso": "2027-01-27T15:00:00.000Z",
+      "amountUsd": 2190596.842,
+      "detectedAmount": 8762387368,
+      "detectedCurrency": "COP",
+      "publicationNumber": "CO1.NTC.11383678",
+      "categoryCode": "V1.93151607",
+      "refreshable": true,
+      "discoveredAt": "2026-12-22T22:36:20.281Z",
+      "detailsText": "Realizar la Interventoría integral, técnica, operativa, financiera, contable, ambiental, jurídica y administrativa al Programa de Movilidad Escolar. Realizar la Interventoría integral, técnica, operativa, financiera, contable, ambiental, jurídica y administrativa al Programa de Movilidad Escolar. SECRETARIA DE EDUCACION DEL DISTRITO Distrito Capital de Bogotá No Definido Concurso de méritos abierto Interventoría",
+      "firstSeenAt": "2026-12-22T22:37:33.907Z",
+      "lastSeenAt": "2026-12-22T22:37:33.907Z"
     }
   }
 }
