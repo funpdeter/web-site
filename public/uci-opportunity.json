@@ -1,9 +1,9 @@
 {
   "version": 2,
   "hasOpportunities": true,
-  "updatedAt": "2026-12-22T04:46:46.844Z",
-  "publicationDate": "2026-12-21",
-  "reusedForPublicationDay": true,
+  "updatedAt": "2026-12-22T13:14:34.166Z",
+  "publicationDate": "2026-12-22",
+  "reusedForPublicationDay": false,
   "opportunities": [
     {
       "id": "h55a897da",
@@ -25,27 +25,6 @@
       ],
       "url": "https://community.secop.gov.co/Public/Tendering/OpportunityDetail/Index?noticeUID=CO1.NTC.11353563",
       "publicationNumber": "CO1.NTC.11353563"
-    },
-    {
-      "id": "h7d904e43",
-      "sourceId": "secop-ii",
-      "title": "Estudios y diseños para la selección de tecnologías alternativas para los sistemas de tratamiento de agua potable y tratamiento…",
-      "source": "SECOP II",
-      "sourceTier": "nacional",
-      "region": "COLOMBIA",
-      "deadline": "2026-12-24T14:00:00.000Z",
-      "amount": 650000000,
-      "currency": "COP",
-      "amountUsd": 162500,
-      "scoreTotal": 22,
-      "recommendation": "Aplicar inmediatamente",
-      "isViable": true,
-      "themes": [
-        "TIC, innovación y tecnologías emergentes",
-        "Medio ambiente y gestión del riesgo"
-      ],
-      "url": "https://community.secop.gov.co/Public/Tendering/OpportunityDetail/Index?noticeUID=CO1.NTC.11348072",
-      "publicationNumber": "CO1.NTC.11348072"
     },
     {
       "id": "h12aa9cf1",
@@ -170,6 +149,27 @@
       ],
       "url": "https://community.secop.gov.co/Public/Tendering/OpportunityDetail/Index?noticeUID=CO1.NTC.11306881",
       "publicationNumber": "CO1.NTC.11306881"
+    },
+    {
+      "id": "h489e53df",
+      "sourceId": "secop-ii",
+      "title": "Interventoría técnica, administrativa, financiera, legal y ambiental del proyecto recuperación de la conectividad hidrológica y…",
+      "source": "SECOP II",
+      "sourceTier": "nacional",
+      "region": "COLOMBIA",
+      "deadline": "2026-12-30T21:00:00.000Z",
+      "amount": 871048358,
+      "currency": "COP",
+      "amountUsd": 217762.0895,
+      "scoreTotal": 18,
+      "recommendation": "Aplicar con alianza",
+      "isViable": true,
+      "themes": [
+        "TIC, innovación y tecnologías emergentes",
+        "Medio ambiente y gestión del riesgo"
+      ],
+      "url": "https://community.secop.gov.co/Public/Tendering/OpportunityDetail/Index?noticeUID=CO1.NTC.11359377",
+      "publicationNumber": "CO1.NTC.11359377"
     },
     {
       "id": "h25f69253",
