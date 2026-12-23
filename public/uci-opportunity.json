@@ -1,76 +1,95 @@
 {
   "version": 2,
   "hasOpportunities": true,
-  "updatedAt": "2026-12-23T03:57:07.804Z",
-  "publicationDate": "2026-12-22",
-  "reusedForPublicationDay": true,
+  "updatedAt": "2026-12-23T12:52:22.117Z",
+  "publicationDate": "2026-12-23",
+  "reusedForPublicationDay": false,
   "opportunities": [
     {
-      "id": "h55a897da",
+      "id": "hcc0de65",
       "sourceId": "secop-ii",
-      "title": "Prestación de servicios para la implementación del programa escuelas sostenibles, articulado a los proyectos ambientales…",
+      "title": "Fortalecimiento del acceso y permanencia de los niños, niñas, adolescentes y jóvenes en los establecimientos educativos…",
       "source": "SECOP II",
       "sourceTier": "nacional",
       "region": "COLOMBIA",
-      "deadline": "2026-12-28T13:00:00.000Z",
-      "amount": 83205795,
+      "deadline": "2027-01-15T13:00:00.000Z",
+      "amount": 2745798321,
       "currency": "COP",
-      "amountUsd": 20801.44875,
-      "scoreTotal": 23,
+      "amountUsd": 686449.58025,
+      "scoreTotal": 21,
       "recommendation": "Aplicar inmediatamente",
       "isViable": true,
       "themes": [
         "Educación y formación",
-        "Medio ambiente y gestión del riesgo"
+        "Intervención social y comunitaria"
       ],
-      "url": "https://community.secop.gov.co/Public/Tendering/OpportunityDetail/Index?noticeUID=CO1.NTC.11353563",
-      "publicationNumber": "CO1.NTC.11353563"
+      "url": "https://community.secop.gov.co/Public/Tendering/OpportunityDetail/Index?noticeUID=CO1.NTC.11381136",
+      "publicationNumber": "CO1.NTC.11381136"
     },
     {
-      "id": "h12aa9cf1",
+      "id": "h707f709f",
       "sourceId": "secop-ii",
-      "title": "Mejoramiento de infraestructura educativa en el municipio de mocoa departamento del putumayo",
+      "title": "Formular la política pública de equidad de género para las mujeres del municipio de guamal - meta",
       "source": "SECOP II",
       "sourceTier": "nacional",
       "region": "COLOMBIA",
-      "deadline": "2026-12-26T12:00:00.000Z",
-      "amount": 93688869,
+      "deadline": "2026-12-31T16:00:00.000Z",
+      "amount": 79966810,
       "currency": "COP",
-      "amountUsd": 23422.21725,
+      "amountUsd": 19991.7025,
+      "scoreTotal": 21,
+      "recommendation": "Aplicar inmediatamente",
+      "isViable": true,
+      "themes": [
+        "Intervención social y comunitaria"
+      ],
+      "url": "https://community.secop.gov.co/Public/Tendering/OpportunityDetail/Index?noticeUID=CO1.NTC.11383284",
+      "publicationNumber": "CO1.NTC.11383284"
+    },
+    {
+      "id": "h24cf2db",
+      "sourceId": "secop-ii",
+      "title": "Prestación de servicios para el desarrollo de actividades de bienestar social, bienestar universitario, dirigidas al personal de…",
+      "source": "SECOP II",
+      "sourceTier": "nacional",
+      "region": "COLOMBIA",
+      "deadline": "2027-01-21T19:00:00.000Z",
+      "amount": 676000000,
+      "currency": "COP",
+      "amountUsd": 169000,
+      "scoreTotal": 21,
+      "recommendation": "Aplicar inmediatamente",
+      "isViable": true,
+      "themes": [
+        "Intervención social y comunitaria",
+        "Educación y formación"
+      ],
+      "url": "https://community.secop.gov.co/Public/Tendering/OpportunityDetail/Index?noticeUID=CO1.NTC.11387419",
+      "publicationNumber": "CO1.NTC.11387419"
+    },
+    {
+      "id": "h41ba8b2",
+      "sourceId": "secop-ii",
+      "title": "Interventoría técnica, administrativa financiera, jurídica, ambiental, y social al contrato que resulte del proceso de…",
+      "source": "SECOP II",
+      "sourceTier": "nacional",
+      "region": "COLOMBIA",
+      "deadline": "2027-01-06T14:00:00.000Z",
+      "amount": 128163991,
+      "currency": "COP",
+      "amountUsd": 32040.99775,
       "scoreTotal": 20,
       "recommendation": "Aplicar inmediatamente",
       "isViable": true,
       "themes": [
-        "Educación y formación",
-        "Energías alternativas e infraestructura"
-      ],
-      "url": "https://community.secop.gov.co/Public/Tendering/OpportunityDetail/Index?noticeUID=CO1.NTC.11369228",
-      "publicationNumber": "CO1.NTC.11369228"
-    },
-    {
-      "id": "h6ec98cb7",
-      "sourceId": "secop-ii",
-      "title": "Interventoría técnica, administrativa, ambiental, social y sst al mejoramiento de la infraestructura educativa urbana y rural…",
-      "source": "SECOP II",
-      "sourceTier": "nacional",
-      "region": "COLOMBIA",
-      "deadline": "2026-12-28T13:30:00.000Z",
-      "amount": 511708497,
-      "currency": "COP",
-      "amountUsd": 127927.12425,
-      "scoreTotal": 20,
-      "recommendation": "Aplicar inmediatamente",
-      "isViable": true,
-      "themes": [
-        "Educación y formación",
         "Medio ambiente y gestión del riesgo",
         "Intervención social y comunitaria"
       ],
-      "url": "https://community.secop.gov.co/Public/Tendering/OpportunityDetail/Index?noticeUID=CO1.NTC.11347859",
-      "publicationNumber": "CO1.NTC.11347859"
+      "url": "https://community.secop.gov.co/Public/Tendering/OpportunityDetail/Index?noticeUID=CO1.NTC.11383470",
+      "publicationNumber": "CO1.NTC.11383470"
     },
     {
-      "id": "hcb47ee4c",
+      "id": "hbd6d2399",
       "sourceId": "secop-ii",
       "title": "63600C1181 IMPLEMENTAR PROGRAMA DE GESTIÓN SOCIAL INSTITUCIONAL EN LOS AEROPUERTOS DE LA REGIONAL ORIENTE (Manifestación de…",
       "source": "SECOP II",
@@ -86,90 +105,71 @@
       "themes": [
         "Intervención social y comunitaria"
       ],
-      "url": "https://community.secop.gov.co/Public/Tendering/OpportunityDetail/Index?noticeUID=CO1.NTC.11377246",
-      "publicationNumber": "CO1.NTC.11377246"
+      "url": "https://community.secop.gov.co/Public/Tendering/OpportunityDetail/Index?noticeUID=CO1.NTC.11385921",
+      "publicationNumber": "CO1.NTC.11385921"
     },
     {
-      "id": "hd693c482",
+      "id": "h997fe6eb",
       "sourceId": "secop-ii",
-      "title": "Consultoria especializada para la revision de proyectos del sector de agua potable y saneamiento basico en el marco del…",
+      "title": "Restauración ecológica en el área de recarga hídrica, nacimiento de agua los fríos , con especies nativas en el municipio de…",
       "source": "SECOP II",
       "sourceTier": "nacional",
       "region": "COLOMBIA",
-      "deadline": "2027-01-08T15:00:00.000Z",
-      "amount": 547906164,
+      "deadline": "2026-12-30T14:00:00.000Z",
+      "amount": 300740000,
       "currency": "COP",
-      "amountUsd": 136976.541,
+      "amountUsd": 75185,
       "scoreTotal": 20,
       "recommendation": "Aplicar inmediatamente",
       "isViable": true,
       "themes": [
-        "Medio ambiente y gestión del riesgo"
-      ],
-      "url": "https://community.secop.gov.co/Public/Tendering/OpportunityDetail/Index?noticeUID=CO1.NTC.11378887",
-      "publicationNumber": "CO1.NTC.11378887"
-    },
-    {
-      "id": "h51c5976d",
-      "sourceId": "secop-ii",
-      "title": "INSTITUCIONES EDUCATIVAS (Manifestación de interés (Menor Cuantía))",
-      "source": "SECOP II",
-      "sourceTier": "nacional",
-      "region": "COLOMBIA",
-      "deadline": "2026-12-28T13:30:00.000Z",
-      "amount": 483285586,
-      "currency": "COP",
-      "amountUsd": 120821.3965,
-      "scoreTotal": 19,
-      "recommendation": "Aplicar con alianza",
-      "isViable": true,
-      "themes": [
-        "Educación y formación",
+        "Medio ambiente y gestión del riesgo",
         "Planeación y desarrollo territorial"
       ],
-      "url": "https://community.secop.gov.co/Public/Tendering/OpportunityDetail/Index?noticeUID=CO1.NTC.11371157",
-      "publicationNumber": "CO1.NTC.11371157"
+      "url": "https://community.secop.gov.co/Public/Tendering/OpportunityDetail/Index?noticeUID=CO1.NTC.11378219",
+      "publicationNumber": "CO1.NTC.11378219"
     },
     {
-      "id": "h7cb5a5df",
+      "id": "hbd108dca",
       "sourceId": "secop-ii",
-      "title": "Implementación y fortalecimiento de la producción de maiz forrajero para pequeños productores victimas del conflicto armado de…",
+      "title": "Interventoría técnica, administrativa, financiera, ambiental, jurídica y contable para la ampliación de la red de distribución…",
       "source": "SECOP II",
       "sourceTier": "nacional",
       "region": "COLOMBIA",
-      "deadline": "2027-01-12T14:00:00.000Z",
-      "amount": 2871021005,
+      "deadline": "2027-01-04T17:00:00.000Z",
+      "amount": 112345534,
       "currency": "COP",
-      "amountUsd": 717755.25125,
+      "amountUsd": 28086.3835,
       "scoreTotal": 19,
       "recommendation": "Aplicar con alianza",
       "isViable": true,
       "themes": [
+        "Medio ambiente y gestión del riesgo",
         "Intervención social y comunitaria"
       ],
-      "url": "https://community.secop.gov.co/Public/Tendering/OpportunityDetail/Index?noticeUID=CO1.NTC.11306881",
-      "publicationNumber": "CO1.NTC.11306881"
+      "url": "https://community.secop.gov.co/Public/Tendering/OpportunityDetail/Index?noticeUID=CO1.NTC.11385894",
+      "publicationNumber": "CO1.NTC.11385894"
     },
     {
-      "id": "h489e53df",
+      "id": "hdedbfb78",
       "sourceId": "secop-ii",
-      "title": "Interventoría técnica, administrativa, financiera, legal y ambiental del proyecto recuperación de la conectividad hidrológica y…",
+      "title": "Pae indigena businchama 2027",
       "source": "SECOP II",
       "sourceTier": "nacional",
       "region": "COLOMBIA",
-      "deadline": "2026-12-30T21:00:00.000Z",
-      "amount": 871048358,
+      "deadline": "2027-01-15T13:00:00.000Z",
+      "amount": 4677949500,
       "currency": "COP",
-      "amountUsd": 217762.0895,
+      "amountUsd": 1169487.375,
       "scoreTotal": 18,
       "recommendation": "Aplicar con alianza",
       "isViable": true,
       "themes": [
-        "TIC, innovación y tecnologías emergentes",
-        "Medio ambiente y gestión del riesgo"
+        "Intervención social y comunitaria",
+        "Educación y formación"
       ],
-      "url": "https://community.secop.gov.co/Public/Tendering/OpportunityDetail/Index?noticeUID=CO1.NTC.11359377",
-      "publicationNumber": "CO1.NTC.11359377"
+      "url": "https://community.secop.gov.co/Public/Tendering/OpportunityDetail/Index?noticeUID=CO1.NTC.11379222",
+      "publicationNumber": "CO1.NTC.11379222"
     },
     {
       "id": "h25f69253",
