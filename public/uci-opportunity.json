@@ -1,10 +1,31 @@
 {
   "version": 2,
   "hasOpportunities": true,
-  "updatedAt": "2026-12-24T04:07:18.700Z",
-  "publicationDate": "2026-12-23",
-  "reusedForPublicationDay": true,
+  "updatedAt": "2026-12-24T12:56:33.767Z",
+  "publicationDate": "2026-12-24",
+  "reusedForPublicationDay": false,
   "opportunities": [
+    {
+      "id": "h55a897da",
+      "sourceId": "secop-ii",
+      "title": "Prestación de servicios para la implementación del programa escuelas sostenibles, articulado a los proyectos ambientales…",
+      "source": "SECOP II",
+      "sourceTier": "nacional",
+      "region": "COLOMBIA",
+      "deadline": "2026-12-28T13:00:00.000Z",
+      "amount": 83205795,
+      "currency": "COP",
+      "amountUsd": 20801.44875,
+      "scoreTotal": 23,
+      "recommendation": "Aplicar inmediatamente",
+      "isViable": true,
+      "themes": [
+        "Educación y formación",
+        "Medio ambiente y gestión del riesgo"
+      ],
+      "url": "https://community.secop.gov.co/Public/Tendering/OpportunityDetail/Index?noticeUID=CO1.NTC.11353563",
+      "publicationNumber": "CO1.NTC.11353563"
+    },
     {
       "id": "hcc0de65",
       "sourceId": "secop-ii",
@@ -47,129 +68,105 @@
       "publicationNumber": "CO1.NTC.11383284"
     },
     {
-      "id": "h24cf2db",
+      "id": "h3b8979c7",
       "sourceId": "secop-ii",
-      "title": "Prestación de servicios para el desarrollo de actividades de bienestar social, bienestar universitario, dirigidas al personal de…",
+      "title": "Contratar la interventoría integral técnica, administrativa, financiera, contable, jurídica y ambiental a los contratos de…",
       "source": "SECOP II",
       "sourceTier": "nacional",
       "region": "COLOMBIA",
-      "deadline": "2027-01-21T19:00:00.000Z",
-      "amount": 676000000,
+      "deadline": "2026-12-30T13:00:00.000Z",
+      "amount": 255842736,
       "currency": "COP",
-      "amountUsd": 169000,
-      "scoreTotal": 21,
-      "recommendation": "Aplicar inmediatamente",
+      "amountUsd": 63960.684,
+      "scoreTotal": 17,
+      "recommendation": "Aplicar con alianza",
       "isViable": true,
       "themes": [
-        "Intervención social y comunitaria",
-        "Educación y formación"
+        "Medio ambiente y gestión del riesgo"
       ],
-      "url": "https://community.secop.gov.co/Public/Tendering/OpportunityDetail/Index?noticeUID=CO1.NTC.11387419",
-      "publicationNumber": "CO1.NTC.11387419"
+      "url": "https://community.secop.gov.co/Public/Tendering/OpportunityDetail/Index?noticeUID=CO1.NTC.11373023",
+      "publicationNumber": "CO1.NTC.11373023"
     },
     {
-      "id": "h41ba8b2",
+      "id": "h62d5caf3",
       "sourceId": "secop-ii",
-      "title": "Interventoría técnica, administrativa financiera, jurídica, ambiental, y social al contrato que resulte del proceso de…",
+      "title": "Interventoría a la ampliación conducción planta de tratamiento de agua potable las flores - tanque de rebombeo salgar. tramo los…",
       "source": "SECOP II",
       "sourceTier": "nacional",
       "region": "COLOMBIA",
-      "deadline": "2027-01-06T14:00:00.000Z",
-      "amount": 128163991,
+      "deadline": "2026-12-28T13:00:00.000Z",
+      "amount": 856621443,
       "currency": "COP",
-      "amountUsd": 32040.99775,
-      "scoreTotal": 20,
-      "recommendation": "Aplicar inmediatamente",
+      "amountUsd": 214155.36075,
+      "scoreTotal": 16,
+      "recommendation": "Aplicar con alianza",
       "isViable": true,
       "themes": [
-        "Medio ambiente y gestión del riesgo",
-        "Intervención social y comunitaria"
+        "Medio ambiente y gestión del riesgo"
       ],
-      "url": "https://community.secop.gov.co/Public/Tendering/OpportunityDetail/Index?noticeUID=CO1.NTC.11383470",
-      "publicationNumber": "CO1.NTC.11383470"
+      "url": "https://community.secop.gov.co/Public/Tendering/OpportunityDetail/Index?noticeUID=CO1.NTC.11382449",
+      "publicationNumber": "CO1.NTC.11382449"
     },
     {
-      "id": "hbd6d2399",
+      "id": "h10403567",
       "sourceId": "secop-ii",
-      "title": "63600C1181 IMPLEMENTAR PROGRAMA DE GESTIÓN SOCIAL INSTITUCIONAL EN LOS AEROPUERTOS DE LA REGIONAL ORIENTE (Manifestación de…",
+      "title": "Recuperación de la conectividad hidrológica y ecosistémica del caño viejo entre el corregimiento de valparaiso y el…",
       "source": "SECOP II",
       "sourceTier": "nacional",
       "region": "COLOMBIA",
-      "deadline": "2026-12-29T22:00:00.000Z",
-      "amount": 299564400,
+      "deadline": "2026-12-30T13:30:00.000Z",
+      "amount": 11731995199,
       "currency": "COP",
-      "amountUsd": 74891.1,
-      "scoreTotal": 20,
-      "recommendation": "Aplicar inmediatamente",
+      "amountUsd": 2932998.79975,
+      "scoreTotal": 16,
+      "recommendation": "Aplicar con alianza",
       "isViable": true,
       "themes": [
-        "Intervención social y comunitaria"
+        "TIC, innovación y tecnologías emergentes"
       ],
-      "url": "https://community.secop.gov.co/Public/Tendering/OpportunityDetail/Index?noticeUID=CO1.NTC.11385921",
-      "publicationNumber": "CO1.NTC.11385921"
+      "url": "https://community.secop.gov.co/Public/Tendering/OpportunityDetail/Index?noticeUID=CO1.NTC.11366960",
+      "publicationNumber": "CO1.NTC.11366960"
     },
     {
-      "id": "h997fe6eb",
+      "id": "hb80dc731",
       "sourceId": "secop-ii",
-      "title": "Restauración ecológica en el área de recarga hídrica, nacimiento de agua los fríos , con especies nativas en el municipio de…",
+      "title": "Realizar la interventoría financiera, jurídica y técnica, administrativa, ambiental del contrato de prestación de servicios del…",
       "source": "SECOP II",
       "sourceTier": "nacional",
       "region": "COLOMBIA",
-      "deadline": "2026-12-30T14:00:00.000Z",
-      "amount": 300740000,
+      "deadline": "2027-01-12T14:00:00.000Z",
+      "amount": 1196219178,
       "currency": "COP",
-      "amountUsd": 75185,
-      "scoreTotal": 20,
-      "recommendation": "Aplicar inmediatamente",
+      "amountUsd": 299054.7945,
+      "scoreTotal": 16,
+      "recommendation": "Aplicar con alianza",
       "isViable": true,
       "themes": [
-        "Medio ambiente y gestión del riesgo",
-        "Planeación y desarrollo territorial"
+        "Medio ambiente y gestión del riesgo"
       ],
-      "url": "https://community.secop.gov.co/Public/Tendering/OpportunityDetail/Index?noticeUID=CO1.NTC.11378219",
-      "publicationNumber": "CO1.NTC.11378219"
+      "url": "https://community.secop.gov.co/Public/Tendering/OpportunityDetail/Index?noticeUID=CO1.NTC.11384027",
+      "publicationNumber": "CO1.NTC.11384027"
     },
     {
-      "id": "hbd108dca",
+      "id": "h25f4fec0",
       "sourceId": "secop-ii",
-      "title": "Interventoría técnica, administrativa, financiera, ambiental, jurídica y contable para la ampliación de la red de distribución…",
+      "title": "Realizar la Interventoría integral, técnica, operativa, financiera, contable, ambiental, jurídica y administrativa al Programa…",
       "source": "SECOP II",
       "sourceTier": "nacional",
       "region": "COLOMBIA",
-      "deadline": "2027-01-04T17:00:00.000Z",
-      "amount": 112345534,
+      "deadline": "2027-01-27T15:00:00.000Z",
+      "amount": 8762387368,
       "currency": "COP",
-      "amountUsd": 28086.3835,
-      "scoreTotal": 19,
+      "amountUsd": 2190596.842,
+      "scoreTotal": 15,
       "recommendation": "Aplicar con alianza",
       "isViable": true,
       "themes": [
         "Medio ambiente y gestión del riesgo",
-        "Intervención social y comunitaria"
-      ],
-      "url": "https://community.secop.gov.co/Public/Tendering/OpportunityDetail/Index?noticeUID=CO1.NTC.11385894",
-      "publicationNumber": "CO1.NTC.11385894"
-    },
-    {
-      "id": "hdedbfb78",
-      "sourceId": "secop-ii",
-      "title": "Pae indigena businchama 2027",
-      "source": "SECOP II",
-      "sourceTier": "nacional",
-      "region": "COLOMBIA",
-      "deadline": "2027-01-15T13:00:00.000Z",
-      "amount": 4677949500,
-      "currency": "COP",
-      "amountUsd": 1169487.375,
-      "scoreTotal": 18,
-      "recommendation": "Aplicar con alianza",
-      "isViable": true,
-      "themes": [
-        "Intervención social y comunitaria",
         "Educación y formación"
       ],
-      "url": "https://community.secop.gov.co/Public/Tendering/OpportunityDetail/Index?noticeUID=CO1.NTC.11379222",
-      "publicationNumber": "CO1.NTC.11379222"
+      "url": "https://community.secop.gov.co/Public/Tendering/OpportunityDetail/Index?noticeUID=CO1.NTC.11383678",
+      "publicationNumber": "CO1.NTC.11383678"
     },
     {
       "id": "h25f69253",
