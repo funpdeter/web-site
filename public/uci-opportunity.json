@@ -1,9 +1,9 @@
 {
   "version": 2,
   "hasOpportunities": true,
-  "updatedAt": "2026-12-28T03:49:00.433Z",
-  "publicationDate": "2026-12-27",
-  "reusedForPublicationDay": true,
+  "updatedAt": "2026-12-28T15:02:54.216Z",
+  "publicationDate": "2026-12-28",
+  "reusedForPublicationDay": false,
   "opportunities": [
     {
       "id": "h3df82b37",
@@ -90,85 +90,85 @@
       "publicationNumber": "CO1.NTC.11387419"
     },
     {
-      "id": "h4ab53d17",
+      "id": "h41ba8b2",
       "sourceId": "secop-ii",
-      "title": "Elaborar, actualizar, validar y ampliar los modulos de consumo para los usos actuales y potenciales del recurso hidrico en las 9…",
+      "title": "Interventoría técnica, administrativa financiera, jurídica, ambiental, y social al contrato que resulte del proceso de…",
       "source": "SECOP II",
       "sourceTier": "nacional",
       "region": "COLOMBIA",
-      "deadline": "2027-01-13T14:00:00.000Z",
-      "amount": 5011430575,
+      "deadline": "2027-01-06T14:00:00.000Z",
+      "amount": 128163991,
       "currency": "COP",
-      "amountUsd": 1252857.64375,
-      "scoreTotal": 17,
-      "recommendation": "Aplicar con alianza",
+      "amountUsd": 32040.99775,
+      "scoreTotal": 20,
+      "recommendation": "Aplicar inmediatamente",
+      "isViable": true,
+      "themes": [
+        "Medio ambiente y gestión del riesgo",
+        "Intervención social y comunitaria"
+      ],
+      "url": "https://community.secop.gov.co/Public/Tendering/OpportunityDetail/Index?noticeUID=CO1.NTC.11383470",
+      "publicationNumber": "CO1.NTC.11383470"
+    },
+    {
+      "id": "h4887b160",
+      "sourceId": "secop-ii",
+      "title": "Desarrollo de acciones para la implementación, seguimiento y fortalecimiento del plan institucional de gestión ambiental (piga)…",
+      "source": "SECOP II",
+      "sourceTier": "nacional",
+      "region": "COLOMBIA",
+      "deadline": "2027-01-08T13:00:00.000Z",
+      "amount": 228592268,
+      "currency": "COP",
+      "amountUsd": 57148.067,
+      "scoreTotal": 20,
+      "recommendation": "Aplicar inmediatamente",
       "isViable": true,
       "themes": [
         "Medio ambiente y gestión del riesgo"
       ],
-      "url": "https://community.secop.gov.co/Public/Tendering/OpportunityDetail/Index?noticeUID=CO1.NTC.11392541",
-      "publicationNumber": "CO1.NTC.11392541"
+      "url": "https://community.secop.gov.co/Public/Tendering/OpportunityDetail/Index?noticeUID=CO1.NTC.11395691",
+      "publicationNumber": "CO1.NTC.11395691"
     },
     {
-      "id": "h19670d46",
+      "id": "hd693c482",
       "sourceId": "secop-ii",
-      "title": "Realizar la interventoría técnica, administrativa, financiera, contable, jurídica y ambiental al contrato cuyo objeto es…",
+      "title": "Consultoria especializada para la revision de proyectos del sector de agua potable y saneamiento basico en el marco del…",
       "source": "SECOP II",
       "sourceTier": "nacional",
       "region": "COLOMBIA",
-      "deadline": "2027-01-14T14:00:00.000Z",
-      "amount": 782506050,
+      "deadline": "2027-01-08T15:00:00.000Z",
+      "amount": 547906164,
       "currency": "COP",
-      "amountUsd": 195626.5125,
-      "scoreTotal": 17,
-      "recommendation": "Aplicar con alianza",
+      "amountUsd": 136976.541,
+      "scoreTotal": 20,
+      "recommendation": "Aplicar inmediatamente",
       "isViable": true,
       "themes": [
         "Medio ambiente y gestión del riesgo"
       ],
-      "url": "https://community.secop.gov.co/Public/Tendering/OpportunityDetail/Index?noticeUID=CO1.NTC.11394557",
-      "publicationNumber": "CO1.NTC.11394557"
+      "url": "https://community.secop.gov.co/Public/Tendering/OpportunityDetail/Index?noticeUID=CO1.NTC.11378887",
+      "publicationNumber": "CO1.NTC.11378887"
     },
     {
-      "id": "hfe41de41",
+      "id": "h7d378045",
       "sourceId": "secop-ii",
-      "title": "MEJORAMIENTO DE LA INFRAESTRUCTURA EDUCATIVA URBANA Y RURAL DEL MUNICIPIO DE LA JAGUA DE IBIRICO, DEPARTAMENTO DEL CESAR (Fase…",
+      "title": "Servicio de conectividad de internet por medio de fibra óptica, radioenlace punto a punto para el adecuado funcionamiento de las…",
       "source": "SECOP II",
       "sourceTier": "nacional",
       "region": "COLOMBIA",
-      "deadline": "2026-12-31T13:30:00.000Z",
-      "amount": 7723347959,
+      "deadline": "2027-01-13T17:00:00.000Z",
+      "amount": 241256102,
       "currency": "COP",
-      "amountUsd": 1930836.98975,
-      "scoreTotal": 16,
-      "recommendation": "Aplicar con alianza",
+      "amountUsd": 60314.0255,
+      "scoreTotal": 20,
+      "recommendation": "Aplicar inmediatamente",
       "isViable": true,
       "themes": [
-        "Educación y formación",
-        "Energías alternativas e infraestructura"
+        "TIC, innovación y tecnologías emergentes"
       ],
-      "url": "https://community.secop.gov.co/Public/Tendering/OpportunityDetail/Index?noticeUID=CO1.NTC.11394259",
-      "publicationNumber": "CO1.NTC.11394259"
-    },
-    {
-      "id": "h8eef5abc",
-      "sourceId": "secop-ii",
-      "title": "Realizar la interventoría técnica, administrativa, financiera, contable, jurídica y ambiental al contrato cuyo objeto es…",
-      "source": "SECOP II",
-      "sourceTier": "nacional",
-      "region": "COLOMBIA",
-      "deadline": "2027-01-14T14:00:00.000Z",
-      "amount": 1974788608,
-      "currency": "COP",
-      "amountUsd": 493697.152,
-      "scoreTotal": 16,
-      "recommendation": "Aplicar con alianza",
-      "isViable": true,
-      "themes": [
-        "Medio ambiente y gestión del riesgo"
-      ],
-      "url": "https://community.secop.gov.co/Public/Tendering/OpportunityDetail/Index?noticeUID=CO1.NTC.11394418",
-      "publicationNumber": "CO1.NTC.11394418"
+      "url": "https://community.secop.gov.co/Public/Tendering/OpportunityDetail/Index?noticeUID=CO1.NTC.11398233",
+      "publicationNumber": "CO1.NTC.11398233"
     },
     {
       "id": "h25f69253",
