@@ -1,9 +1,9 @@
 {
   "version": 2,
   "hasOpportunities": true,
-  "updatedAt": "2026-12-29T01:22:03.749Z",
-  "publicationDate": "2026-12-28",
-  "reusedForPublicationDay": true,
+  "updatedAt": "2026-12-29T14:12:16.008Z",
+  "publicationDate": "2026-12-29",
+  "reusedForPublicationDay": false,
   "opportunities": [
     {
       "id": "h3df82b37",
@@ -47,26 +47,6 @@
       ],
       "url": "https://community.secop.gov.co/Public/Tendering/OpportunityDetail/Index?noticeUID=CO1.NTC.11381136",
       "publicationNumber": "CO1.NTC.11381136"
-    },
-    {
-      "id": "h707f709f",
-      "sourceId": "secop-ii",
-      "title": "Formular la política pública de equidad de género para las mujeres del municipio de guamal - meta",
-      "source": "SECOP II",
-      "sourceTier": "nacional",
-      "region": "COLOMBIA",
-      "deadline": "2026-12-31T16:00:00.000Z",
-      "amount": 79966810,
-      "currency": "COP",
-      "amountUsd": 19991.7025,
-      "scoreTotal": 21,
-      "recommendation": "Aplicar inmediatamente",
-      "isViable": true,
-      "themes": [
-        "Intervención social y comunitaria"
-      ],
-      "url": "https://community.secop.gov.co/Public/Tendering/OpportunityDetail/Index?noticeUID=CO1.NTC.11383284",
-      "publicationNumber": "CO1.NTC.11383284"
     },
     {
       "id": "h24cf2db",
@@ -169,6 +149,27 @@
       ],
       "url": "https://community.secop.gov.co/Public/Tendering/OpportunityDetail/Index?noticeUID=CO1.NTC.11398233",
       "publicationNumber": "CO1.NTC.11398233"
+    },
+    {
+      "id": "hbd108dca",
+      "sourceId": "secop-ii",
+      "title": "Interventoría técnica, administrativa, financiera, ambiental, jurídica y contable para la ampliación de la red de distribución…",
+      "source": "SECOP II",
+      "sourceTier": "nacional",
+      "region": "COLOMBIA",
+      "deadline": "2027-01-04T17:00:00.000Z",
+      "amount": 112345534,
+      "currency": "COP",
+      "amountUsd": 28086.3835,
+      "scoreTotal": 19,
+      "recommendation": "Aplicar con alianza",
+      "isViable": true,
+      "themes": [
+        "Medio ambiente y gestión del riesgo",
+        "Intervención social y comunitaria"
+      ],
+      "url": "https://community.secop.gov.co/Public/Tendering/OpportunityDetail/Index?noticeUID=CO1.NTC.11385894",
+      "publicationNumber": "CO1.NTC.11385894"
     },
     {
       "id": "h25f69253",
