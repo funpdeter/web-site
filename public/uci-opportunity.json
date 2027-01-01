@@ -1,9 +1,9 @@
 {
   "version": 2,
   "hasOpportunities": true,
-  "updatedAt": "2027-01-01T14:08:25.680Z",
+  "updatedAt": "2027-01-01T23:00:44.405Z",
   "publicationDate": "2027-01-01",
-  "reusedForPublicationDay": false,
+  "reusedForPublicationDay": true,
   "opportunities": [
     {
       "id": "h3df82b37",
